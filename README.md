@@ -284,9 +284,10 @@ The mod was made by Elitarny Les. Its code is under the MIT License; the text is
 
 The mod relies on the work of others:
 
+- [BlindLusion by ON1XN](https://setzaryix.github.io/arozv/), an accessibility mod for Koikatsu Party. It was the model for moving around the 3D world in this mod: the list of targets near you and its groups, walking to a target, using it from a distance, and the keys for all that. It showed that a blind player can move around a 3D game comfortably;
 - Prism, the speech library, under the Mozilla Public License 2.0;
 - MelonLoader, the program that loads the mod, installed separately;
-- accessibility mods for Plants vs. Zombies, where the speech queue and the key layout come from.
+- accessibility mods for Plants vs. Zombies, where the speech queue and the layout of the F1 to F4 keys come from.
 
 Details are in [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md).
 
