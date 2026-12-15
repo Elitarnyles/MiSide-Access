@@ -1,0 +1,48 @@
+# MiSide Access: built-in English texts, table "furn.location11ghost" (Scenes\Location11\Location11GhostFurniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+czarny.lozko.name = Bed
+czarny.lozko.short = bed
+czarny.lozko.desc = Big double bed under the window, along the wall on the left from the first door; headboard toward the nightstand.
+czarny.biurko.name = Desk with a computer
+czarny.biurko.short = desk
+czarny.biurko.desc = In the corner by the second door, on the bed's side: a monitor with a smashed screen, a keyboard and a lamp. A chair in front of it.
+czarny.szafa.name = Wardrobe
+czarny.szafa.short = wardrobe
+czarny.szafa.desc = Tall, with two doors, against the wall opposite the bed, in the corner by the second door.
+czarny.lustro.name = Standing mirror
+czarny.lustro.short = mirror
+czarny.lustro.desc = Tall, against the wall with the second door, next to the wardrobe. The glass is smashed.
+czarny.toaletka.name = Vanity with a mirror
+czarny.toaletka.short = vanity
+czarny.toaletka.desc = Against the wall with the bed, by the first door; a stool in front of it. The mirror is smashed.
+czarny.szafka_nocna.name = Nightstand
+czarny.szafka_nocna.short = nightstand
+czarny.szafka_nocna.desc = By the bed, on the vanity's side.
+czarny.komoda.name = Long dresser under the clock
+czarny.komoda.short = long dresser
+czarny.komoda.desc = Low and long, against the wall opposite the bed; a clock hangs above it.
+czarny.szafka_drzwi.name = Narrow cabinet by the door
+czarny.szafka_drzwi.short = narrow cabinet
+czarny.szafka_drzwi.desc = Against the wall with the first door, next to the door, with a few drawers.
+czarny.szafka_rog.name = Corner cabinet
+czarny.szafka_rog.short = corner cabinet
+czarny.szafka_rog.desc = Low, with two doors, against the wall with the second door, next to the door. On it a potted plant and three boxes.
+czarny.szafka_torby.name = Cart with bags
+czarny.szafka_torby.short = cart with bags
+czarny.szafka_torby.desc = Against the wall opposite the bed, between the wardrobe and the dresser.
+czarny.stolik.name = Small round table
+czarny.stolik.short = small round table
+czarny.stolik.desc = In the corner by the first door, on the wardrobe's side, next to the armchair.
+czarny.krzeslo.name = Armchair with a cushion
+czarny.krzeslo.short = armchair
+czarny.krzeslo.desc = In the corner by the first door, next to the small round table.
+czarny.kosz.name = Basket by the vanity
+czarny.kosz.short = basket
+czarny.kosz.desc = Tall, on the floor by the wall with the first door.

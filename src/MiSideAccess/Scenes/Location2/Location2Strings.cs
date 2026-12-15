@@ -1,0 +1,168 @@
+namespace MiSideAccess.Scenes.Location2;
+
+internal static class Location2Strings
+{
+    internal const string Table = "location2";
+
+    internal static readonly Dictionary<string, string> T = new(StringComparer.Ordinal)
+    {
+        ["room.salon"] = "salon|salonu|salonem",
+        ["room.sypialnia"] = "sypialnia|sypialni|sypialnią",
+        ["room.łazienka"] = "łazienka|łazienki|łazienką",
+        ["room.kuchnia"] = "kuchnia|kuchni|kuchnią",
+        ["room.korytarz"] = "korytarz|korytarza|korytarzem",
+
+        ["oi.WireButtonStart/ButtonStart"] = "Przycisk na kablu przy urządzeniu",
+        ["oi.Scanner/ButtonScanner"] = "Przycisk skanera",
+        ["oi.GiveItems/Pencil"] = "Miejsce na ołówek na skanerze",
+        ["oi.GiveItems/Spoon"] = "Miejsce na łyżkę na skanerze",
+        ["oi.GiveItems/Scrunchy"] = "Miejsce na gumkę do włosów na skanerze",
+        ["oi.ItemTake Spoon"] = "Łyżka",
+        ["oi.ItemTake Pencil"] = "Ołówek",
+        ["oi.ItemTake Bow"] = "Gumka do włosów",
+        ["oi.Electrical panel/Door"] = "Skrzynka elektryczna przy drzwiach wejściowych",
+        ["oi.Scarf/Door"] = "Szafka obok umywalki",
+        ["oi.Fridge/DoorDown"] = "Lodówka",
+        ["oi.ItemTake BataryServer"] = "Bateria serwerowa",
+        ["oi.BlockBatary 1"] = "Gniazdo baterii 1",
+        ["oi.BlockBatary 2"] = "Gniazdo baterii 2",
+        ["oi.BlockBatary 3"] = "Gniazdo baterii 3",
+        ["oi.BlockBatary 4"] = "Gniazdo baterii 4",
+        ["oi.Pumpkin"] = "Dynia",
+        ["oi.House/Door Exit"] = "Drzwi wejściowe",
+        ["oi.Quest 5/InteractiveChars"] = "Magnetyczne literki na podłodze przy lodówce",
+
+        ["t.screen"] = "Ekran urządzenia",
+        ["t.list"] = "Lista nad stołem",
+        ["t.scanner"] = "Skaner",
+        ["t.sockets"] = "Gniazda baterii",
+        ["t.platform"] = "Okrągła platforma przy stole",
+        ["t.portal"] = "Portal",
+        ["t.portal_plain"] = "Świecąca platforma przy stole",
+        ["t.figurine"] = "Figurka na półce",
+        ["t.recorder"] = "Radiomagnetofon obok telewizora",
+        ["t.hand"] = "Dłoń w oknie nad zlewem",
+        ["t.sign"] = "Napis na ścianie",
+        ["t.corridor_signs"] = "Napisy na ścianach korytarza",
+        ["t.front_door"] = "Drzwi wejściowe",
+        ["t.corridor_end"] = "Drzwi na końcu korytarza",
+        ["t.girl"] = "Postać dziewczyny",
+        ["t.bathroom_door"] = "Drzwi łazienki",
+        ["t.wall_door"] = "Drzwi za stołem",
+        ["t.table_sign"] = "Napis nad stołem",
+
+        ["sign.Hello"] = "Hejka, obok serduszko",
+        ["sign.WhoAreYou"] = "Kim jesteś?",
+        ["sign.Dys"] = "Widzisz mnie?, obok rysunek oka",
+        ["sign.Play"] = "Pobawimy się?, pod spodem uśmieszek",
+        ["sign.handwritten"] = "napis odręczny, w obrazku, którego mod nie umie przeczytać w tym języku",
+
+        ["text.screen"] = "Ekran",
+        ["text.list"] = "Lista",
+        ["text.display"] = "Wyświetlacz skrzynki",
+        ["text.sign"] = "Napis",
+        ["text.struck"] = "przekreślone",
+        ["text.table_sign"] = "Napis nad stołem",
+        ["text.fridge_letters"] = "Napis z literek na drzwiach lodówki",
+
+        ["item.ItemSpoon"] = "łyżka",
+        ["item.ItemPencil"] = "ołówek",
+        ["item.ItemBow"] = "gumka do włosów",
+        ["item.ItemBataryServer"] = "bateria serwerowa",
+        ["forms.bateria serwerowa"] = "bateria serwerowa|baterie serwerowe|baterii serwerowych",
+
+        ["d.button_waiting"] = "Świeci na czerwono i miga.",
+        ["d.button_idle"] = "Nie świeci.",
+        ["d.glows"] = "Lśni.",
+        ["d.battery_glow"] = "Pulsuje żółtym światłem.",
+        ["d.door_arrow"] = "Biała strzałka wskazuje te drzwi.",
+        ["d.flies"] = "Wokół lodówki brzęczą muchy.",
+        ["d.platform_still"] = "Nieruchoma.",
+        ["d.platform_alive"] = "Kręci się, a w górę biją z niej złote smugi światła.",
+        ["d.figurine"] = "Obraca się za tobą i świeci na czerwono.",
+        ["d.recorder"] = "Gra nagranie.",
+        ["d.hand"] = "Macha zza szyby.",
+        ["d.girl"] = "Stoi bez ruchu.",
+        ["d.corridor_signs"] = "Na ścianach, podłodze i suficie rozsiane są odręczne napisy: Kim jesteś?",
+        ["d.front_door"] = "Nieruchome.",
+        ["d.wall_door"] = "W ścianie najdalej od kuchenki, za stołem.",
+        ["d.scanner_none"] = "Płyta skanera jest pusta.",
+        ["d.scanner_outlines"] = "Na płycie: {0}.",
+        ["d.outline_empty"] = "zarys: {0}",
+        ["d.outline_ready"] = "zarys: {0}, możesz go położyć",
+        ["d.outline_placed"] = "{0} leży",
+        ["d.scanner_green"] = "Cząsteczki skanera świecą na zielono.",
+        ["d.socket_plain"] = "gniazdo {0} puste",
+        ["d.socket_blink"] = "gniazdo {0} puste, miga na czerwono",
+        ["d.socket_full"] = "gniazdo {0} z baterią, świeci na zielono",
+        ["d.sockets"] = "{0}.",
+        ["d.panel_low"] = "Na wyświetlaczu: LOW!",
+
+        ["r.struck"] = "Na liście przekreślone: {0}.",
+        ["r.placed"] = "{0} leży na skanerze.",
+        ["r.scanner_green"] = "Cząsteczki skanera świecą teraz na zielono.",
+        ["r.socket_full"] = "Bateria w gnieździe {0}. Gniazdo świeci na zielono.",
+
+        ["n.pencil"] = "ołówek",
+        ["n.spoon"] = "łyżka",
+        ["n.scrunchy"] = "gumka do włosów",
+        ["n.pencil.gen"] = "ołówka",
+        ["n.spoon.gen"] = "łyżki",
+        ["n.scrunchy.gen"] = "gumki do włosów",
+
+        ["b.open_1"] = "Obraz się rozjaśnia. Trzymasz telefon{0}.",
+        ["b.open_1_sit"] = ", siedząc na kanapie",
+        ["b.open_2"] = "Odrywasz wzrok od telefonu i rozglądasz się.",
+        ["b.open_3"] = "Wstajesz{0}.",
+        ["b.open_3_sit"] = " z kanapy",
+        ["b.arrow"] = "Strzałka wskazuje drzwi do sypialni.",
+        ["b.look_screen"] = "Gra obraca twój wzrok na ekran urządzenia.",
+        ["b.look_scanner"] = "Gra obraca twój wzrok na skaner.",
+        ["b.look_other"] = "Gra obraca twój wzrok.",
+        ["b.outlines"] = "Na płycie skanera pojawiają się blade, pulsujące zarysy łyżki, ołówka i gumki do włosów.",
+        ["b.platform_alive"] = "Platforma ożywa: kręci się, w górę biją z niej złote smugi światła.",
+        ["b.portal_in"] = "Platforma wciąga cię na środek, a obraz blednie.",
+        ["b.portal_hands"] = "Unosisz dłonie przed oczy. Obraz rwie się kolorowymi pasami, a palce drgają i się wykrzywiają.",
+        ["b.portal_dark_plain"] = "Zapada zupełna ciemność. Platforma gaśnie.",
+        ["b.light_back"] = "Wraca słabe, migoczące światło, a za oknami jest ciemno.",
+        ["b.figurine"] = "Figurka na półce w sypialni obraca się za tobą i świeci na czerwono.",
+        ["b.panel_open"] = "Otwierasz skrzynkę i przestawiasz przełączniki.",
+        ["b.panel_light"] = "Światło gaśnie i wraca, przygaszone, w odcieniu granatu.",
+        ["b.door_shakes"] = "Drzwi do łazienki trzęsą się i stukają.",
+        ["b.door_still"] = "Drzwi nieruchomieją.",
+        ["b.door_shut"] = "Drzwi za tobą zatrzaskują się.",
+        ["b.toilet_light"] = "Światło w łazience zaczyna migotać.",
+        ["b.cabinet_open"] = "Drzwiczki szafki obok umywalki same się uchylają.",
+        ["b.door_ajar"] = "Drzwi łazienki same się uchylają.",
+        ["b.corridor"] = "Za drzwiami nie ma sypialni, tylko długi, ciemny korytarz upstrzony odręcznymi napisami: Kim jesteś?",
+        ["b.corridor_girl"] = "W głębi korytarza, przy drzwiach na końcu, stoi postać dziewczyny.",
+        ["b.corridor_hide"] = "Postać chowa się za drzwiami na końcu korytarza. Drzwi się zatrzaskują.",
+        ["b.corridor_end"] = "Korytarz się skraca, drzwi na końcu są coraz bliżej.",
+        ["b.hand"] = "W oknie nad zlewem macha dłoń.",
+        ["b.hand_gone"] = "Dłoń chowa się i znika.",
+        ["b.recorder"] = "Na szafce z telewizorem, tuż obok niego, stoi radiomagnetofon i gra nagranie.",
+        ["b.flies"] = "Wokół ciebie pojawiają się muchy i lecą w stronę kuchni.",
+        ["b.portal2_in"] = "Platforma znów wciąga cię na środek.",
+        ["b.portal2_hands"] = "Unosisz dłonie przed oczy.",
+        ["b.portal2_bright"] = "Pokój na chwilę jaśnieje jak za dnia, obraz się rwie, a palce się wykrzywiają.",
+        ["b.portal2_dark"] = "Ciemność.",
+
+        ["b.front_try"] = "Naciskasz klamkę drzwi wejściowych i ciągniesz. Drzwi ani drgną.",
+        ["b.letters_fall"] = "Z górnych drzwi lodówki spadają na podłogę cztery magnetyczne literki.",
+        ["b.letters_fall_sound"] = "Coś drobnego stuka kilka razy o podłogę, {0}.",
+        ["b.letters_floor"] = "Na podłodze przy lodówce leżą cztery magnetyczne literki.",
+        ["b.letters_back"] = "Zbierasz literki z podłogi i przyczepiasz je z powrotem do drzwi lodówki.",
+    };
+
+    public static string Get(string key) => Localization.Lang.Lookup(Table, key, T);
+
+    internal static string Polish(string key) => key != null && T.TryGetValue(key, out var v) ? v : null;
+
+    internal static Localization.TextRef Ref(string key) => Localization.Lang.Ref(Table, key, T);
+
+    public static string F(string key, params object[] args)
+    {
+        string t = Get(key) ?? key;
+        try { return string.Format(t, args); } catch { return t; }
+    }
+}

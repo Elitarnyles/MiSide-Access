@@ -1,0 +1,33 @@
+# MiSide Access: built-in English texts, table "furn.location9" (Scenes\Location9\Location9Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+pokoj.stol.name = Table with the factory
+pokoj.stol.short = table with the factory
+pokoj.stol.desc = Big table with a miniature factory: furnace, pipe, press and buttons, and next to it a little pink dollhouse room with tiny furniture. The table stands in a hole torn in the wall and floor; behind it a smooth gray wall with lamps. Above the table a shelf with trinkets, under it blue cables.
+pokoj.kanapa.name = Corner sofa
+pokoj.kanapa.short = sofa
+pokoj.kanapa.desc = Corner sofa against the wall.
+pokoj.taboret_kaktus.name = Stool with a cactus
+pokoj.taboret_kaktus.short = stool with a cactus
+pokoj.taboret_kaktus.desc = Tall stool; on the seat a potted cactus.
+pokoj.taboret.name = Stool
+pokoj.taboret.short = stool
+pokoj.taboret.desc = Tall stool.
+pokoj.rosliny.name = Plants in big pots
+pokoj.rosliny.short = plants
+pokoj.rosliny.desc = Two big plants in pots, in the corners of the room.
+pokoj.szafka.name = Low cabinet with a lamp
+pokoj.szafka.short = cabinet with a lamp
+pokoj.szafka.desc = Low cabinet against the wall; on it a small lamp.
+pokoj.kij.name = Broken bat
+pokoj.kij.short = broken bat
+pokoj.kij.desc = Broken baseball bat on the floor, in two pieces.
+pokoj.okna.name = High windows
+pokoj.okna.short = windows
+pokoj.okna.desc = Big latticed windows high under the ceiling; pinkish light comes in through them.

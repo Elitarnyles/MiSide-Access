@@ -1,0 +1,90 @@
+<Project>
+
+  <!--
+    Targets shared by both builds (demo and full game). Each project sets its own GameDir: the demo build from DemoGameDir,
+    the full game build from FullGameDir (Directory.Build.props).
+  -->
+
+  <!-- Without the demo installed its build is skipped, so a plain "dotnet build" works with the full game alone. -->
+  <Import Project="src\MiSideAccess\no-demo.targets" Condition="'$(MSBuildProjectName)' == 'MiSideAccess' And !Exists('$(GameDir)')" />
+
+  <!--
+    Without this check a wrong GameDir gives hundreds of CS0246 errors about unknown types, and the real problem,
+    a single path, gets lost among them.
+  -->
+  <Target Name="CheckGameDir" BeforeTargets="BeforeBuild">
+    <Error Condition="!Exists('$(GameDir)MelonLoader\Il2CppAssemblies')"
+           Text="No interop assemblies in $(GameDir)MelonLoader\Il2CppAssemblies ($(MSBuildProjectName)). Either the game folder is wrong or the game has not been started with MelonLoader yet. Pass the folder with -p:FullGameDir=&quot;D:\SteamLibrary\steamapps\common\MiSide&quot; (for the demo -p:DemoGameDir); see docs\BUILDING.md. If the path is right, start the game once with MelonLoader installed: it generates these assemblies on the first start." />
+  </Target>
+
+  <!--
+    The version in one place: <Version> in Directory.Build.props. Core.Version in the code (spoken at the start and written
+    to MelonInfo) has to be the same; otherwise the build fails instead of producing a file that reports a wrong version.
+  -->
+  <Target Name="CheckVersion" BeforeTargets="BeforeBuild">
+    <PropertyGroup>
+      <_CoreFile>$(MSBuildThisFileDirectory)src\MiSideAccess\Core.cs</_CoreFile>
+      <_CoreText>$([System.IO.File]::ReadAllText('$(_CoreFile)'))</_CoreText>
+      <_CoreVersion>$([System.Text.RegularExpressions.Regex]::Match('$(_CoreText)', 'const string Version = &quot;([^&quot;]+)&quot;').Groups[1].Value)</_CoreVersion>
+    </PropertyGroup>
+    <Error Condition="'$(_CoreVersion)' != '$(Version)'"
+           Text="The version in Core.cs (&quot;$(_CoreVersion)&quot;) differs from &lt;Version&gt; in Directory.Build.props ($(Version)). Change both together." />
+  </Target>
+
+  <!--
+    The built-in English texts, one file per table (src\MiSideAccess\Localization\en\<table>.txt), in both builds under the
+    fixed resource name MiSideAccess.lang.en.<table>.txt, which Localization\Lang.cs reads. The path starts from this file,
+    because the full game build compiles files from the demo build's folder.
+  -->
+  <ItemGroup>
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)src\MiSideAccess\Localization\en\*.txt"
+                      LogicalName="MiSideAccess.lang.en.%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <!--
+    All interop assemblies at once instead of listing them. This folder holds only Il2Cpp*, Unity* and Assembly-CSharp,
+    so nothing collides with a .NET library.
+  -->
+  <ItemGroup>
+    <Reference Include="$(GameDir)MelonLoader\Il2CppAssemblies\*.dll">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="$(GameDir)MelonLoader\net6\MelonLoader.dll">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="$(GameDir)MelonLoader\net6\0Harmony.dll">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="$(GameDir)MelonLoader\net6\Il2CppInterop.Runtime.dll">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="$(GameDir)MelonLoader\net6\Il2CppInterop.Common.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!--
+    The game keeps the mod's file open while it runs, so this copy fails if you forget to close the game. It has to fail
+    loudly: a copy skipped in silence would mean that the next test runs the previous version.
+
+    -p:NoDeploy=true builds without copying anything to the game.
+  -->
+  <Target Name="DeployToGame" AfterTargets="Build" Condition="Exists('$(GameDir)Mods') And '$(NoDeploy)' != 'true'">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(GameDir)Mods"
+          Retries="3" RetryDelayMilliseconds="500" ContinueOnError="true">
+      <Output TaskParameter="CopiedFiles" ItemName="_DeployedFiles" />
+    </Copy>
+    <Error Condition="'@(_DeployedFiles)' == ''"
+           Text="Could not copy $(TargetFileName) to $(GameDir)Mods. Close the game and build again; the game locks the mod's file while it runs." />
+    <Message Importance="high" Text="Deployed $(TargetFileName) ($(MSBuildProjectName)) -> $(GameDir)Mods" />
+  </Target>
+
+  <!--
+    The speech library goes to UserLibs: MelonLoader adds that folder to the search path of native libraries.
+  -->
+  <Target Name="DeployNativeLibs" AfterTargets="DeployToGame" Condition="Exists('$(GameDir)UserLibs') And '$(NoDeploy)' != 'true'">
+    <!-- Copied whenever it differs from the one in lib, because a new Prism version has to reach the game. -->
+    <Copy SourceFiles="$(MSBuildThisFileDirectory)lib\prism.dll" DestinationFolder="$(GameDir)UserLibs" SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

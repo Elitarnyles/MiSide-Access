@@ -1,0 +1,122 @@
+# MiSide Access: built-in English texts, table "furn.location6" (Scenes\Location6\Location6Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- dol ---
+dol.klatka.name = Cage
+dol.klatka.short = cage
+dol.klatka.desc = A cage of metal bars under the stairs; its small padlocked door is on the basement side.
+
+# --- schody ---
+schody.schody.name = Stairs
+schody.schody.short = stairs
+schody.schody.desc = Steep wooden stairs between the basement and the door at the top.
+
+# --- dol ---
+dol.stelaz.name = Tall rack with shelves
+dol.stelaz.short = rack
+dol.stelaz.desc = A tall metal rack with shelves against the wall.
+dol.kanapa.name = Corner sofa
+dol.kanapa.short = sofa
+dol.kanapa.desc = A turquoise corner sofa, old and worn, against the wall.
+dol.kociol.name = Boiler
+dol.kociol.short = boiler
+dol.kociol.desc = A white heating boiler; a gray box with a green display on the front.
+dol.sejf.name = Safe
+dol.sejf.short = safe
+dol.sejf.desc = A safe in the wall with a keypad and a small display.
+dol.automat.name = Arcade machine
+dol.automat.short = arcade machine
+dol.automat.desc = An old arcade machine with a screen and buttons.
+dol.stolik.name = Small round table
+dol.stolik.short = small table
+dol.stolik.desc = Cans, a crate and batteries on it; a chair next to it.
+dol.krzeslo.name = Chair
+dol.krzeslo.short = chair
+dol.krzeslo.desc = A plain chair at the small round table.
+dol.siedzisko.name = Seat
+dol.siedzisko.short = seat
+dol.siedzisko.desc = A low, soft seat without a backrest.
+dol.konsole.name = Game consoles
+dol.konsole.short = consoles
+dol.konsole.desc = A few game consoles and cartridges on a box by the sofa.
+dol.kacik_kamera.name = Camera on a tripod
+dol.kacik_kamera.short = camera
+dol.kacik_kamera.desc = A corner with a camera on a tripod, studio lamps and curtains.
+dol.taboret.name = Stool
+dol.taboret.short = stool
+dol.taboret.desc = A stool in the camera corner.
+dol.regal_schody.name = Shelves by the stairs
+dol.regal_schody.short = shelves by the stairs
+dol.regal_schody.desc = Shelves packed with crates, boxes, jars and cans.
+dol.regal_monitor.name = Shelves with an old monitor
+dol.regal_monitor.short = shelves with a monitor
+dol.regal_monitor.desc = Shelves with boxes and a basket; an old monitor on one of them.
+dol.regal_narzedzia.name = Shelves with tools
+dol.regal_narzedzia.short = shelves with tools
+dol.regal_narzedzia.desc = Shelves in the corner; a toolbox, jars and boxes.
+dol.regal_metal.name = Metal shelves
+dol.regal_metal.short = metal shelves
+dol.regal_metal.desc = Open metal shelves with cans; an old monitor on the floor next to them.
+dol.regal_kat.name = Shelves in the corner
+dol.regal_kat.short = shelves in the corner
+dol.regal_kat.desc = Tall shelves in the corner of the basement; a skeleton lies on the top shelf. A bucket with a mop, a shovel and cobwebs next to them.
+dol.polki.name = Wall shelves
+dol.polki.short = shelves
+dol.polki.desc = Shelves on the wall; a chainsaw hangs on them.
+dol.kartony_klatka.name = Boxes next to the cage
+dol.kartony_klatka.short = boxes next to the cage
+dol.kartony_klatka.desc = Two boxes by the cage.
+dol.kartony.name = Stack of boxes
+dol.kartony.short = stack of boxes
+dol.kartony.desc = Boxes stacked on top of each other.
+dol.skrzynie.name = Wooden crates
+dol.skrzynie.short = crates
+dol.skrzynie.desc = Two wooden crates, one on top of the other.
+dol.skrzynka_schody.name = Wooden crate under the stairs
+dol.skrzynka_schody.short = crate
+dol.skrzynka_schody.desc = A small wooden crate under the stairs.
+dol.beczka.name = Barrel
+dol.beczka.short = barrel
+dol.beczka.desc = A blue metal barrel.
+dol.kanister_kociol.name = Gas can by the boiler
+dol.kanister_kociol.short = gas can
+dol.kanister_kociol.desc = A gas can on the floor by the boiler.
+dol.kanister_gasnica.name = Gas can by the fire extinguisher
+dol.kanister_gasnica.short = gas can
+dol.kanister_gasnica.desc = A gas can on the floor; clothes next to it.
+dol.gasnica.name = Fire extinguisher
+dol.gasnica.short = fire extinguisher
+dol.gasnica.desc = A red fire extinguisher against the wall.
+dol.drabina.name = Stepladder
+dol.drabina.short = stepladder
+dol.drabina.desc = A stepladder by the wall.
+dol.lopata.name = Shovel
+dol.lopata.short = shovel
+dol.lopata.desc = A shovel leaning against the stairs.
+dol.worek_schody.name = Trash bag by the stairs
+dol.worek_schody.short = bag
+dol.worek_schody.desc = A black trash bag.
+dol.worek_kanapa.name = Trash bag by the sofa
+dol.worek_kanapa.short = bag
+dol.worek_kanapa.desc = A black trash bag.
+dol.skrzynka_kociol.name = Fuse box by the boiler
+dol.skrzynka_kociol.short = fuse box
+dol.skrzynka_kociol.desc = A fuse box on the wall, with cables.
+dol.skrzynka_kamera.name = Fuse box by the camera corner
+dol.skrzynka_kamera.short = fuse box
+dol.skrzynka_kamera.desc = A fuse box on the wall.
+dol.skrzynka_gasnica.name = Fuse box by the fire extinguisher
+dol.skrzynka_gasnica.short = fuse box
+dol.skrzynka_gasnica.desc = A fuse box on the wall.
+dol.rury.name = Pipes under the ceiling
+dol.rury.short = pipes
+dol.rury.desc = Thick pipes run under the ceiling.
+dol.wentylacja.name = Vent with a fan
+dol.wentylacja.short = vent
+dol.wentylacja.desc = A vent in the wall; a fan turns behind it.

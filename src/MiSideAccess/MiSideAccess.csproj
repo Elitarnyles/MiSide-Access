@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Build for MiSide Demo 1.21, against the demo's interop assemblies. The version, the game folders and the shared
+    targets (references, deployment, version check) are in Directory.Build.props and Directory.Build.targets in the main
+    folder of the repository. The full game is built by src\MiSideAccess.Full\MiSideAccess.Full.csproj from the same files.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MiSideAccess</AssemblyName>
+    <RootNamespace>MiSideAccess</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GameDir>$([MSBuild]::EnsureTrailingSlash('$(DemoGameDir)'))</GameDir>
+    <!-- DEMO: parts of the game that the full version doesn't have (Game\Edition.cs). -->
+    <DefineConstants>$(DefineConstants);DEMO</DefineConstants>
+    <!--
+      The interop assemblies are full of fields that nobody assigns, which is normal here.
+      CS0162: a branch behind Edition.IsFull or IsDemo is dead in one of the builds, as intended.
+    -->
+    <NoWarn>$(NoWarn);CS0649;CS0169;CS0414;CS0162</NoWarn>
+  </PropertyGroup>
+
+</Project>

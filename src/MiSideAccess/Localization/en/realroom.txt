@@ -1,0 +1,100 @@
+# MiSide Access: built-in English texts, table "realroom" (Scenes\RealRoom\RoomStrings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.pokój = room|the room|the room
+
+# --- oi ---
+oi.Interactive Mobile = Phone on the desk
+oi.Interactive PC = Computer
+oi.Interactive Air = Model airplane on the shelves
+oi.Interactive TShip = T-shirt on the bed
+oi.Interactive TShip Tutorial = T-shirt on the bed
+oi.Interactive PhotoMe = Framed photo above the desk
+oi.Interactive PhotoTeam = Group photo on the wall
+oi.Interactive Trash = Trash by the trash can
+oi.Interactive Cubik = Rubik's cube
+oi.Interactive PhotoCat = Photo of a cat on the board
+
+# --- t ---
+t.door = Room door
+
+# --- d ---
+d.door = The closed door you came in through. Nothing to use on it.
+d.clock_time = The alarm clock shows {0}.
+
+# --- w ---
+w.yes = Check mark, yes
+w.no = Cross, no
+w.button = Button {0}
+w.open = Game window: {0} Buttons: {1}. Page Down and Page Up select, Enter presses.
+w.item = {0}, {1} of {2}
+w.chosen = Selected: {0}.
+w.waiting = The game is waiting for a choice in a window. Page Down and Page Up select, Enter presses.
+w.where = Game window in the middle of the screen: {0} Selected: {1}.
+w.look_step = Game window: {0} A mouse icon and a progress bar. The mouse turns your view; comma, period, slash and Shift slash do the same and count toward the bar.
+w.move_step = Game window: {0} The keys W, S, A and D. Arrows work the same, the mod's walking counts too.
+w.half = Bar half full.
+w.full = Bar full.
+w.use_hint = Interaction, E key and left mouse button
+w.use_key = {0}, key {1}
+w.text_prefix = Text by the T-shirt
+
+# --- b ---
+b.studio = The whole room seen from a corner, and over it the text: {0}.
+b.present = Below it: {0}.
+b.room_view = The picture brightens: the room by day, a bed under the window.
+b.message = On the desk the phone lights up: a new message.
+b.door = You're standing in this room, at the door.
+b.phone_take = You take the phone and unlock it.
+b.phone_download = You sit down on the bed with the phone.
+b.phone_play = You turn the phone sideways, and the view moves in on the black screen.
+b.back_in_room = You're in the room again. You sit on the bed, phone in hand.
+
+# --- text ---
+text.phone_screen = Phone screen
+
+# --- b ---
+b.mita_hello = Mita waves at you. She has a red sweater, a blue skirt, long dark hair and a red headband.
+b.mita_house = Behind Mita is her little house from above, with no roof.
+b.zoom_mita = The view slowly moves in on Mita. She stands with folded hands and looks at you.
+b.air = You throw the model airplane; it lands on the top shelf.
+b.zoom = The view moves in on the photo.
+b.mirror_figure = In the mirror, behind your back, a figure stands and looks at you. The picture distorts.
+b.mirror_gone = The figure in the mirror disappears. The picture clears.
+
+# --- ff ---
+ff.Sink = Cabinet under the sink
+ff.BathTumb = Tall bathroom cabinet
+ff.BedTumb 1 = Cabinet under the bedroom window
+ff.BedTumb 2 = Desk with drawers
+ff.BedTumb 3 = Nightstand
+ff.BedTumb 4 = Cabinet in the bedroom corner
+ff.HallTumb 1 = Cabinet by the living room window
+ff.HallTumb 2 = Cabinet under the TV
+ff.HallTumb 3 = Cabinet next to the armchair
+ff.HallTumb 4 = Shoe cabinet
+ff.HallTumb 5 = Dresser
+ff.HallTumb 6 = Small cabinet by the kitchen
+ff.HallTumb 7 = Low cabinet
+ff.HallTumb 8 = Small cabinet with a white top
+ff.KitchenTumb 1 = Oven
+ff.KitchenTumb 2 = Cabinets under the counter
+ff.KitchenTumb 3 = Wall cabinet above the counter
+ff.KitchenTumb 4 = Wall cabinet by the fridge
+ff.KitchenTumb 5 = Cabinet under the kitchen window
+ff.opened = open
+ff.frame = framed
+ff.empty = Empty.
+ff.coins = Coins inside.
+ff.duck = A rubber duck inside.
+ff.knife = A knife inside.
+ff.tumbes = The cabinets fall over with a crash.
+ff.saw = A chainsaw inside.
+ff.brush = A hairbrush inside.
+ff.searching = Searching: {0}.
+ff.locked = You can't open that now.

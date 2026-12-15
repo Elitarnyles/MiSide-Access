@@ -1,0 +1,345 @@
+# MiSide Access: built-in English texts, table "location7" (Scenes\Location7\Location7Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.sypialnia = bedroom
+room.sypialnia.gen = the bedroom
+room.sypialnia.ins = the bedroom
+room.lazienka = bathroom
+room.lazienka.gen = the bathroom
+room.lazienka.ins = the bathroom
+room.salon = living room
+room.salon.gen = the living room
+room.salon.ins = the living room
+room.telewizor = television room
+room.telewizor.gen = the TV room
+room.telewizor.ins = the TV room
+room.korytarze = corridors
+room.korytarze.gen = the corridors
+room.korytarze.ins = the corridors
+room.dlugi = long corridor
+room.dlugi.gen = the long corridor
+room.dlugi.ins = the long corridor
+room.kartony = box room
+room.kartony.gen = the box room
+room.kartony.ins = the box room
+room.waski = narrow corridor
+room.waski.gen = the narrow corridor
+room.waski.ins = the narrow corridor
+room.drabina = ladder room
+room.drabina.gen = the ladder room
+room.drabina.ins = the ladder room
+room.hala = hall with columns
+room.hala.gen = the hall with columns
+room.hala.ins = the hall with columns
+
+# --- t ---
+t.person = The man
+
+# --- a ---
+a.person_walks = walks with a limp
+a.person_stops = stands and looks at you
+a.person_exit = goes out the door
+
+# --- d ---
+d.person = A man in ordinary clothes; he limps on one leg.
+
+# --- a ---
+a.no_talk = You can't start talking to him with a key.
+
+# --- t ---
+t.tall = The tall figure
+
+# --- d ---
+d.tall = A very tall, elongated figure far down the corridor.
+
+# --- a ---
+a.tall_stands = stands far down the corridor
+
+# --- t ---
+t.small = Chibi
+t.small_sit = Chibi sitting against the wall
+
+# --- a ---
+a.small_runs = runs
+a.small_stands = stands
+a.small_sits = sits against the wall
+
+# --- d ---
+d.small_door = Small door with a counter: {0}, {1}.
+
+# --- small ---
+small.nomarch = The mod doesn't walk you to these targets; go there yourself with the game's movement keys, and Shift End turns you toward them.
+small.nomarch_short = Walk to the chibi yourself.
+
+# --- herd ---
+herd.intro = Herding the chibis to the small door. Don't press anything; Shift Home stops the autopilot and starts it again.
+herd.left1 = One more.
+herd.left2 = Two more.
+herd.left3 = Three more.
+herd.left4 = Four more.
+herd.leftn = {0} more.
+herd.done = Three inside, that's enough.
+
+# --- way ---
+way.arrived_door = You're at the door; Shift Enter goes through.
+
+# --- nr ---
+nr.hall = Note: not taken yet in the hall with columns: {0}, on a small box, a few segments down the corridor. Past this door there's no sure way back to the hall; take it before you leave.
+nr.ring = Note: not taken yet in the kitchen of the house: {0}, on the small TV on a cabinet. Once you get the ring back, you can't return to the kitchen.
+
+# --- oi ---
+oi.box = Box on a cabinet
+oi.cartridge = Cartridge
+oi.arcade = Arcade machine
+
+# --- t ---
+t.window = Window
+
+# --- d ---
+d.window = A window in the wall, an opening at waist height; a thicket of floor lamps in front of it.
+
+# --- t ---
+t.ladder = Ladder
+
+# --- d ---
+d.ladder = A wooden ladder by the wall; a square opening in the ceiling at the top.
+
+# --- t ---
+t.further = Rest of the corridor
+
+# --- d ---
+d.further = The narrow corridor goes on.
+
+# --- t ---
+t.lift = Small door with a counter
+
+# --- d ---
+d.lift = A small metal door near the floor, in a wall with torn wallpaper; a green counter above it, {0}.
+
+# --- t ---
+t.stairs_down = Stairs down
+
+# --- d ---
+d.stairs_down = A few wide steps down, to the lower part of the hall.
+
+# --- t ---
+t.stairs_up = Stairs up
+
+# --- d ---
+d.stairs_up = A few wide steps up, to the upper part of the hall.
+
+# --- t ---
+t.door = Door
+
+# --- d ---
+d.door_fake = A door in the wall.
+d.door_side = A door at the end of the side corridor.
+d.door_back = A door in the bedroom wall.
+
+# --- f1 ---
+f1.herd = Chibis in the room: {0}; nearest: {1}, {2}.
+f1.herd_none = No chibis in sight.
+f1.lift = Small door with a counter: {0}, {1}; counter {2}.
+f1.hall = The corridor with columns goes on farther than you can see: {0} and {1}.
+
+# --- counter ---
+counter = {0} of {1}
+
+# --- text ---
+text.small = Text above a chibi
+
+# --- b ---
+b.window = You climb through the window.
+b.box_fall = The box falls off the cabinet; little chibis spill out of it.
+b.lift_count = Counter above the small door: {0}.
+b.unlock = A lock clicks in the door next to the small door.
+b.person_pass = {0}A man limps by in the side corridor.
+b.person_stops = The man stops and turns to you.
+b.person_goes = The man walks on.
+b.person_exit = The man goes out the door at the end of the side corridor.
+b.ladder = You climb the ladder to the opening in the ceiling.
+b.ladder_done = You go through the opening and fall to the floor of the hall.
+
+# --- room ---
+room.automat = arcade room
+room.automat.gen = the arcade room
+room.automat.ins = the arcade room
+room.dsyp = bedroom
+room.dsyp.gen = the bedroom
+room.dsyp.ins = the bedroom
+room.dlaz = bathroom
+room.dlaz.gen = the bathroom
+room.dlaz.ins = the bathroom
+room.dsalon = living room
+room.dsalon.gen = the living room
+room.dsalon.ins = the living room
+room.dkuch = kitchen
+room.dkuch.gen = the kitchen
+room.dkuch.ins = the kitchen
+
+# --- t ---
+t.door_room = Door to the room
+t.mita = Mita from the cage
+t.cap = Cap-wearing Mita
+
+# --- d ---
+d.mita = The same Mita who sat behind bars earlier.
+d.cap = In a blue cap with cat ears and blue gloves.
+
+# --- a ---
+a.mita_sits_table = sits at the vanity
+a.mita_works = sits at the vanity and moves bright circles on the screen in front of her
+a.mita_walks = walks
+a.mita_stands = stands
+a.cap_sits_bed = sits on the edge of the bed
+a.cap_follows = follows you
+a.cap_walks = walks
+a.cap_stands = stands
+a.no_talk_mita = You can't talk to her now.
+cap.greet_look = You turn your eyes toward her.
+cap.greet_lost = The game didn't react to the look. Step closer and try again.
+cap.greet_far = You're too far from her. Step closer and try again.
+way.arrived_greet = You're next to her, looking her way.
+a.mita_to_door = Mita is walking past you to the door; you start walking once she's past.
+
+# --- oi ---
+oi.ring = Ring
+oi.door_exit = Door to the living room
+oi.ring_screen = Screen with a circle
+oi.armchair = Armchair
+oi.button = Red button
+oi.dance = Dance mat
+oi.books = Books
+oi.photos = Photos
+oi.photo_cat = Photo with a cat
+oi.boards = Cutting boards
+oi.apples = Apples
+oi.top_cupboard = Upper cabinet
+oi.remote = Remote
+oi.front_door = Front door
+oi.flash = Flash drive
+oi.chair = Chair at the table
+oi.guitar = Guitar
+
+# --- item ---
+item.ring = ring on your finger
+item.console = console in your hand
+
+# --- d ---
+d.door_closed = A door in the side wall, a few steps from the vanity; closed.
+
+# --- t ---
+t.door_bedroom = Door to the bedroom
+
+# --- d ---
+d.door_bedroom = An open door in the side wall, a few steps from the vanity; the bedroom beyond it.
+
+# --- ring ---
+ring.progress = Circle on the screen: {0}.
+ring.q0 = barely started
+ring.q1 = one quarter full
+ring.q2 = half full
+ring.q3 = three quarters full
+ring.q4 = almost full
+ring.full = The circle on the screen is full.
+
+# --- b ---
+b.room_enter = At the far end of the tall room Mita sits at a vanity. She raises her head and looks your way.
+b.ring_show = You hold out your hand; Mita touches your ring with a finger.
+b.ring_circles = Small green circles orbit the ring.
+b.question_icon = A speech bubble with a question mark appears above Mita's head.
+b.stands_door = Mita stands up. {0}She walks to the door.
+b.door_open = {0}At the side wall Mita opens the door. A pink bedroom beyond it.
+b.cap_jumps = Cap-wearing Mita jumps up from the bed.
+b.hands = {0}Both Mitas take each other's hands.
+b.shoulders = {0}By the bed Mita grabs Cap-wearing Mita by the shoulders.
+b.drop = {0}By the bed Mita lets her go and steps back.
+b.cap_sits = {0}On the bed Cap-wearing Mita sits down again.
+b.points_platform = Mita points at the round platform by the table with the machine, {0}.
+b.reach_hand = {0}By the bed Mita reaches out a hand to you.
+b.hand_hold = Mita takes your hand. Green light flares up around your hands.
+b.thinks = Mita stops to think.
+b.reach_ring = Mita reaches out for the ring.
+b.ring_given = You give Mita the ring.
+b.ring_work = {0}At the vanity Mita sits down. A screen with a circle floats in front of her; she moves bright circles across it.
+b.ring_done = {0}The circle on the screen fills up. Mita stands up with the ring in her hand.
+b.ring_take = Mita hands you the ring. You put it on your finger.
+b.points_door = Mita points at the door to the living room, {0}.
+b.cap_waves = Cap-wearing Mita waves you goodbye.
+b.version = The ring flares up; its text V 1.75 changes to V 1.3B.
+b.start_save = Bedroom. Mita sits at the vanity, a screen with a circle floating in front of her. {0} gets up from the bed.
+b.cap_follows = Cap-wearing Mita stands up and follows you.
+
+# --- mg ---
+mg.hammer_start = Cap-wearing Mita brings a hammer and points you to the chair at the table with the red button.
+mg.hammer_blocked = Cap-wearing Mita blocks the way out of the kitchen and points at the chair at the table.
+mg.dance_song = On the TV screen, the song: {0}.
+mg.dance_doors = The living room doors stay closed while the dance lasts.
+mg.dance_rules = Dance mat: choose a song with the game keys A and D, E confirms. The song ends by itself, even if you don't play; then Q ends the dance, and E plays again. Until the dance ends, the living room doors are closed.
+mg.hammer_rules = You can leave the kitchen after you sit down on the chair at the table; the button game ends by itself after a few rounds, even if you press nothing.
+
+# --- hm ---
+hm.intro_manual = Button: E only on the high tone. No tone, wait. Help: Shift Enter twice.
+hm.intro_auto = Button: the mod plays.
+hm.hold = You're sitting at the button.
+hm.controls_manual = E presses the button. A high tone is the green icon: press at once. No tone, don't press. Low sound: too early. F1 says the hearts. Shift Enter twice: the mod plays.
+hm.controls_auto = The mod plays: it presses when the green icon shows. Shift Home stops and resumes. F1 says the hearts.
+hm.hearts = Hearts: you {0}, Cap-wearing Mita {1}.
+hm.early_hearts = Too early. Hearts: you {0}, Cap-wearing Mita {1}.
+hm.win = You win: Cap-wearing Mita has no hearts left.
+hm.controls_never = E presses the button. A high tone is the green icon: press at once. No tone, don't press. Low sound: too early. F1 says the hearts.
+hm.lose = You lose: no hearts left. If the game doesn't let you play again, load chapter 6. Shift Enter twice hands the game to the mod.
+hm.lose_never = You lose: no hearts left. If the game doesn't let you play again, load chapter 6.
+hm.ask = Shift Enter again, and the mod plays for you.
+hm.auto_on = The mod plays.
+hm.auto_off = You play: E on the high tone.
+hm.auto_never = The button autopilot is off in setting HammerAutoPlay.
+
+# --- dn ---
+dn.intro_manual = A tone announces each sphere: left A, center S, right D. Press right after the tone. Help: Shift Enter twice.
+dn.intro_never = A tone announces each sphere: left A, center S, right D. Press right after the tone.
+dn.controls_never = A, S and D are the left, center and right side. A tone announces your sphere: left and low A, center S, right and high D. Press right after the tone. Hit: a click; missed sphere: a dull sound. Setting DanceCueLead changes how early the tone comes. F1 says the score.
+dn.timing_early = On average you press {0} milliseconds too early; DanceCueLead {1} would fit.
+dn.timing_late = On average you press {0} milliseconds too late; DanceCueLead {1} would fit.
+dn.timing_ok = On average you hit the middle of the window.
+dn.intro_auto = Mat: the mod dances.
+dn.hold = You're standing on the mat.
+dn.controls_manual = A, S and D are the left, center and right side. A tone announces your sphere: left and low A, center S, right and high D. Press right after the tone. Hit: a click; missed sphere: a dull sound. Setting DanceCueLead changes how early the tone comes. F1 says the score. Shift Enter twice: the mod dances.
+dn.controls_auto = The mod dances this song and the next ones. For your song you step onto the mat yourself, with Enter. You choose the song and the replay yourself. Shift Home stops and resumes. F1 says the score.
+dn.mita_score = Cap-wearing Mita: {0}. Your turn: Enter on the mat.
+dn.result = You {0}, Cap-wearing Mita {1}. Hits: {2} of {3}.
+dn.score_now = You {0}, Cap-wearing Mita {1}.
+dn.ask = Shift Enter again, and the mod dances for you.
+dn.auto_on = The mod dances this song and the next ones.
+dn.auto_off = Now you dance.
+dn.auto_never = The dance autopilot is off in setting DanceAutoPlay.
+
+# --- rc ---
+rc.enter = A racing arcade machine. You sit down in front of the screen; the game is loading. Escape opens this game's menu, the mod reads its items; W and S or the arrows move the selection, E selects. The exit item ends the game.
+rc.start = Race. The autopilot will drive: coins, overtaking, nitro. Press Enter to go. Shift Home stops the autopilot; then the arrows or W, S, A, D and Shift.
+rc.start_manual = Race. You're driving: arrows or W, S, A, D, and Shift is nitro. Press Enter to go. Shift Home starts the autopilot.
+rc.go = The autopilot is driving.
+rc.finish = Finish: place {0}, coins {1} of 10.
+rc.boss = Fight. The autopilot dodges attacks and rams the flying robot.
+rc.boss_manual = Fight. Dodge attacks and ram the flying robot; Shift is nitro when the robot is on the road. Shift Home starts the autopilot.
+rc.crash = Car lost, the fight starts over.
+rc.win = Boss defeated.
+rc.auto_off = Race autopilot stopped. You're steering: arrows or W, S, A, D, and Shift is nitro.
+rc.auto_on = The race autopilot is driving.
+rc.f1_race = Race: place {0}, coins {1} of 10. {2}
+rc.f1_boss = Fight: the boss has {0} of 3 left. {1}
+rc.f1_wait = Race start screen. {0}
+rc.state_auto = The autopilot drives.
+rc.state_manual = You're driving.
+rc.hold = You're playing the race on the arcade machine.
+rc.controls_manual = You're driving: arrows or W, S, A, D, and Shift is nitro. Shift Home starts the autopilot. Escape opens the game menu. F1 says the place and coins or the state of the fight.
+rc.controls = The autopilot drives. Shift Home stops and resumes it; then the arrows or W, S, A, D, and Shift is nitro. Escape opens the game menu. F1 says the place and coins or the state of the fight.
+rc.remind = The arcade machine works only until you choose a topic in the talk with Mita.
+
+# --- t ---
+t.door_to = "Door to "

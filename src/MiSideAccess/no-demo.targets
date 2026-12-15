@@ -1,0 +1,11 @@
+<Project>
+
+  <!--
+    Included by Directory.Build.targets only when the demo's folder doesn't exist: the demo build then does nothing.
+    To build for a demo in another place, pass -p:DemoGameDir="D:\SteamLibrary\steamapps\common\MiSide Demo".
+  -->
+  <Target Name="Build">
+    <Message Importance="high" Text="MiSide Demo not found in $(GameDir), its build is skipped. The full game does not need it." />
+  </Target>
+
+</Project>

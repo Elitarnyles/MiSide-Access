@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Build for the full game (MiSide 0.93L), against its interop assemblies. It has no source files of its own: it compiles
+    the same files as the demo build (src\MiSideAccess), with the constant FULL instead of DEMO. The output has the same name,
+    MiSideAccess.dll, and goes to the Mods folder of the full game. In the demo it says one sentence and turns itself off.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MiSideAccess</AssemblyName>
+    <RootNamespace>MiSideAccess</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GameDir>$([MSBuild]::EnsureTrailingSlash('$(FullGameDir)'))</GameDir>
+    <DefineConstants>$(DefineConstants);FULL</DefineConstants>
+    <NoWarn>$(NoWarn);CS0649;CS0169;CS0414;CS0162</NoWarn>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\MiSideAccess\**\*.cs" Exclude="..\MiSideAccess\obj\**;..\MiSideAccess\bin\**" />
+  </ItemGroup>
+
+</Project>

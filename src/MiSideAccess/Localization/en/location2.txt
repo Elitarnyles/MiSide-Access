@@ -1,0 +1,164 @@
+# MiSide Access: built-in English texts, table "location2" (Scenes\Location2\Location2Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.salon = living room|the living room|the living room
+room.sypialnia = bedroom|the bedroom|the bedroom
+room.łazienka = bathroom|the bathroom|the bathroom
+room.kuchnia = kitchen|the kitchen|the kitchen
+room.korytarz = corridor|the corridor|the corridor
+
+# --- oi ---
+oi.WireButtonStart/ButtonStart = Button on a cable by the machine
+oi.Scanner/ButtonScanner = Scanner button
+oi.GiveItems/Pencil = Spot for the pencil on the scanner
+oi.GiveItems/Spoon = Spot for the spoon on the scanner
+oi.GiveItems/Scrunchy = Spot for the bowknot on the scanner
+oi.ItemTake Spoon = Spoon
+oi.ItemTake Pencil = Pencil
+oi.ItemTake Bow = Bowknot (hair tie)
+oi.Electrical panel/Door = Fuse box by the front door
+oi.Scarf/Door = Cabinet next to the sink
+oi.Fridge/DoorDown = Fridge
+oi.ItemTake BataryServer = Server battery
+oi.BlockBatary 1 = Battery socket 1
+oi.BlockBatary 2 = Battery socket 2
+oi.BlockBatary 3 = Battery socket 3
+oi.BlockBatary 4 = Battery socket 4
+oi.Pumpkin = Pumpkin
+oi.House/Door Exit = Front door
+oi.Quest 5/InteractiveChars = Magnet letters on the floor by the fridge
+
+# --- t ---
+t.screen = Machine screen
+t.list = List above the table
+t.scanner = Scanner
+t.sockets = Battery sockets
+t.platform = Round platform by the table
+t.portal = Portal
+t.portal_plain = Glowing platform by the table
+t.figurine = Figurine on the shelf
+t.recorder = Boombox next to the TV
+t.hand = Hand in the window above the sink
+t.sign = Writing on the wall
+t.corridor_signs = Writing on the corridor walls
+t.front_door = Front door
+t.corridor_end = Door at the end of the corridor
+t.girl = Figure of a girl
+t.bathroom_door = Bathroom door
+t.wall_door = Door behind the table
+t.table_sign = Writing above the table
+
+# --- sign ---
+sign.Hello = Hello, with a heart next to it
+sign.WhoAreYou = Who are you?
+sign.Dys = Don't you see me?, with a drawing of an eye
+sign.Play = Wanna play?
+sign.handwritten = handwriting, in a picture the mod can't read in this language
+
+# --- text ---
+text.screen = Screen
+text.list = List
+text.display = Fuse box display
+text.sign = Text
+text.struck = crossed out
+text.table_sign = Writing above the table
+text.fridge_letters = Magnet letters on the fridge door
+
+# --- item ---
+item.ItemSpoon = spoon
+item.ItemPencil = pencil
+item.ItemBow = bowknot
+item.ItemBataryServer = server battery
+
+# --- forms ---
+forms.bateria serwerowa = server battery|server batteries
+
+# --- d ---
+d.button_waiting = It glows red and blinks.
+d.button_idle = It isn't lit.
+d.glows = It shines.
+d.battery_glow = It pulses with yellow light.
+d.door_arrow = A white arrow points at this door.
+d.flies = Flies buzz around the fridge.
+d.platform_still = Motionless.
+d.platform_alive = It spins, and golden streaks of light shoot up from it.
+d.figurine = It turns to follow you and glows red.
+d.recorder = It plays a recording.
+d.hand = It waves behind the glass.
+d.girl = She stands motionless.
+d.corridor_signs = The walls, floor and ceiling are covered in handwriting: Who are you?
+d.front_door = It doesn't move.
+d.wall_door = In the wall farthest from the stove, behind the table.
+d.scanner_none = The scanner plate is empty.
+d.scanner_outlines = On the plate: {0}.
+d.outline_empty = outline of {0}
+d.outline_ready = outline of {0}, you can put it there
+d.outline_placed = {0} lies there
+d.scanner_green = The scanner's particles glow green.
+d.socket_plain = socket {0} empty
+d.socket_blink = socket {0} empty, blinks red
+d.socket_full = socket {0} with a battery, glows green
+d.sockets = {0}.
+d.panel_low = On the display: LOW!
+
+# --- r ---
+r.struck = Crossed out on the list: {0}.
+r.placed = {0} lies on the scanner.
+r.scanner_green = The scanner's particles now glow green.
+r.socket_full = Battery in socket {0}. The socket glows green.
+
+# --- n ---
+n.pencil = the pencil
+n.spoon = the spoon
+n.scrunchy = the bowknot
+n.pencil.gen = the pencil
+n.spoon.gen = the spoon
+n.scrunchy.gen = the bowknot
+
+# --- b ---
+b.open_1 = The picture brightens. You're holding the phone{0}.
+b.open_1_sit = , sitting on the sofa
+b.open_2 = You take your eyes off the phone and look around.
+b.open_3 = You stand up{0}.
+b.open_3_sit = " from the sofa"
+b.arrow = An arrow points at the bedroom door.
+b.look_screen = The game turns your view to the machine screen.
+b.look_scanner = The game turns your view to the scanner.
+b.look_other = The game turns your view.
+b.outlines = Pale, pulsing outlines of a spoon, a pencil and a bowknot appear on the scanner plate.
+b.platform_alive = The platform comes alive: it spins, golden streaks of light shoot up from it.
+b.portal_in = The platform pulls you to its center and the picture fades.
+b.portal_hands = You raise your hands before your eyes. The picture tears into colored bands, your fingers twitch and warp.
+b.portal_dark_plain = Total darkness falls. The platform goes dark.
+b.light_back = Faint, flickering light returns, and it's dark outside the windows.
+b.figurine = The figurine on the bedroom shelf turns to follow you and glows red.
+b.panel_open = You open the fuse box and flip the switches.
+b.panel_light = The light goes out and comes back dim, tinted navy blue.
+b.door_shakes = The bathroom door shakes and rattles.
+b.door_still = The door stops moving.
+b.door_shut = The door behind you slams shut.
+b.toilet_light = The bathroom light starts to flicker.
+b.cabinet_open = The cabinet next to the sink opens a crack by itself.
+b.door_ajar = The bathroom door opens a crack by itself.
+b.corridor = Behind the door there's no bedroom, only a long, dark corridor covered in handwriting: Who are you?
+b.corridor_girl = Deep in the corridor, at the far door, stands the figure of a girl.
+b.corridor_hide = The figure hides behind the door at the end of the corridor. The door slams shut.
+b.corridor_end = The corridor shortens, the door at the end keeps coming closer.
+b.hand = In the window above the sink a hand waves.
+b.hand_gone = The hand hides and disappears.
+b.recorder = On the TV cabinet, right next to the TV, a boombox plays a recording.
+b.flies = Flies appear around you and fly toward the kitchen.
+b.portal2_in = The platform pulls you to its center again.
+b.portal2_hands = You raise your hands before your eyes.
+b.portal2_bright = For a moment the room is bright as day, the picture tears, your fingers warp.
+b.portal2_dark = Darkness.
+b.front_try = You press the handle of the front door and pull. The door doesn't budge.
+b.letters_fall = Four magnet letters fall from the top fridge door to the floor.
+b.letters_fall_sound = Something small knocks on the floor a few times, {0}.
+b.letters_floor = On the floor by the fridge lie four magnet letters.
+b.letters_back = You gather the letters from the floor and stick them back on the fridge door.

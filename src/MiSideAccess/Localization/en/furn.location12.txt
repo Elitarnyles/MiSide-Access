@@ -1,0 +1,26 @@
+# MiSide Access: built-in English texts, table "furn.location12" (Scenes\Location12\Location12Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+sypialnia.szafka_rog.desc = Low, in the corner, near the bathroom door. A potted plant on it.
+sypialnia.szafka_torby.desc = On wheels, with three shelves, against the wall next to the corner cabinet. A handbag and a school backpack lie on it.
+sypialnia.okno.desc = With curtains, above the headboard. A potted plant and a small fan on the windowsill.
+
+salon.kanapa_kuchnia.desc = In a purple and black checkerboard, with a white seat, between the window corner and the kitchen door.
+salon.stolik.desc = Low, between the sofa and the TV. Two game controllers lie on it.
+salon.pufa.desc = Soft, under the window on the bedroom side, by the bookcase.
+
+kuchnia.szafka_okno.desc = Low, under the window, a vase of roses on it. Next to it a box and a big potted plant.
+kuchnia.taboret_rog.desc = In the corner by the living room wall.
+
+sypialnia.dluga_szafka.name = Long dresser
+sypialnia.dluga_szafka.short = long dresser
+sypialnia.dluga_szafka.desc = Against the wall opposite the bed. A vase of roses stands on it, above it a shelf with a boombox and books, and higher up a clock.
+sypialnia.fotel.name = Armchair with a cushion
+sypialnia.fotel.short = armchair
+sypialnia.fotel.desc = In the corner by the living room door, next to a small round table. A cushion lies on it.

@@ -1,0 +1,248 @@
+# MiSide Access: built-in English texts, table "furn.location7" (Scenes\Location7\Location7Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- sypialnia ---
+sypialnia.lodowka.name = Fridge
+sypialnia.lodowka.short = fridge
+sypialnia.lodowka.desc = A tall turquoise fridge against the wall, out of place; a plate with a red apple on it.
+sypialnia.kosz.name = Crate
+sypialnia.kosz.short = crate
+sypialnia.kosz.desc = A blue plastic crate by the door; a beige bag inside.
+sypialnia.taboret.name = Stool
+sypialnia.taboret.short = stool
+sypialnia.taboret.desc = A wooden stool; a potted plant stands on it.
+sypialnia.lustro.name = Mirror
+sypialnia.lustro.short = mirror
+sypialnia.lustro.desc = A tall framed mirror leaning against the wall.
+sypialnia.krzeslo_obrotowe.name = Swivel chair
+sypialnia.krzeslo_obrotowe.short = swivel chair
+sypialnia.krzeslo_obrotowe.desc = A pink swivel chair on wheels, on a small beige rug; there's no desk by it.
+sypialnia.krzeslo.name = Armchair
+sypialnia.krzeslo.short = armchair
+sypialnia.krzeslo.desc = A pink armchair on wooden legs.
+sypialnia.szafka.name = Corner cabinet
+sypialnia.szafka.short = cabinet
+sypialnia.szafka.desc = A low cabinet in the corner.
+sypialnia.lampa.name = Lamp
+sypialnia.lampa.short = lamp
+sypialnia.lampa.desc = A ceiling lamp.
+
+# --- - ---
+-.drzwi_sypialnia.name = Door
+-.drzwi_sypialnia.short = door
+-.drzwi_sypialnia.desc = A door in the wall.
+
+# --- lazienka ---
+lazienka.kanapa.name = Sofa
+lazienka.kanapa.short = sofa
+lazienka.kanapa.desc = A sofa, completely out of place in a bathroom.
+lazienka.naroznik.name = Corner sofa
+lazienka.naroznik.short = corner sofa
+lazienka.naroznik.desc = It stands in the bathroom.
+lazienka.fotel.name = Armchair
+lazienka.fotel.short = armchair
+lazienka.fotel.desc = A soft armchair.
+lazienka.sedes.name = Toilet
+lazienka.sedes.short = toilet
+lazienka.sedes.desc = A toilet against the wall.
+lazienka.roslina.name = Plant
+lazienka.roslina.short = plant
+lazienka.roslina.desc = A potted plant.
+
+# --- salon ---
+salon.lampy.name = Floor lamps
+salon.lampy.short = floor lamps
+salon.lampy.desc = A thicket of tall floor lamps by the window wall; small lamps on the floor between them. The only narrow way through is level with the window.
+salon.szafka_buty.name = Shoe cabinet
+salon.szafka_buty.short = shoe cabinet
+salon.szafka_buty.desc = A narrow shoe cabinet.
+salon.szafka_kwiatek.name = Round table
+salon.szafka_kwiatek.short = round table
+salon.szafka_kwiatek.desc = Small and low.
+salon.stolik.name = Coffee table
+salon.stolik.short = small table
+salon.stolik.desc = A low coffee table.
+salon.stojak.name = Umbrella stand
+salon.stojak.short = umbrella stand
+salon.stojak.desc = An umbrella stand by the lamps.
+salon.koszyk.name = Basket
+salon.koszyk.short = basket
+salon.koszyk.desc = White, round, with a lid; it stands on the floor.
+salon.szafka.name = Cabinet
+salon.szafka.short = cabinet
+salon.szafka.desc = A low cabinet by the door.
+salon.lampa.name = Ceiling lamp
+salon.lampa.short = lamp
+salon.lampa.desc = A ceiling fan with a lamp.
+
+# --- telewizor ---
+telewizor.telewizor.name = Television
+telewizor.telewizor.short = television
+telewizor.telewizor.desc = A flat TV with a dark screen.
+telewizor.siedzisko.name = Bench
+telewizor.siedzisko.short = bench
+telewizor.siedzisko.desc = A low, soft bench in front of the TV.
+telewizor.beczka.name = Barrel
+telewizor.beczka.short = barrel
+telewizor.beczka.desc = A metal barrel.
+telewizor.karton.name = Box
+telewizor.karton.short = box
+telewizor.karton.desc = A cardboard box on the floor.
+telewizor.lampa_foto.name = Photo lamp
+telewizor.lampa_foto.short = photo lamp
+telewizor.lampa_foto.desc = A photo lamp on a tripod.
+telewizor.kanistry.name = Gas cans
+telewizor.kanistry.short = gas cans
+telewizor.kanistry.desc = Four blue gas cans in a row against the wall.
+telewizor.roslina.name = Large plant
+telewizor.roslina.short = plant
+telewizor.roslina.desc = A tall, slender little tree in a gray pot.
+telewizor.kosz.name = Trash can
+telewizor.kosz.short = trash can
+telewizor.kosz.desc = A small pink trash can by the dresser.
+telewizor.komoda.name = Dresser with a lamp
+telewizor.komoda.short = dresser
+telewizor.komoda.desc = A wooden dresser by the door, a lamp with a pink shade on it; a fire extinguisher on a shelf above.
+
+# --- korytarze ---
+korytarze.szafka_poduszka.name = Cabinet with a cushion
+korytarze.szafka_poduszka.short = cabinet with a cushion
+korytarze.szafka_poduszka.desc = A low cabinet in the corner; a cushion lies on it.
+
+# --- - ---
+-.schody_1.name = Stairs
+-.schody_1.short = stairs
+-.schody_1.desc = Stairs.
+-.schody_2.name = Stairs
+-.schody_2.short = stairs
+-.schody_2.desc = Stairs.
+-.schody_3.name = Stairs
+-.schody_3.short = stairs
+-.schody_3.desc = Stairs.
+-.schody_4.name = Stairs
+-.schody_4.short = stairs
+-.schody_4.desc = Stairs.
+
+# --- dlugi ---
+dlugi.szafa.name = Wardrobe
+dlugi.szafa.short = wardrobe
+dlugi.szafa.desc = A tall wardrobe against the wall of the side corridor.
+dlugi.szafki_nocne.name = Narrow cabinets
+dlugi.szafki_nocne.short = narrow cabinets
+dlugi.szafki_nocne.desc = White, with drawers, next to the wardrobe; a wicker box stands on one.
+dlugi.szafka_okno.name = Wooden cabinet
+dlugi.szafka_okno.short = wooden cabinet
+dlugi.szafka_okno.desc = Against the wall; two game controllers and a cup of pencils on it.
+dlugi.koszyk.name = Basket
+dlugi.koszyk.short = basket
+dlugi.koszyk.desc = White, round, with a lid; it stands on the floor.
+dlugi.roze.name = Roses
+dlugi.roze.short = roses
+dlugi.roze.desc = Roses in a vase on the floor.
+dlugi.lawka.name = Seat
+dlugi.lawka.short = seat
+dlugi.lawka.desc = A low, soft seat against the wall.
+dlugi.wiadro.name = Bucket
+dlugi.wiadro.short = bucket
+dlugi.wiadro.desc = A bucket on the floor.
+dlugi.kartony.name = Boxes
+dlugi.kartony.short = boxes
+dlugi.kartony.desc = A few boxes, one on top of another.
+dlugi.roslina.name = Plant
+dlugi.roslina.short = plant
+dlugi.roslina.desc = A potted plant.
+dlugi.lampa.name = Ceiling lamp
+dlugi.lampa.short = lamp
+dlugi.lampa.desc = A ceiling lamp.
+
+# --- - ---
+-.czlowiek.name = Man
+-.czlowiek.short = man
+-.czlowiek.desc = A man.
+
+# --- kartony ---
+kartony.szafka.name = Corner cabinet
+kartony.szafka.short = cabinet
+kartony.szafka.desc = A narrow cabinet in the corner of the room.
+kartony.stos_sciana.name = Stack of boxes against the wall
+kartony.stos_sciana.short = stack of boxes against the wall
+kartony.stos_sciana.desc = Boxes stacked on top of each other against the wall.
+kartony.stos_srodek.name = Stack of boxes in the middle
+kartony.stos_srodek.short = stack of boxes in the middle
+kartony.stos_srodek.desc = Boxes stacked in the middle of the room.
+kartony.skrzynki.name = Boxes and crates
+kartony.skrzynki.short = boxes and crates
+kartony.skrzynki.desc = Boxes and wooden crates against the wall by the door.
+kartony.kartony_drzwiczki.name = Boxes by the wall
+kartony.kartony_drzwiczki.short = boxes by the wall
+kartony.kartony_drzwiczki.desc = Two boxes against the wall.
+kartony.lampa.name = Ceiling lamp
+kartony.lampa.short = lamp
+kartony.lampa.desc = A long ceiling lamp.
+
+# --- - ---
+-.pudlo.name = Box
+-.pudlo.short = box
+-.pudlo.desc = A box.
+-.drzwiczki_plyta.name = Small door
+-.drzwiczki_plyta.short = small door
+-.drzwiczki_plyta.desc = A small door.
+
+# --- drabina ---
+drabina.fotel.name = Armchair
+drabina.fotel.short = armchair
+drabina.fotel.desc = A soft armchair.
+drabina.fotel_2.name = Second armchair
+drabina.fotel_2.short = armchair
+drabina.fotel_2.desc = A soft armchair.
+drabina.taborety.name = Stools
+drabina.taborety.short = stools
+drabina.taborety.desc = A few stools in a row against the wall with the ladder.
+drabina.lampa.name = Ceiling lamp
+drabina.lampa.short = lamp
+drabina.lampa.desc = A ceiling lamp.
+
+# --- - ---
+-.drzwi_drabina.name = Door
+-.drzwi_drabina.short = door
+-.drzwi_drabina.desc = A door.
+
+# --- hala ---
+hala.szafka.name = Cabinet
+hala.szafka.short = cabinet
+hala.szafka.desc = A cabinet against the wall.
+hala.fotel.name = Low stool
+hala.fotel.short = low stool
+hala.fotel.desc = Wooden; a potted plant stands on it.
+hala.roslina.name = Large plant
+hala.roslina.short = plant
+hala.roslina.desc = A large potted plant.
+hala.podnozki.name = Ottomans
+hala.podnozki.short = ottomans
+hala.podnozki.desc = Two soft ottomans.
+hala.karton.name = Box
+hala.karton.short = box
+hala.karton.desc = A cardboard box.
+hala.narzedzia.name = Toolbox
+hala.narzedzia.short = toolbox
+hala.narzedzia.desc = A toolbox on the floor.
+hala.skrzynki.name = Wooden crates
+hala.skrzynki.short = crates
+hala.skrzynki.desc = A few wooden crates.
+hala.monitory.name = Monitors and batteries
+hala.monitory.short = monitors
+hala.monitory.desc = Old monitors and batteries on the floor.
+
+# --- - ---
+-.schody_hala.name = Stairs
+-.schody_hala.short = stairs
+-.schody_hala.desc = Stairs.
+-.dekoracje.name = Decor
+-.dekoracje.short = decor
+-.dekoracje.desc = Decor.

@@ -1,0 +1,12 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+.vscode/
+*.zip
+dist/
+
+# Local work files: extracted game data, backups, test logs, tool output. Never published.
+.local/

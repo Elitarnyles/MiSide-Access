@@ -1,0 +1,70 @@
+# MiSide Access: built-in English texts, table "furn.location8" (Scenes\Location8\Location8Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+korytarz.dywan.name = Long rug
+korytarz.dywan.short = rug
+korytarz.dywan.desc = Long rug down the corridor; shorter ones by the doors.
+korytarz.zegar_stojacy.name = Grandfather clock
+korytarz.zegar_stojacy.short = grandfather clock
+korytarz.zegar_stojacy.desc = Tall white clock with a pendulum, on top a pot of purple flowers; at the bend.
+korytarz.szafka.name = Cabinet with trinkets
+korytarz.szafka.short = cabinet
+korytarz.szafka.desc = Low white cabinet with drawers; on it a small lamp, a portable TV, an alarm clock, books, a Rubik's cube and cosmetics.
+korytarz.zegar_scienny.name = Clock on the wall
+korytarz.zegar_scienny.short = clock on the wall
+korytarz.zegar_scienny.desc = Round clock with a pendulum on the wall above the cabinet.
+korytarz.taborety.name = Stools
+korytarz.taborety.short = stools
+korytarz.taborety.desc = Two stools against the wall.
+korytarz.stoliki.name = Small tables with roses
+korytarz.stoliki.short = small tables with roses
+korytarz.stoliki.desc = Two small tables with roses in vases.
+korytarz.zegar_cyfrowy.name = Digital clock
+korytarz.zegar_cyfrowy.short = digital clock
+korytarz.zegar_cyfrowy.desc = Small digital clock on the small table by the door.
+korytarz.rosliny.name = Plants
+korytarz.rosliny.short = plants
+korytarz.rosliny.desc = Potted plants.
+korytarz.obrazy.name = Paintings
+korytarz.obrazy.short = paintings
+korytarz.obrazy.desc = Paintings on the walls.
+korytarz.lampy.name = Lamps and chandeliers
+korytarz.lampy.short = lamps
+korytarz.lampy.desc = Lamps on the walls and chandeliers under the ceiling.
+
+pokoj.dywan.name = Long rug
+pokoj.dywan.short = rug
+pokoj.dywan.desc = Long rug through the whole room; shorter ones by the doors.
+pokoj.zegar_stojacy.name = Grandfather clock
+pokoj.zegar_stojacy.short = grandfather clock
+pokoj.zegar_stojacy.desc = Tall white clock with a pendulum, on top a pot of purple flowers; at the bend.
+pokoj.szafka.name = Cabinet with trinkets
+pokoj.szafka.short = cabinet
+pokoj.szafka.desc = Low white cabinet with drawers; on it a small lamp, a portable TV, books, a Rubik's cube and cosmetics.
+pokoj.zegar_scienny.name = Clock on the wall
+pokoj.zegar_scienny.short = clock on the wall
+pokoj.zegar_scienny.desc = Round clock with a pendulum on the wall above the cabinet.
+pokoj.taborety.name = Stools
+pokoj.taborety.short = stools
+pokoj.taborety.desc = Two stools against the wall.
+pokoj.stoliki.name = Small tables with roses
+pokoj.stoliki.short = small tables with roses
+pokoj.stoliki.desc = Two small tables with roses in vases.
+pokoj.zegar_cyfrowy.name = Digital clock
+pokoj.zegar_cyfrowy.short = digital clock
+pokoj.zegar_cyfrowy.desc = Small digital clock on the small table by the door.
+pokoj.rosliny.name = Plants
+pokoj.rosliny.short = plants
+pokoj.rosliny.desc = Potted plants.
+pokoj.obrazy.name = Paintings
+pokoj.obrazy.short = paintings
+pokoj.obrazy.desc = Paintings on the walls.
+pokoj.lampy.name = Lamps and chandeliers
+pokoj.lampy.short = lamps
+pokoj.lampy.desc = Lamps on the walls and chandeliers under the ceiling.

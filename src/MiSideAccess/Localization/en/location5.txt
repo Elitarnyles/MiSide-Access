@@ -1,0 +1,132 @@
+# MiSide Access: built-in English texts, table "location5" (Scenes\Location5\Location5Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- oi ---
+oi.radio = Radio
+oi.flash = Flashlight
+oi.scarf = Wardrobe
+oi.door = Door in the wardrobe
+oi.key = Key
+
+# --- item ---
+item.flash = flashlight in hand
+item.key = key
+
+# --- t ---
+t.mita = Mita
+t.legs = Mita's lower body
+
+# --- d ---
+d.legs = Only the lower half of Mita's body: hips, a blue pleated skirt, red stockings with stripes at the top and shoes.
+
+# --- a ---
+a.no_talk = You can't talk to her now.
+a.door = stands in the half-open bathroom door and looks toward you
+a.table = stands in the kitchen at the table
+a.knife = holds a knife
+a.knife_run = runs at you with a knife
+a.sits = sits on the floor in the corner of the kitchen, by the fridge
+a.stands = stands
+a.stands_radio = stands against the living room wall, by the dresser with the radio
+a.walks = walks
+a.runs = runs across the living room
+a.kicks = kicks the wall
+a.no_talk_legs = You can't talk to that.
+
+# --- t ---
+t.front_door = Front door
+
+# --- d ---
+d.front_door = Closed.
+
+# --- t ---
+t.wall_door = Door next to the entrance
+
+# --- d ---
+d.wall_door = In the same wall as the entrance, to its left, near the corner.
+d.wardrobe_open = Open. Deep inside, in place of the back wall, a door.
+d.door_locked = Locked.
+d.door = Deep in the open wardrobe, in place of the back wall.
+d.caption = Aim at it and the game shows the caption: {0}.
+
+# --- f ---
+f.chairs = Chairs on the floor
+f.chairs_d = Thrown in the way, lying where they fell.
+f.hanged = Body on a rope
+f.hanged_d = A gray human figure hangs on a rope in the middle of the bathroom.
+
+# --- door ---
+door.held = The door won't give.
+door.wall = You can't go any farther.
+
+# --- f1 ---
+f1.dark = Dark.
+f1.dark_hand = Darkness all around; only your flashlight shines.
+f1.light = Light {0}, {1}, {2}.
+f1.light_and = " Another {0}, {1}, {2}."
+
+# --- loc ---
+loc.łazienka = in the bathroom
+loc.salon = in the living room
+loc.sypialnia = in the bedroom
+loc.kuchnia = in the kitchen
+
+# --- heard ---
+heard.mita = Mita's muffled voice, {0}.
+heard.someone = A muffled voice, {0}.
+
+# --- text ---
+text.play = Writing on the door
+text.play_t = Want to play?
+text.afraid = Writing around the door
+text.afraid_t = Are you scared?
+text.find = Writing on the walls
+text.find_t = Find me
+text.count = {0}; {1} of these
+
+# --- b ---
+b.open = The darkness lifts. It's night, the bedroom is half dark. In front of you a wardrobe.
+b.dark_note = It's dark, so the target list, descriptions and writing cover only what some light falls on and what's right next to you. F1 says where you can see light.
+b.mita_hide = Mita steps back behind the bathroom door. The door closes.
+b.wardrobe_open = You open the wardrobe. Inside, in place of the back wall, there's a door.
+b.door_locked = The handle won't turn. The door is locked.
+b.radio = You turn off the radio.
+b.hand = Deep in the kitchen, in the sink under the window, a flashlight shines.
+b.hand_drop = Someone's hand lifts the flashlight from the sink, shines it right at you, leaves it in the sink and disappears.
+b.flash = You take the flashlight. The lights in the house go out; only your flashlight shines.
+b.chair_moves = The chair at the table slides back by itself.
+b.chair_falls_near = Right next to you, {0}, a chair crashes down.
+b.chair_falls_at = A chair crashes down, {0} from you, {1}.
+b.chair_falls_more1 = One more chair falls.
+b.chair_falls_more_few = {0} more chairs fall.
+b.chair_falls_more_many = {0} more chairs fall.
+b.toilet_open = In the bathroom a red light comes on. The bathroom door slowly opens.
+b.hanged = In the bathroom a gray human figure hangs on a rope.
+b.hanged_rush = The body lunges at you and disappears.
+b.toilet_slam = The bathroom door slams shut.
+b.hanged_gone = The body in the bathroom is gone.
+b.trap_push = Something pushes you into the bathroom.
+b.mirror = In the mirror you see Mita, different than usual. She's {0}, coming closer.
+b.mirror_behind = behind your back
+b.mirror_at = {0}
+b.trap_dark = The bathroom light goes out.
+b.mirror_break = The mirror cracks.
+b.hands = The door opens a crack, and someone's hands slip through the gap.
+b.slam = The door slams on the hands, again and again. Blood pours, and fingers fall to the floor.
+b.slam_pixel = The door slams on the hands, again and again. A mosaic of pixels covers the spot.
+b.hands_gone = The hands disappear, and the door closes.
+b.knife = Mita takes a knife from the table. Her face turns ghastly: pale, with empty eyes and black streaks.
+b.knife_far = Mita takes a knife from the table.
+b.kitchen_shut = The kitchen door slams shut by itself.
+b.sit_move = Mita bends low.
+b.knife_run = From the door Mita runs straight at you with a knife, her face ghastly and pale.
+b.glitch = Mita breaks into flickering pixels and disappears.
+b.glitch_only = The picture breaks up into static.
+b.dots = On the living room wall two white dots glow.
+b.kick = Mita's lower body kicks the wall by the narrow cabinet.
+b.key = On the narrow bedroom cabinet lies a key.
+b.unlock = You unlock the door with the key.

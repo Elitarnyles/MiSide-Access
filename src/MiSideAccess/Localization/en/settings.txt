@@ -1,0 +1,125 @@
+# MiSide Access: built-in English texts, table "settings" (Localization\SettingsStrings.cs).
+# Descriptions of the entries in MelonPreferences.cfg. {0} is the name of the key KeyItemRead, {1} of the key KeyUse.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+
+# --- General and diagnostics ---
+Enabled = The mod's speech. false: the mod is silent but still writes its log.
+Language = The mod's language. auto: the same as in the game. pl or en: always that one. Another code: a language pack from the folder UserData/MiSideAccess/lang.
+AllowSapi = true: when no screen reader is running, the mod speaks with a Windows voice.
+VerboseLogging = A detailed log. Useful for bug reports.
+LogKeys = Write pressed keys to the log. Useful for bug reports.
+LogDir = The folder for the mod's logs. Empty: UserData/MiSideAccess/logs.
+
+# --- Speech ---
+SpeechCharsPerSecond = Your screen reader's speed in characters per second. Raise it when the mod repeats what you already heard. Lower it when something gets lost.
+SpeakHints = Short hints about keys, at start-up and on new screens.
+SpeakRoles = Say the kind of menu item, for example slider.
+SpeakPositionInList = Say the place in a list, for example 5 of 10.
+SpeakerNameEveryLine = true: the name before every line. false: only when the speaker changes.
+SpeakDialogueReady = Say when a line is finished and the game waits for Space.
+ReplaceEmoticons = Say emoticons in the game's text as words.
+SpeakSceneBeats = Short descriptions of what can be seen but not heard.
+SpeakWorldTextAuto = true: the mod reads texts in the game world by itself. false: only when you describe the target.
+SameTextsOnce = Read repeated texts once, with their number.
+DescribeFaces = Say when a character nearby changes expression.
+ReadOverheadTexts = Read short texts that appear for a moment in the game world.
+BackgroundChatter = Conversations in the background. background: only when nothing else is being said. history: not read aloud, only kept in the history. thread: like the main conversation.
+LoadingWarningEveryTime = true: the warning from the loading screen at every loading. false: once each time you start the game.
+TranslateUntranslated = When the Polish game leaves a text in English, the mod adds a Polish translation. Works only in Polish.
+ReadUntranslatedOriginal = When the Polish game shows only question marks instead of a line, the mod adds the English original.
+
+# --- Character voices ---
+VoiceLineMode = Lines with a voice recording. auto: the mod says only the name, and reads the whole line when the voices are in another language than the text. read: always the whole line. speaker: always only the name.
+VoicedSpeakerName = The name before a voiced line. every: always. change: when the speaker changes. never: no name.
+
+# --- Menu and phone ---
+WarnNewGameOverwrites = Say that a new game will replace the saved game.
+ConfirmNewGame = A new game needs a second press when there is a saved game.
+PauseArrows = Arrows and Enter work in the pause menu.
+ParkMouseCursor = Move the mouse cursor away from buttons, so that it does not change the selection.
+PhoneArrowsAsList = On the phone, up and down arrows move through the items.
+MinigameExitDoubleBackspace = Leaving a mini-game on the phone needs a second press.
+
+# --- Walking ---
+DoorNamesFromStart = true: doors have the name of the room behind them from the start. false: only after you go through them.
+SpeakAheadAfterTurn = After a turn, say what is straight ahead.
+FollowMovingCharacter = true: when you walk to a character who is moving, the mod keeps following. false: the walk ends next to the character.
+SightRule = In places with a limited view, speak only about what can really be seen.
+RemoteUseFacesTarget = Using something from a distance first turns your view to it.
+ConfirmRemoteUse = Using something from a distance needs a second press.
+ConfirmEmergencyKeys = Moving straight to a target needs a second press.
+AllowNudges = When you get stuck, the mod may move you one step to a free spot.
+ConfirmWarnedUse = Something the game warns about on the screen needs a second press.
+GameWayTarget = In mazes and similar places the list has the target Way forward.
+TeleportWhereLimited = Moving straight to a target also works in mazes and similar places.
+CollectiblesOnList = Help with collecting everything, for a second playthrough. It reveals where hidden things are.
+
+# --- Mod sounds ---
+SoundVolume = The volume of the mod's sounds, from 0 to 100.
+SpatialSounds = Where you walk without guidance, sounds tell you the direction. Best with headphones.
+SpatialPathTurns = true: the sound guides you turn by turn. false: it points straight at the target.
+SpatialThroughWalls = You hear a moving target through walls too.
+SpatialAlertCue = Two falling tones when the game shows something important without a sound.
+SpatialNoticeCue = A chime when the game suddenly changes the whole picture without a sound.
+SoundAttackCue = A danger signal in reaction games.
+SoundHitCue = A hit signal in reaction games.
+SoundWallCue = A wall signal in reaction games.
+SoundPathCorners = In reaction games the sound leads you around obstacles. false: straight to the target.
+
+# --- Autopilots ---
+SequenceAutoGuide = The autopilot controls your character in sneaking, herding and escapes. Shift {0} stops and resumes it.
+EscapeReleaseGrab = When someone grabs you during an escape with the autopilot, the mod presses the game's key itself.
+RunAutoGuide = The autopilot runs obstacle courses. Shift {0} stops and resumes it.
+ArenaAutoPlay = The autopilot plays the arena with levers. Shift {0} stops and resumes it.
+TurretAutoAim = The autopilot aims the cannon. Shift {0} stops and resumes it.
+ShooterAutoPlay = The autopilot plays the short shooter during the game. Shift {0} stops and resumes it.
+LeverAutoPull = At a lever with a countdown, the mod presses the key at the right moment itself.
+KettleAuto = The mod does two actions that need smooth mouse movement itself.
+PuzzleAutoSolve = The autopilot for puzzles without a time limit. on demand: Shift {1} twice. always: it solves them itself. never: off.
+LinesAutoSolve = The autopilot for the line puzzle: on demand, always or never. It works like PuzzleAutoSolve.
+HammerAutoPlay = The autopilot for the reaction game with a button: on demand, always or never. It works like PuzzleAutoSolve.
+DanceAutoPlay = The autopilot for the rhythm game: on demand, always or never. It works like PuzzleAutoSolve.
+PenguinsAutoPlay = true: the autopilot plays the penguin game from the start. false: Shift {0} turns it on.
+FightAutoPlay = true: the autopilot fights from the start in the fighting game at the TV. false: Shift {0} turns it on.
+SnakeAutoPlay = true: the autopilot plays the snake game from the start. false: Shift {0} turns it on.
+QuadLinerAutoPlay = true: the autopilot plays the action game on the computer from the start. false: Shift {0} turns it on.
+TetrisAutoPlay = true: the autopilot plays the handheld console from the start. false: Shift {0} turns it on.
+RaceAutoPlay = true: the autopilot drives in the arcade racing game from the start. false: Shift {0} turns it on.
+ArcadeShooterAutoPlay = true: the autopilot plays the arcade shooter from the start. false: Shift {0} turns it on.
+ArcadeShooterAutoRetry = When the autopilot plays, the arcade shooter starts again after a hit, at most eight times.
+
+# --- Mini-games you play yourself ---
+TurnRelevantFirst = In turn-based games, first the number that matters now.
+LinesCrossHint = In the line puzzle, say whether the straight way to a point is free.
+DanceCueLead = How many milliseconds early the tone sounds in the rhythm game, from 100 to 1500.
+NovelEnterNext = In the reading game, Enter moves to the next line. false: only Space.
+ArcadeCtrlClick = true: in mouse mini-games left Control clicks, as in the game. false: you can use it to silence your screen reader.
+
+# --- Keys ---
+KeyHelp = The keys that work in the current place. Key names in this file are for example PageUp, Comma, LeftBracket. An empty value turns a key off.
+KeyInfo1 = First question: where you are.
+KeyInfo2 = Second question: what is selected or in front of you.
+KeyInfo3 = Third question: the whole screen, or what you carry.
+KeyInfo4 = Fourth question: the goal.
+KeyItemPrev = Previous item or target.
+KeyItemNext = Next item or target.
+KeyItemRead = Repeat the item or target. With Shift: walk to the target.
+KeyItemDescribe = Describe the item or target. With Shift: look at the target.
+KeyUse = Use. With Shift: go through a door.
+KeyRemoteUse = Use from a distance.
+KeyWhere = Which room or place you are in.
+KeyTurnLeft = Turn left.
+KeyTurnRight = Turn right.
+KeyTurnBack = Turn around. With Shift: look all around.
+KeyCrouch = Crouch or stand up.
+KeyBack = Go back one screen.
+KeyResetDefault = Restore a slider's default value.
+KeyHistoryBack = An earlier sentence from the history. With Shift: the oldest.
+KeyHistoryForward = A later sentence from the history. With Shift: the latest.
+KeySilence = Silence the mod in menus. Right Control always does this.
+KeyToggleSpeech = With left Alt: turn the mod's speech off or on.
+KeySoundDown = With left Alt: the mod's sounds quieter.
+KeySoundUp = With left Alt: the mod's sounds louder.
+KeyDump = Save the game state for a bug report.
+KeySelfTest = The mod's self-test.

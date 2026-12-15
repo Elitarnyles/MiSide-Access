@@ -1,0 +1,222 @@
+# MiSide Access: built-in English texts, table "furn.location4" (Scenes\Location4\Location4Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- kuchnia ---
+kuchnia.lodowka.desc_full = Mint green, with two doors, against the left wall, at the far end of the kitchen by the end of the counter; cabinets hang above it. On the top door, magnet letters and a sheet of paper under a red magnet.
+kuchnia.okno_zlew.desc_full = With a wooden blind pulled up, above the sink.
+
+# --- lazienka ---
+lazienka.umywalka.name = Sink with a mirror
+lazienka.umywalka.short = sink with a mirror
+lazienka.umywalka.desc = On a cabinet, against the wall to the left of the entrance. Above it a mirror and a small lamp, on the edge a mug with toothbrushes.
+lazienka.szafka.short = cabinet next to the sink
+lazienka.szafka.desc = Tall shelves, about eye height, between the sink and the door. At the bottom open shelves with a plastic basin, higher up a cabinet with doors, on top a plant.
+lazienka.kosz.name = Laundry basket
+lazienka.kosz.short = laundry basket
+lazienka.kosz.desc = Round, by the door, to the left of the entrance. Some clothing lies on top.
+lazienka.prysznic.name = Shower
+lazienka.prysznic.short = shower
+lazienka.prysznic.desc = In the corner opposite the entrance, on the left, with glass walls.
+lazienka.sedes.name = Toilet
+lazienka.sedes.short = toilet
+lazienka.sedes.desc = With a tank, in the corner opposite the entrance, on the right. A brush next to it, paper on the wall, high above it a small shelf with a plant.
+lazienka.pralka.name = Washing machine
+lazienka.pralka.short = washing machine
+lazienka.pralka.desc = With a round window, just to the right of the entrance.
+lazienka.regal.name = Shelves above the washing machine
+lazienka.regal.short = shelves above the washing machine
+lazienka.regal.desc = Narrow and tall, at the door wall, above the washing machine. On them a basin, a towel and cosmetics.
+lazienka.niska_szafka.name = Low cabinet with shelves
+lazienka.niska_szafka.short = low cabinet
+lazienka.niska_szafka.desc = Against the right wall, between the washing machine and the toilet. On the shelves a towel, a box and cosmetics, above it a small picture.
+lazienka.suszarka.name = Towel rack
+lazienka.suszarka.short = towel rack
+lazienka.suszarka.desc = Tubular, with a white towel, on the wall opposite the entrance, a low shelf under it.
+lazienka.kratka.name = Vent
+lazienka.kratka.short = vent
+lazienka.kratka.desc = Large, low on the right wall, held by four screws.
+
+# --- sypialnia ---
+sypialnia.lozko.name = Bed
+sypialnia.lozko.short = bed
+sypialnia.lozko.desc = Large, double, with pillows, its headboard under the window.
+sypialnia.lawka.name = Bench at the foot of the bed
+sypialnia.lawka.short = bench
+sypialnia.lawka.desc = Low and soft, with a cushion. Shoes stand on the floor next to it.
+sypialnia.szafka_nocna.name = Nightstand
+sypialnia.szafka_nocna.short = nightstand
+sypialnia.szafka_nocna.desc = By the headboard, on the wardrobe side. A lamp and an alarm clock on it.
+sypialnia.lustro.name = Standing mirror
+sypialnia.lustro.short = standing mirror
+sypialnia.lustro.desc = Tall, against the window wall, between the nightstand and the wardrobe. Nothing is reflected in it.
+sypialnia.szafa.name = Wardrobe
+sypialnia.szafa.short = wardrobe
+sypialnia.szafa.desc = Tall, two doors, against the wall to the right of the entrance, in the corner by the window. A school uniform hangs on its side.
+sypialnia.kosz.name = Basket by the wardrobe
+sypialnia.kosz.short = basket
+sypialnia.kosz.desc = Tall, on the floor, between the wardrobe and the vanity.
+sypialnia.toaletka.name = Vanity with a mirror
+sypialnia.toaletka.short = vanity
+sypialnia.toaletka.desc = Against the wall to the right of the entrance, between the basket and the armchair. Cosmetics, a lamp and a small vase with a flower on top.
+sypialnia.taboret.name = Stool by the vanity
+sypialnia.taboret.short = stool
+sypialnia.taboret.desc = Round, in front of the vanity.
+sypialnia.biurko.name = Desk with a computer
+sypialnia.biurko.short = desk
+sypialnia.biurko.desc = Against the window wall, in the corner to the left of the entrance. A monitor, keyboard, mouse, headphones and a lamp. A trash can next to it, shelves above it.
+sypialnia.krzeslo.name = Desk chair
+sypialnia.krzeslo.short = desk chair
+sypialnia.krzeslo.desc = With a backrest, in front of the desk.
+sypialnia.szafka_waska.name = Narrow cabinet against the kitchen wall
+sypialnia.szafka_waska.short = narrow cabinet
+sypialnia.szafka_waska.desc = Against the wall to the left of the entrance, about halfway along the room. Boxes stand on the floor next to it, closer to the door; a small picture hangs above.
+sypialnia.stolik.name = Small round table with a lamp
+sypialnia.stolik.short = small round table
+sypialnia.stolik.desc = Against the door wall, between the cart with bags and the long dresser.
+sypialnia.szafka_rog.name = Corner cabinet by the armchair
+sypialnia.szafka_rog.short = corner cabinet
+sypialnia.szafka_rog.desc = Low, in the corner to the right of the entrance, next to the armchair. A potted plant stands on it.
+sypialnia.szafka_torby.name = Cart with bags
+sypialnia.szafka_torby.short = cart with bags
+sypialnia.szafka_torby.desc = White, on wheels, with three shelves, against the door wall, next to the corner cabinet. A handbag and a school backpack lie on it.
+sypialnia.okno.name = Window above the bed
+sypialnia.okno.short = window
+sypialnia.okno.desc = With curtains, above the headboard. On the windowsill a teddy bear, a potted plant and a small fan.
+
+# --- salon ---
+salon.kanapa.name = Large sofa
+salon.kanapa.short = large sofa
+salon.kanapa.desc = Light, with cushions, in the middle of the living room, facing the TV.
+salon.kanapa_kuchnia.name = Sofa against the kitchen wall
+salon.kanapa_kuchnia.short = sofa against the kitchen wall
+salon.kanapa_kuchnia.desc = Green, with striped cushions, between the bedroom door and the kitchen door.
+salon.fotel.name = Armchair
+salon.fotel.short = armchair
+salon.fotel.desc = Large, in the corner, near the bathroom door.
+salon.lampa.name = Floor lamp
+salon.lampa.short = floor lamp
+salon.lampa.desc = Tall, between the armchair and the bathroom door.
+salon.stolik.name = Coffee table
+salon.stolik.short = coffee table
+salon.stolik.desc = Low, between the sofa and the TV. On it lie two game controllers, a remote and books.
+salon.telewizor.name = Television on a cabinet
+salon.telewizor.short = television
+salon.telewizor.desc = A large TV on a low cabinet against the window wall, between the windows. A console in the cabinet, a shelf with speakers above the TV, a clock higher up.
+salon.okno_lazienka.name = Window on the bathroom side
+salon.okno_lazienka.short = window on the bathroom side
+salon.okno_lazienka.desc = With curtains, to the right of the TV as you face it.
+salon.okno_kuchnia.name = Window on the kitchen side
+salon.okno_kuchnia.short = window on the kitchen side
+salon.okno_kuchnia.desc = With curtains, to the left of the TV as you face it.
+salon.pufa.name = Ottoman under the window
+salon.pufa.short = ottoman
+salon.pufa.desc = Soft, under the window on the kitchen side.
+salon.regal.name = Bookcase
+salon.regal.short = bookcase
+salon.regal.desc = Tall, in the corner under the window on the bathroom side, full of books and binders.
+salon.stolek.name = Low stool by the bookcase
+salon.stolek.short = low stool
+salon.stolek.desc = Next to the bookcase. On it a wicker box and a potted plant.
+salon.komoda.name = Dresser against the bathroom wall
+salon.komoda.short = dresser
+salon.komoda.desc = Between the bookcase and the bathroom door. Higher up a shelf with a plant, small pictures next to it.
+salon.roslina_okno.name = Small table with a vase under the window
+salon.roslina_okno.short = small table with a vase
+salon.roslina_okno.desc = Small, round, under the window on the bathroom side. A few twigs in the vase.
+salon.roslina_pufa.name = Tall plant next to the ottoman
+salon.roslina_pufa.short = tall plant
+salon.roslina_pufa.desc = In a pot, under the window on the kitchen side, right next to the ottoman, closer to the bedroom door.
+salon.szafka_kanapa.name = Cabinet with a lamp by the sofa
+salon.szafka_kanapa.short = cabinet by the sofa
+salon.szafka_kanapa.desc = Low, at the end of the large sofa, on the bathroom side.
+salon.szafka_fotel.name = Cabinet with a potted plant next to the armchair
+salon.szafka_fotel.short = cabinet next to the armchair
+salon.szafka_fotel.desc = Low, with a potted plant, against the wall between the armchair and the entryway.
+salon.szafka_mala.name = Small cabinet with a lamp by the kitchen door
+salon.szafka_mala.short = small cabinet with a lamp
+salon.szafka_mala.desc = With a lamp and books, right next to the kitchen door, on the window side.
+salon.szafka_dluga.name = Long cabinet with a potted plant by the kitchen door
+salon.szafka_dluga.short = long cabinet with a potted plant
+salon.szafka_dluga.desc = Low, against the entryway wall, between the way to the entryway and the corner by the kitchen door. A potted plant and a framed picture on it, an air conditioner high above.
+
+# --- kuchnia ---
+kuchnia.regalik.name = Stepped shelf
+kuchnia.regalik.short = stepped shelf
+kuchnia.regalik.desc = Low, shaped like steps, with books, against the wall to the left of the entrance, between the box with the teddy bear and the stool under the window.
+
+# --- salon ---
+salon.szafa.name = Wardrobe in the entryway
+salon.szafa.short = wardrobe in the entryway
+salon.szafa.desc = Tall, built in, opposite the shoe cabinet.
+salon.szafka_buty.name = Shoe cabinet
+salon.szafka_buty.short = shoe cabinet
+salon.szafka_buty.desc = In the entryway. On it and next to it shoes, boxes, a lamp and a potted plant.
+salon.wieszak.name = Coat rack with clothes
+salon.wieszak.short = coat rack with clothes
+salon.wieszak.desc = On the wall next to the front door, with clothes on it. An umbrella stand below.
+salon.skrzynka.short = fuse box
+salon.skrzynka.desc = With a flap, on the wall next to the front door, about chest height.
+
+# --- kuchnia ---
+kuchnia.kuchenka.name = Stove
+kuchnia.kuchenka.short = stove
+kuchnia.kuchenka.desc = With an oven, at the far end of the kitchen, in the right corner, a range hood above it. A kettle on the burner.
+kuchnia.blat.name = Kitchen counter with cabinets
+kuchnia.blat.short = counter with cabinets
+kuchnia.blat.desc = Long, against the wall opposite the entrance, from the stove to the fridge. Wall cabinets above the part by the stove. A cutting board and a small vase on the counter.
+kuchnia.zlew.name = Sink under the window
+kuchnia.zlew.short = sink
+kuchnia.zlew.desc = In the counter, under the window, with a faucet.
+kuchnia.wyspa.name = Kitchen island
+kuchnia.wyspa.short = kitchen island
+kuchnia.wyspa.desc = A freestanding counter with cabinets between the counter under the window and the table. A plate of apples on it, a trash can at the end closer to the stove.
+kuchnia.lodowka.short = fridge
+kuchnia.koszyki.name = Small shelves with vegetable baskets
+kuchnia.koszyki.short = small shelves with baskets
+kuchnia.koszyki.desc = Low, next to the fridge, under the window. A crate next to them.
+kuchnia.taboret_okno.name = Stool under the window next to the fridge
+kuchnia.taboret_okno.short = stool
+kuchnia.taboret_okno.desc = Under the window, not far from the fridge.
+kuchnia.stol.name = Table with four chairs
+kuchnia.stol.short = table with chairs
+kuchnia.stol.desc = A kitchen table with a pink tablecloth and a salt shaker, in the middle of the near part of the kitchen. Four chairs around it, two on each long side.
+kuchnia.szafka_okno.name = Cabinet under the window by the table
+kuchnia.szafka_okno.short = cabinet under the window
+kuchnia.szafka_okno.desc = Low, under the window, a vase of roses on it. Next to it a box with a teddy bear and a large potted plant.
+kuchnia.telewizor.name = Small TV on a cabinet
+kuchnia.telewizor.short = small TV
+kuchnia.telewizor.desc = On a cabinet with a lace doily, against the door wall, to the left of the entrance. A potted plant next to it, a shelf with books above it.
+kuchnia.szafka_lampka.name = Cabinet with a lamp against the right wall
+kuchnia.szafka_lampka.short = cabinet with a lamp
+kuchnia.szafka_lampka.desc = Against the wall to the right of the entrance, behind the stool with a potted plant. A box next to it.
+kuchnia.taboret_doniczka.name = Stool with a potted plant
+kuchnia.taboret_doniczka.short = stool with a potted plant
+kuchnia.taboret_doniczka.desc = Against the wall to the right of the entrance, not far from the door. A potted plant stands on it.
+kuchnia.okno_zlew.name = Window above the sink
+kuchnia.okno_zlew.short = window above the sink
+kuchnia.okno_lodowka.name = Window next to the fridge
+kuchnia.okno_lodowka.short = window next to the fridge
+kuchnia.okno_lodowka.desc = With curtains, in the wall to the left of the entrance, not far from the fridge.
+kuchnia.okno_stol.name = Window by the table
+kuchnia.okno_stol.short = window by the table
+kuchnia.okno_stol.desc = With curtains, in the wall to the left of the entrance, above the cabinet with roses. A small shelf with books and a clock on the wall next to it.
+
+# --- sypialnia ---
+sypialnia.dluga_szafka.name = Long dresser
+sypialnia.dluga_szafka.short = long dresser
+sypialnia.dluga_szafka.desc = Against the door wall, opposite the bed. A vase of roses on it, a shelf with a boombox and books above, a clock higher up.
+sypialnia.stolik_karty.name = Low table with cards
+sypialnia.stolik_karty.short = low table
+sypialnia.stolik_karty.desc = Square, on the rug, between the long dresser and the bench at the foot of the bed. Cards and a token lie on it.
+sypialnia.fotel.name = Armchair with a cushion
+sypialnia.fotel.short = armchair
+sypialnia.fotel.desc = Large, against the wall to the right of the entrance, between the corner cabinet and the vanity. A cushion lies on it.
+sypialnia.polka.name = Wall shelf by the door
+sypialnia.polka.short = shelf by the door
+sypialnia.polka.desc = On the wall to the left of the entrance, just past the door, about eye height. Boxes and books on it, a small picture above.

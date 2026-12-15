@@ -1,0 +1,835 @@
+# MiSide Access: built-in English texts, table "core" (Localization\Strings.cs).
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish, and the mod log gets one LANG-MISSING line per key.
+
+# --- start ---
+msg.ready = MiSide Access ready, version {0}.
+msg.ready_full = MiSide Access ready, version {0}, for the full game.
+msg.language_changing = Changing language, one moment.
+
+# --- language screen ---
+screen.language = Language and voice selection.
+lang.section.languages = Language
+lang.section.voices = Voice
+lang.apply = Continue, button
+lang.hint = Up and down arrows move through the list, left and right switch between languages, voices and the Continue button, a letter jumps to a language, Enter selects.
+lang.no_letter = No language starting with {0}.
+f1.language = Language and voice selection. {0}, {1}.
+f1.position_forms = item|items
+state.selected = selected
+state.community = fan translation
+state.position = {0} of {1}
+msg.list_empty = list empty
+hist.selected_language = Language selected: {0}.
+hist.selected_voice = Voice selected: {0}.
+
+# --- game languages, by folder name in Data\Languages ---
+lang.Arabic = Arabic
+lang.Arabic (Egyptian) = Egyptian Arabic
+lang.Belorussian = Belarusian
+lang.Belarusian = Belarusian
+lang.Bulgarian = Bulgarian
+lang.ChineseSimplified = Simplified Chinese
+lang.ChineseTraditional = Traditional Chinese
+lang.Croatian = Croatian
+lang.Czech = Czech
+lang.English = English
+lang.Filipino = Filipino
+lang.French = French
+lang.German = German
+lang.Hungarian = Hungarian
+lang.Indonesia = Indonesian
+lang.Italian = Italian
+lang.Japanese = Japanese
+lang.Kazakh = Kazakh
+lang.Korean = Korean
+lang.Nederlands = Dutch
+lang.Persian = Persian
+lang.Polish = Polish
+lang.Portugues Portugal = European Portuguese
+lang.Portuguese - Brasil = Brazilian Portuguese
+lang.Português-Brasil = Brazilian Portuguese
+lang.Pre-revolutionary_Russian = Pre-revolutionary Russian
+lang.Pre-revolutionaryRussian = Pre-revolutionary Russian
+lang.Romanian = Romanian
+lang.Russian = Russian
+lang.Serbian (Latin) = Serbian in Latin script
+lang.Slovak = Slovak
+lang.Spanish - Latin America = Latin American Spanish
+lang.Spanish (LatinAmerica) = Latin American Spanish
+lang.Spanish (Spain) = European Spanish
+lang.Swedish = Swedish
+lang.Thai = Thai
+lang.Turkish = Turkish
+lang.Ukrainian = Ukrainian
+lang.Vietnamese = Vietnamese
+
+# --- voices, by folder name in Data\LanguagesVoice ---
+voice.none = no dubbing
+voice.Chinese Voice (feat.Bilibili无畏牢叶) = Chinese dubbing
+voice.English = English dubbing
+voice.French = French dubbing
+voice.German voice = German dubbing
+voice.Japanese voice = Japanese dubbing
+voice.Polish = Polish dubbing
+voice.PT-BR = Brazilian Portuguese dubbing
+voice.PT-PT = European Portuguese dubbing
+voice.Russian-Dream Cast = Russian dubbing by Dream Cast
+voice.Spanish-Latin America = Latin American Spanish dubbing
+voice.Spanish-Spain voice = European Spanish dubbing
+voice.Turkish = Turkish dubbing
+
+# --- direction of an event outside the view (the comma belongs to the text) ---
+dir.behind = Behind you,
+dir.left = To your left,
+dir.right = To your right,
+
+# --- msg ---
+msg.wrong_build = MiSide Access {0}: this mod file is for {1}, not for this game. The mod is shutting down. Put the mod file for {2} in the Mods folder.
+msg.coverage_end_full = Beyond the range of version {0}.
+msg.details_f2 = F2 twice for details
+msg.card_open = Description on the right: {0}.
+msg.screen_unchanged = Nothing changed on the screen.
+msg.photo_hidden = interface hidden
+msg.game_version_mismatch = Note: the game version is {0}, and the mod was tested on {1}. After a game update parts of the mod may be silent or work wrong. Check for a newer version of the mod.
+msg.patch_failed = Note: parts of the mod could not connect to the game ({0}). The mod works, but some places may be silent. Details in the log.
+msg.dev_blocked = The developer test mode was on in settings and has been turned off. The mod works normally.
+msg.no_screen_reader = MiSide Access: no screen reader found. Start NVDA, JAWS or another reader and the mod will speak through it. Without a reader the mod speaks with a Windows voice when the AllowSapi setting is on.
+msg.speech_on = Mod speech on.
+msg.speech_off = Mod speech off.
+msg.dump_written = Dump saved.
+msg.dump_log_only = Dump in the log only, the file could not be saved.
+msg.selftest_ok = Self-test: all good.
+msg.selftest_fail = Self-test: {0}. Details in the log.
+msg.selftest_problem_forms = problem|problems
+msg.unlabelled = unlabeled
+msg.gameplay = Gameplay.
+msg.menu_opening = The menu is still opening.
+msg.busy_logo = Logo. Space skips it.
+msg.busy_loading = Loading, one moment.
+msg.busy_starting = Starting the game, one moment.
+msg.game_started = The game has started.
+msg.back_to_game = Back to the game.
+msg.exiting = Closing the game.
+msg.unavailable = Unavailable.
+msg.still_locked = The button is still locked. Try again in a moment.
+msg.main_menu_no_back = You're in the main menu.
+msg.pause_no_back = Pause. Escape returns to the game.
+msg.no_default = This item has no default value.
+msg.history_empty = History is empty.
+msg.history_start = Start of history.
+msg.history_end = End of history.
+msg.nothing_here = No items.
+msg.not_selectable = This item can't be selected.
+msg.move_failed = The selection didn't move.
+msg.new_game_confirm = A new game will replace the save you can continue. Press Enter again to confirm.
+msg.phone_mode = Phone screen.
+msg.coverage_end = This is the end of what version {0} covers. From here the mod reads the menu and pause.
+msg.dialogue_hint = Space or E: next.
+msg.dialogue_busy = Conversation in progress. Space or E: next.
+msg.dialogue_typing = The game is still typing.
+msg.dialogue_ready = Next.
+msg.day_busy = One moment, day card.
+msg.zoom = The view slowly zooms in.
+msg.wait = One moment.
+msg.goal = Goal: {0}
+msg.goal_none = The game hasn't shown a goal on the screen yet.
+msg.goal_hidden = The game shows no goal now.
+msg.goal_none_pause = The game hasn't shown a goal on the screen yet. The pause menu says: {0}
+msg.last_line = Last line: {0}
+msg.no_line = No conversation yet.
+msg.day_unknown = The game hasn't shown a day card yet.
+msg.speaker_line = {0}: {1}
+msg.nothing_happens = Nothing happens.
+msg.not_enough_money = Not enough coins.
+msg.not_enough_energy = Not enough energy.
+msg.money = Coins: {0}.
+msg.energy = Energy: {0}.
+msg.stats = Coins: {0}. Energy: {1}.
+msg.bars = Food: {0} percent. Mood: {1} percent.
+msg.reward = Reward, coins: {0}. Enter closes.
+msg.new_button = New button: {0}.
+msg.marked = under the game's arrow
+msg.rooms_locked = You can't go to another room now.
+msg.markers = The game's arrow points at: {0}.
+msg.markers_new = Game arrow: {0}.
+msg.markers_none = The game's arrow points at nothing.
+msg.marker_count = {0}, {1}
+msg.marker_forms = item|items
+msg.mita_here = Mita is here.
+msg.rooms_on_main = You switch rooms on the main screen.
+msg.enter_presses = Enter presses the item.
+msg.arrows_list_off = Up and down arrows are off in settings; Page Up and Page Down change items.
+msg.bought = Bought: {0}.
+msg.room_count = {0} to click
+msg.room_nothing = nothing to click
+msg.where_phone = Phone, {0}.
+msg.where_phone_room = Phone, {0}, {1}.
+msg.phone_empty = Nothing to press on this screen.
+msg.exit_confirm = Backspace again leaves the mini-game.
+msg.cannot_exit = You can't leave this mini-game.
+msg.no_back = There's no going back here. Escape opens pause.
+msg.items_forms = item|items
+msg.coins_forms = coin|coins
+msg.list_count = On the list: {0}.
+msg.room_new = New in the room: {0}.
+msg.item_gone = {0} disappears from the screen.
+msg.walk_intro = Walking. The arrows and WASD belong to the game. Browse targets with {0} and {1}. Shift {2} walks to the target, {3} uses it. {4} says what is around you.
+msg.can_move = You can move.
+msg.hold_body = The game moves you.
+msg.hold_look = The game turns your view.
+msg.hold_key = Not now: {0}.
+msg.tetris_key = Put the console away first: Escape.
+msg.state_free = You can walk.
+msg.state_held = You can't walk now: {0}.
+msg.coverage_end_mid = This is the end of what version {0} covers. From here the mod reads the menu, pause, goals and lines, but doesn't lead you.
+msg.saved = Progress saved.
+msg.saved_chapter = Progress saved. Chapter name on the screen: {0}.
+msg.chapter = Chapter name on the screen: {0}.
+
+# --- edition ---
+edition.demo.gen = the demo
+edition.full.gen = the full game
+edition.unknown.gen = an unknown game
+
+# --- hist ---
+hist.card = Description: {0}.
+hist.confirmed = Confirmed: {0}.
+hist.new_game = New game.
+hist.step_failed = Mod error in step {0}. Details in the log.
+
+# --- f3 ---
+f3.card = On the right: {0}
+f3.card_icon = Picture under the description: a pink console cartridge
+
+# --- screen ---
+screen.photo = Photo mode
+screen.menu_loading = Changing language.
+screen.untitled = Menu
+screen.logo = AIHASTO. Space skips it.
+screen.loading = Loading.
+screen.menu_intro = Menu intro. Space skips it.
+screen.starting = Starting the game.
+screen.pause = Pause
+screen.gameplay = Gameplay.
+screen.unknown = Unknown screen.
+screen.options_list = Selection list
+screen.Location Menu = Main menu
+screen.Location Load = Load game
+screen.Location MainOptions = Settings
+screen.Location Options Graphics = Graphics
+screen.Location Options Game = Game settings
+screen.Location Achievements = Achievements
+screen.Location Author = Credits
+screen.Location OptionsChange = Selection list
+screen.Location Clothes = Outfits
+screen.Location ExitGame = Quit the game?
+
+# --- role ---
+role.counter = counter
+role.button = button
+role.slider = slider
+role.toggle = toggle
+role.list = selection list
+role.link = link, opens a browser
+
+# --- state ---
+state.on = on
+state.off = off
+state.disabled = unavailable
+state.dressed = equipped
+state.cloth_locked = locked
+state.locked_item = locked item
+state.overwrites_save = will replace the save
+state.ach_got = earned
+state.ach_not = not earned
+
+# --- ach ---
+ach.hidden_name = Hidden name
+ach.summary = earned: {0}, not earned: {1}
+
+# --- ui ---
+ui.Button Animation = animation
+ui.Button Right = turn right
+ui.Button Left = turn left
+ui.Button Steam = Steam
+ui.Button Back = Back
+
+# --- f1 ---
+f1.screen_count = {0}, {1}.
+
+# --- f4 ---
+f4.version = Version: {0}.
+f4.save_yes = There is a save to continue.
+f4.save_no = No save to continue.
+f4.achievements = Achievements: {0}.
+f4.language = Game language: {0}. Voice: {1}.
+
+# --- emo ---
+emo.smile = (smile)
+emo.sad = (sadness)
+emo.wink = (wink)
+emo.grin = (grin)
+emo.tongue = (tongue)
+emo.heart = (heart)
+emo.squint = (eyes squeezed shut)
+emo.silence = (silence)
+
+# --- name ---
+name.prefilled = The field already has: {0}. The game itself handles letters and Backspace; Enter confirms.
+name.prompt = The game asks for a name. Type letters, Enter confirms.
+name.upper = capital {0}
+name.removed = deleted {0}
+name.empty = The name field is empty.
+name.value = Name: {0}.
+name.full = No more letters will fit.
+name.mapped = {0} changed to {1}
+name.not_letter = Only letters from A to Z.
+name.only_letters = Only letters, Backspace and Enter.
+name.spell_upper = capital {0}
+name.rules = A name in Latin letters from A to Z, {0} at most. The game wants at least three letters; it pads a shorter name with the letter A. Backspace deletes, Home reads the whole name.
+name.padded = Too short, the game filled it in: {0}. Enter confirms, Backspace deletes.
+name.confirmed = Name confirmed: {0}.
+
+# --- phone ---
+phone.done.Squa = The wardrobe moves to the marked spot.
+phone.screen.main = Main screen
+phone.screen.shop = Shop
+phone.screen.shop_category = Category
+phone.screen.games = Mini-games
+phone.screen.popup = Purchase pop-up
+phone.screen.reward = Reward
+phone.screen.dialogue = Conversation
+phone.screen.day = Day card
+phone.screen.zoom = Close-up
+phone.screen.wait = One moment
+phone.screen.name = Name
+phone.screen.game.cooking = Mini-game: chopping
+phone.screen.game.cartridge = Mini-game: cartridges
+phone.screen.game.chip = Mini-game: circuit
+phone.screen.game.sorting = Mini-game: sorting
+phone.screen.game.unknown = Mini-game
+phone.group.buttons = Buttons
+phone.group.room = In the room
+phone.group.items = Things
+phone.group.parts = Parts
+phone.group.figures = Shapes
+phone.group.boxes = Boxes
+phone.group.tiles = Tiles
+phone.case_number = item {0}
+phone.room.0 = kitchen
+phone.room.1 = living room
+phone.room.2 = bedroom
+phone.room.3 = bathroom
+phone.btn.gift = present
+phone.btn.close_window = Close the window
+phone.btn.close_game = Leave the mini-game
+phone.btn.reward_close = Close the reward pop-up
+phone.btn.popup_close = Close the pop-up
+phone.btn.unknown = button
+phone.obj.Trash = clothing
+phone.obj.Basket = laundry basket
+phone.obj.Food = chicken soup ingredients
+phone.obj.Squa = spot for the wardrobe
+phone.obj.unknown = thing
+phone.icon.chicken soup = chicken soup
+phone.icon.soup 2 = borscht
+phone.icon.soup 3 = cream soup
+phone.icon.main 1 = omelet
+phone.icon.main 2 = mashed potatoes and a cutlet
+phone.icon.main 3 = salmon
+phone.icon.snack 1 = sushi
+phone.icon.snack 2 = pizza
+phone.icon.snack 3 = cake
+phone.icon.drink 1 = orange juice
+phone.icon.drink 2 = coffee
+phone.icon.drink 3 = can of soda
+phone.icon.display 1 = little red TV with an antenna
+phone.icon.display 2 = gray monitor
+phone.icon.display 3 = gray TV
+phone.icon.bed 1 = metal bed
+phone.icon.bed 2 = wooden bed
+phone.icon.bed 3 = big wooden bed with posts
+phone.icon.chair 1 = wooden stool
+phone.icon.chair 2 = wooden chair
+phone.icon.chair 3 = pink upholstered chair
+phone.icon.table 1 = small round table on one leg
+phone.icon.table 2 = round table on four legs
+phone.icon.table 3 = rectangular table with a tablecloth
+phone.icon.game 1 = pink cartridge with up and down arrows
+phone.icon.game 2 = pink tile with a path between dots
+phone.icon.game 3 = green circuit board
+phone.icon.game 4 = cardboard boxes with colored symbols
+phone.icon.game 5 = wicker basket and an egg
+phone.icon.game 6 = gray panel with switches
+phone.icon.game 7 = blue portal with an arrow
+phone.icon.game 8 = grassy platforms with jump arrows
+phone.icon.game 9 = track with a running character
+phone.icon.game 10 = towers by a winding path
+phone.icon.game 11 = colored balls and a launcher
+phone.icon.game 12 = colored blocks
+phone.icon.present = present
+
+# --- pos ---
+pos.left = on the left
+pos.center = in the middle
+pos.right = on the right
+pos.top = at the top
+pos.bottom = at the bottom
+pos.both = {0}, {1}
+
+# --- detail ---
+detail.price = {0}
+detail.price_ok = you can afford it
+detail.price_low = not enough coins
+detail.energy = {0} energy
+detail.energy_ok = enough energy
+detail.energy_low = not enough energy
+detail.where = {0} of the screen
+
+# --- trash ---
+trash.taken = Picked up. An arrow appears above the basket.
+trash.basket = In the basket. {0} left.
+trash.done = In the basket. All cleaned up.
+trash.held = in hand
+
+# --- cook ---
+cook.carrot = carrot
+cook.potato = potato
+cook.knife = knife
+cook.on_board = on the board
+cook.knife_hint = down arrow or Enter cuts
+cook.taken = On the board: {0}.
+cook.knife_ready = Knife ready. Down arrow cuts.
+cook.cut = Cut. {0} left.
+cook.food_done = Chopped.
+cook.knife_back = The knife isn't back yet.
+cook.not_ready = First put a vegetable on the board.
+
+# --- cart ---
+cart.switch = switch
+cart.cartridge = cartridge {0}
+cart.bolt = screw {0}
+cart.up = cover
+cart.plan = circuit board
+cart.ready = done
+cart.held = in hand
+cart.fell = Cartridges fall from the pipe: {0}.
+cart.taken = In hand: {0}. Screws: {1}.
+cart.view = In view: {0}.
+cart.view_none = No part to click on this side. Left and right arrows turn the cartridge.
+cart.turning = Turning.
+cart.rotate_need_held = You can only turn a cartridge you're holding.
+cart.bolt_out = Unscrewed. Screws left: {0}.
+cart.part_free = Can be removed: {0}.
+cart.part_off = Removed: {0}.
+cart.done = Cartridge done. {0} left.
+
+# --- sort ---
+sort.figure.1 = red sphere
+sort.figure.2 = blue cube
+sort.figure.3 = green pyramid
+sort.figure = shape
+sort.box = {0} box
+sort.box.red = red
+sort.box.green = green
+sort.box.blue = blue
+sort.held = in hand
+sort.taken = In hand: {0}. Now the box.
+sort.hit = It's in. {0} left.
+sort.bounced = It bounces back onto the pile.
+
+# --- chip ---
+chip.arc = curve {0} and {1}
+chip.straight_h = horizontal line
+chip.straight_v = vertical line
+chip.dir.left = left
+chip.dir.right = right
+chip.dir.up = up
+chip.dir.down = down
+chip.empty = empty
+chip.cell = Row {0}, column {1}: {2}
+chip.entry = Entry: row {0}, {1} edge.
+chip.exit = Exit: row {0}, {1} edge.
+chip.edge.left = left
+chip.edge.right = right
+chip.edge.top = top
+chip.edge.bottom = bottom
+chip.tile = Tile: {0}, {1} of {2}.
+chip.placed = Placed: {0}. Row {1}, column {2}.
+chip.tile_now = Tile in hand: {0}.
+chip.need_tile = First pick a tile with Page Up or Page Down.
+chip.row = Row {0}: {1}.
+chip.board_edge = Edge of the board.
+chip.intro = Board 4 by 4. Arrows move over the squares, Page Up and Page Down pick a tile, Enter places it.
+chip.no_tile = none picked
+
+# --- unit ---
+unit.meter_forms = meter|meters
+unit.meter_fraction = meters
+unit.meter_zero = under 10 centimeters
+unit.cm = {0} cm
+
+# --- fmt ---
+fmt.ratio = $1 by $2
+fmt.of = $1 of $2
+
+# --- gate ---
+gate.free = you can walk
+gate.animation = the game is moving you
+gate.look = the game is turning your view
+gate.dont_move = the game holds you in place
+gate.cutscene = a cutscene is playing
+gate.choice = the game is waiting for a choice
+gate.console = the developer console is open
+gate.tetris = you're holding the game console
+gate.view_held = the game holds your view now
+gate.none = no player character in sight
+gate.game_keys = the game is waiting for movement keys
+gate.minigame = a mini-game is on
+gate.look_only = the game lets you look around, but not walk yet
+gate.window = the game is waiting for a choice in a window
+
+# --- dlg ---
+dlg.player_label = You
+dlg.bg_label = {0}, in the background
+dlg.bg_label_anon = In the background
+dlg.question_marks = only question marks
+dlg.name_marks = question marks for a name
+dlg.question_marks_inline = question marks
+dlg.original = {0}; in the English version: {1}
+
+# --- key ---
+key.space = Space
+key.enter = Enter
+key.escape = Escape
+key.tab = Tab
+
+# --- key names and key help (F5) ---
+keyname.None = no key
+keyname.PageUp = Page Up
+keyname.PageDown = Page Down
+keyname.Return = Enter
+keyname.KeypadEnter = numpad Enter
+keyname.Space = Space
+keyname.LeftControl = left Control
+keyname.RightControl = right Control
+keyname.LeftAlt = left Alt
+keyname.RightAlt = right Alt
+keyname.LeftShift = left Shift
+keyname.RightShift = right Shift
+keyname.CapsLock = Caps Lock
+keyname.LeftBracket = left bracket
+keyname.RightBracket = right bracket
+keyname.Comma = comma
+keyname.Period = period
+keyname.Slash = slash
+keyname.Backslash = backslash
+keyname.Semicolon = semicolon
+keyname.Quote = apostrophe
+keyname.BackQuote = the key above Tab
+keyname.Minus = minus
+keyname.Equals = equals
+keyname.UpArrow = up arrow
+keyname.DownArrow = down arrow
+keyname.LeftArrow = left arrow
+keyname.RightArrow = right arrow
+keyname.keypad = numpad {0}
+help.more = {0} twice quickly: the other keys.
+help.more_all = {0} three times quickly: the keys that work everywhere.
+help.mg.info = {0}, {1}, {2} and {3}: questions about what is happening in the mini-game.
+help.wait = You don't need to press anything now.
+help.outside = The game's own keys work here. The mod does not describe this place.
+help.menu.move = Up and down arrows: another item.
+help.menu.value = Left and right arrows: change the value.
+help.menu.step = Shift with an arrow: a bigger step.
+help.menu.use = Enter: select.
+help.menu.default = {0}: restore the default value.
+help.menu.back = {0}: previous screen.
+help.menu.resume = Escape: back to the game.
+help.menu.info = {0}: which screen this is. {1}: the selected item. {2}: the whole screen. {3}: progress and saved game.
+help.phone.move = {0} and {1}: next and previous item.
+help.phone.use = {0}: press it.
+help.phone.rooms = Left and right arrows: another room.
+help.phone.rotate = Left and right arrows: rotate the cartridge you are holding.
+help.phone.cut = Down arrow: cut, when a vegetable is on the board.
+help.phone.back = {0}: go back.
+help.phone.group = Shift {0} and Shift {1}: another group of items.
+help.phone.read = {0}: repeat the item. {1}: describe it.
+help.phone.info = {0}: what is on the screen. {1}: the selected item. {2}: coins and energy. {3}: the goal.
+help.phone.info2 = Twice quickly, {0}: all items. {1}: what the game points to with an arrow. {2}: hunger and mood. {3}: the day and the last line.
+help.choice.move = {0} and {1}: next and previous answer.
+help.choice.use = {0}: choose the answer.
+help.choice.read = {0}: repeat the answer. {1}: all the answers.
+help.choice.escape = Escape chooses the answer at the bottom of the list here.
+help.window.move = {0} and {1}: next and previous button.
+help.window.read = {0}: repeat the button. {1}: read the whole window.
+help.sounds = {0} twice quickly: what the sounds mean.
+help.tetris.arrows = Arrows: play the console game.
+help.auto.on = The autopilot is in control. You don't need to press anything.
+help.auto.stop = Shift {0}: stop the autopilot.
+help.auto.start = Shift {0}: turn on the autopilot.
+help.march.stop = Shift {0}: stop walking.
+help.tetris = Escape: put the console away.
+help.hold = Right now: {0}.
+help.walk.go = Shift {0}: walk to the target.
+help.walk.use = {0}: use the target.
+help.walk.pass = Shift {0}: go through a door or passage.
+help.walk.remote = {0}: use it from a distance.
+help.walk.browse = {0} and {1}: next and previous target.
+help.walk.group = Shift {0} and Shift {1}: another group of targets.
+help.walk.read = {0}: read the target. {1}: describe it.
+help.walk.turn = {0} and {1}: turn left and right. {2}: turn around.
+help.walk.info = {0}: where you are and what is near. {1}: what is in front of you. {2}: what you carry. {3}: the goal.
+help.walk.info2 = Twice quickly, {0}: passages. {1}: the keys the game asks for. {2}: whether you can walk. {3}: the last hint or text.
+help.walk.face = Shift {0}: look at the target.
+help.walk.around = Shift {0}: look all around.
+help.walk.crouch = {0}: crouch or stand up.
+help.walk.where = {0}: which room or place you are in.
+help.walk.teleport = Left Alt {0}: move straight to the target when you cannot get there.
+help.walk.game = The game's keys: arrows or W, A, S, D walk, E uses, Escape opens the pause menu.
+help.all.silence = Right Control: silence the screen reader. The game does not use this key.
+help.all.history = {0} and {1}: earlier and later sentences from the history.
+help.all.toggle = Left Alt {0}: turn the mod's speech off or on.
+help.all.volume = Left Alt {0} and left Alt {1}: mod sounds quieter and louder.
+help.all.diag = {0}: save the game state for a bug report. {1}: the mod's self-test.
+help.all.changed = Keys changed in the settings: {0}.
+help.all.changed_pair = {0} is now {1}
+help.all.settings = You can change keys and settings in the file MelonPreferences.cfg in the game's UserData folder.
+msg.ready_help = {0}: the keys that work in the current place.
+msg.wrong_build_unknown = MiSide Access {0}: the mod does not recognise this game and is turning itself off. It works only with MiSide and the MiSide demo. Check that the mod file is in the Mods folder of the right game and that you have the latest version of the mod.
+
+# --- mg ---
+mg.keys_only = You play this mini-game with the game's keys. F1 to F4 tell you its status, and a second quick F1 repeats the controls.
+mg.no_controls = Controls not known yet.
+mg.no_state = Status not known yet.
+
+# --- snd ---
+snd.volume = Mod sounds: {0}.
+snd.volume_zero = Mod sounds: 0, muted.
+snd.unavailable = Mod sounds don't work in this game; details in the log.
+
+# --- popup ---
+popup.line = Pop-up: {0}.
+
+# --- time ---
+time.hour_forms = hour|hours
+time.minute_forms = minute|minutes
+time.second_forms = second|seconds
+time.zero = 0 seconds
+
+# --- choice ---
+choice.forms = answer|answers
+choice.open = Choice, {0}. 1 of {1}: {2}
+choice.item = {0} {1} of {2}.
+choice.arrow = , with an arrow for more
+choice.first = First answer.
+choice.last = Last answer.
+choice.all = Answers: {0}.
+choice.all_item = {0}: {1}
+choice.hint = Page Up and Page Down browse the answers, Enter selects. Escape selects the bottom answer here.
+choice.chosen = Selected: {0}
+choice.closed = Conversation closed.
+choice.waiting = The game is waiting for your answer.
+choice.f1 = The game is waiting for your answer; {0}, selected: {1}. Escape selects the bottom answer here.
+choice.none = The choice window has already closed.
+choice.keyed = {0}: {1}
+choice.hint_full = Page Up and Page Down browse the answers, Enter selects.
+choice.f1_full = The game is waiting for your answer; {0}, selected: {1}.
+choice.escape = Escape selects this answer here: {0}
+choice.digits = The digits by the answers are game keys: a digit on the number row selects an answer at once.
+
+# --- sight ---
+sight.line = {0}, {1}, {2}{3}{4}.
+sight.line_close = {0}, right next to you{1}{2}.
+sight.edge_left = , at the left edge of your view
+sight.edge_right = , at the right edge of your view
+sight.activity_only = {0} {1}.
+
+# --- face ---
+face.line = {0} {1}.
+face.0 = smiles
+face.1 = gives a questioning look
+face.2 = smiles
+face.3 = turns sad
+face.4 = has a blank, motionless face
+face.5 = gets angry
+face.6 = smiles strangely
+face.7 = blushes
+face.8 = smiles
+face.9 = sticks out her tongue
+face.10 = smiles awkwardly
+face.11 = is surprised
+face.12 = closes her eyes
+face.13 = half closes her eyes
+face.14 = looks suspicious
+face.15 = tenses her face
+face.16 = is displeased
+face.17 = has her lips slightly parted
+face.18 = looks curious
+face.19 = looks superior
+face.20 = opens her eyes wide
+face.now = Now she {0}.
+
+# --- walk ---
+walk.char_blocks = {0} is in the way.
+walk.char_steps_aside = {0} steps out of your way.
+walk.cannot_talk = You can't talk to this character now.
+walk.group.0 = Things
+walk.group.1 = Furniture
+walk.group.2 = Passages and doors
+walk.group.3 = Characters
+walk.group_line = {0}, {1}.
+walk.group_empty = {0}: none.
+walk.target_forms = target|targets
+walk.target = {0}, {1}, {2}, at {3}{4}.
+walk.hour = {0} o'clock
+walk.hour_at = at {0} o'clock
+walk.target_around = {0}, {1}, all around you{2}.
+walk.around_here = {0}: all around you.
+walk.low = , low
+walk.high = , high
+walk.glows = , shining
+walk.no_target = No target selected. Page Up and Page Down select one.
+walk.no_targets = Nothing in sight here.
+walk.generic_thing = Thing
+walk.door_to = Door to {0}
+walk.door_generic = Door
+walk.where_room = {0}.
+walk.where_door = In the doorway between {0} and {1}.
+walk.unknown_place = Unknown place.
+walk.desc_reach = Within reach.
+walk.desc_far = Too far to reach: {0}.
+walk.desc_door_open = The door is ajar.
+walk.desc_door_closed = The door is closed.
+walk.desc_locked = Locked.
+walk.something = something unnamed
+walk.aim_missed = Your aim misses the target, it's small or moving. Press Enter again.
+walk.wall = wall
+walk.obstacle = an obstacle that isn't on the list
+walk.step_left = A step left clears the view.
+walk.step_right = A step right clears the view.
+walk.step_either = A step aside clears the view.
+walk.going = Walking to: {0}, {1}.
+walk.passing = Going through: {0}.
+walk.arrived = You're at: {0}.
+walk.arrived_usable = You're at: {0}. You can use it.
+walk.arrived_remote = You're at: {0}. You can't get closer; G should reach from here.
+walk.already_there = You're already at: {0}.
+walk.stopped = You stop.
+walk.interrupted_keys = Walking stopped, you took over.
+walk.interrupted_escape = Walking stopped.
+walk.interrupted_hold = Walking stopped: {0}.
+walk.target_gone = Walking stopped: the target is gone.
+walk.too_long = Walking stopped: it took too long.
+walk.no_path = Can't find a way to: {0}. As a last resort, left Alt Home moves you near it.
+walk.no_path_plain = No visible way from here to: {0}.
+walk.teleport_limited = The emergency teleport is off here; the TeleportWhereLimited setting turns it on.
+walk.lookbox_out = Moving you {0} to a free spot.
+walk.stuck = You're stuck at: {0}. As a last resort, left Alt Home moves you near the target.
+walk.stuck_unknown = You're stuck. As a last resort, left Alt Home moves you near the target.
+walk.stuck_plain = You're stuck at: {0}.
+walk.stuck_unknown_plain = You're stuck.
+walk.not_passage = That's not a passage. Shift Home takes you to the target.
+walk.door_locked = Locked.
+walk.door_blocked = You can't get through here.
+walk.door_fake = This door doesn't open.
+walk.teleported = Moved near: {0}.
+walk.teleport_door = Moved to the door. Shift Home takes you on, through the door, to: {0}.
+walk.teleport_fail = You can't be moved there.
+walk.teleport_cut = Moved only as far as the spot where the game starts something. Shift Home takes you on.
+walk.teleport_partial = Moved as close as possible. Still {1} to: {0}.
+walk.teleport_moving = Teleport doesn't work here. Shift Enter takes you there.
+walk.teleport_at_door = You're already at the door. Shift Home takes you on, through the door, to: {0}.
+walk.confirm_teleport = Last resort: move near: {0}. Left Alt Home again confirms.
+walk.confirm_remote = Use from afar: {0}. G again confirms.
+walk.zone_nothing = You're standing inside. Nothing happens.
+walk.use_interrupted = Use interrupted: {0}.
+walk.use_interrupted_plain = Use interrupted.
+walk.too_far = Too far: {0}. Shift Home to walk up.
+walk.aiming = Aiming.
+walk.blocked_by = In the way: {0}.
+walk.not_now = You can't use that now.
+walk.use_passage = That's a passage. Shift Enter goes through.
+walk.use_furniture = That can't be used. Shift Home takes you to it.
+walk.remote = From afar: {0}.
+walk.remote_fail = You can't use that now, not even from afar.
+walk.key_hint = The game asks for {0}: {1}.
+walk.key_hint_wait = The game asks for {0}: {1}. It's a game key.
+walk.key_hints_multi = The game asks for {0}.
+walk.key_hints_wait_multi = The game asks for {0}. They're game keys.
+walk.key_hints_or = ", or for "
+walk.hint_pair = {0}: {1}
+walk.nothing_changed = Nothing changed.
+walk.nothing_to_use = Nothing here to use.
+walk.item_taken = You have: {0}.
+walk.item_given = Put down: {0}.
+walk.item_none_left = Your inventory is empty.
+walk.appeared = Appeared: {0}.
+walk.glow_started = Starts to shine: {0}.
+walk.disappeared = Gone: {0}.
+walk.turned = Turning.
+walk.facing = Ahead: {0}.
+walk.facing_wall = Obstacle ahead, {0}.
+walk.facing_named = Ahead: {0}, {1}.
+walk.surface_wall = wall
+walk.surface_floor = floor
+walk.surface_wall_acc = the wall
+walk.surface_floor_acc = the floor
+walk.surface_edge = edge, lower ground beyond
+walk.surface_edge_acc = an edge, lower ground beyond
+walk.f2_surface = You're looking at {0}, {1}.
+walk.face_blocked = Facing: {0}. In the way: {1}.
+walk.facing_open = Open space ahead.
+walk.view_held = The game holds your view now.
+walk.face_target = Facing: {0}.
+walk.look_around = Looking around.
+walk.look_around_result = In sight around you: {0}.
+walk.look_around_none = Nothing usable in sight around you.
+walk.cannot_crouch = You can't crouch here.
+walk.crouch_on = You crouch.
+walk.crouch_off = You stand up.
+walk.f1_nearest = Nearest: {0}.
+walk.f1_furniture = Furniture: {0}.
+walk.f1_more = and {0} more
+walk.f1_no_furniture = No furniture here.
+walk.f1_passages = Passages: {0}.
+walk.f1_no_passages = No passages in sight.
+walk.f2_cast = You're looking at: {0}, {1}.
+walk.f2_cast_usable = You're looking at: {0}, {1}. You can use it.
+walk.f2_nothing = You're looking at something you can't use, {0}.
+walk.f2_void = Nothing close in your line of sight.
+walk.f2_hints = The game asks for a key: {0}.
+walk.f2_no_hints = The game asks for no key now.
+walk.f3_items = You have: {0}.
+walk.f3_nothing = You have nothing on you.
+walk.f4_last_hint = Last hint: {0}
+walk.f4_last_text = Last text: {0}
+walk.f4_none = No hints or texts on the screen yet.
+walk.text_line = {0}: {1}
+walk.text_new = New: {0}
+walk.text_changed = Changed: {0}
+walk.text_offview = {0}, at {1} o'clock.
+walk.tetris_on = You take out a game console. The game runs by itself; arrows take over the controls, Escape puts the console away.
+walk.tetris_off = Console put away.
+walk.tetris_lost = You lose on the console, score {0}.
+walk.tetris_score = Game console in hand, score {0}. Escape puts it away.
+walk.tetris_on_full = You take out a game console. The game runs by itself; arrows take over the controls, and Shift Home starts the autopilot.
+walk.tetris_on_auto = You take out a game console. The autopilot plays; Shift Home stops it.
+walk.tetris_lost_auto = The console game is lost, score {0}. The autopilot starts over.
+walk.tetris_25 = 25 coins.
+walk.tetris_auto_off = Console autopilot stopped; you play with the arrows. Shift Home resumes it.
+walk.tetris_auto_on = The console autopilot plays. Shift Home stops it.
+
+# --- col ---
+col.cartridge = Collectible cartridge
+col.flash = Collectible flash drive
+col.seen = Now on the list: {0}, {1} {2}.
+col.cartridge_noun = the cartridge
+col.flash_noun = the flash drive
+col.shield = Not now: the pickup animation would move you to a spot where the game starts its scene, and the pickup would be lost. {0} stays on the list, and you can take it when that scene ends. If it hasn't started yet, it will when you move on; Way forward leads where the game expects you.
+col.interrupted = Pickup interrupted: the game started its scene and {0} isn't added to the collection. It stays on the list; take it again when the scene ends.
+col.interrupted_plain = Pickup interrupted: {0} isn't added to the collection. It stays on the list; take it again.
+col.lost = Pickup lost: {0} disappears and isn't added to the collection. It will be back the next time you load the chapter.
+col.and = " and "

@@ -1,0 +1,137 @@
+# MiSide Access: built-in English texts, table "furn.location10" (Scenes\Location10\Location10Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+salon1.s1.kanapa.name = Sofa
+salon1.s1.kanapa.short = sofa
+salon1.s1.kanapa.desc = Sofa in the middle of the living room, facing the TV.
+salon1.s1.narozna.name = Corner sofa
+salon1.s1.narozna.short = corner sofa
+salon1.s1.narozna.desc = Corner sofa in the corner, an ottoman next to it.
+salon1.s1.stolik.name = Coffee table
+salon1.s1.stolik.short = coffee table
+salon1.s1.stolik.desc = Low table in front of the sofa; books lie on it.
+salon1.s1.telewizor.name = Television on a cabinet
+salon1.s1.telewizor.short = television
+salon1.s1.telewizor.desc = Television on a low cabinet against the wall.
+salon1.s1.regal.name = Bookcase
+salon1.s1.regal.short = bookcase
+salon1.s1.regal.desc = Bookcase in the corner, a low stool next to it.
+salon1.s1.fotel.name = Armchair
+salon1.s1.fotel.short = armchair
+salon1.s1.fotel.desc = Soft armchair, a floor lamp next to it.
+salon1.s1.szafki.name = Cabinets in the entryway
+salon1.s1.szafki.short = cabinets
+salon1.s1.szafki.desc = Cabinets by the entrance, a coat rack with clothes and an umbrella stand.
+salon1.s1.komoda.name = Big dresser
+salon1.s1.komoda.short = dresser
+salon1.s1.komoda.desc = Big dresser against the wall.
+salon1.s1.szafka_rog.name = Corner cabinet
+salon1.s1.szafka_rog.short = cabinet
+salon1.s1.szafka_rog.desc = Corner cabinet, another next to it.
+salon1.s1.roslina.name = Plants
+salon1.s1.roslina.short = plants
+salon1.s1.roslina.desc = Potted plants.
+
+salon2.s2.kanapa.name = Sofa
+salon2.s2.kanapa.short = sofa
+salon2.s2.kanapa.desc = Sofa in the middle of the living room, facing the TV.
+salon2.s2.narozna.name = Corner sofa
+salon2.s2.narozna.short = corner sofa
+salon2.s2.narozna.desc = Corner sofa in the corner, an ottoman next to it.
+salon2.s2.stolik.name = Coffee table
+salon2.s2.stolik.short = coffee table
+salon2.s2.stolik.desc = Low table in front of the sofa; books lie on it.
+salon2.s2.telewizor.name = Television on a cabinet
+salon2.s2.telewizor.short = television
+salon2.s2.telewizor.desc = Television on a low cabinet against the wall.
+salon2.s2.regal.name = Bookcase
+salon2.s2.regal.short = bookcase
+salon2.s2.regal.desc = Bookcase in the corner, a low stool next to it.
+salon2.s2.fotel.name = Armchair
+salon2.s2.fotel.short = armchair
+salon2.s2.fotel.desc = Soft armchair, a floor lamp next to it.
+salon2.s2.szafki.name = Cabinets in the entryway
+salon2.s2.szafki.short = cabinets
+salon2.s2.szafki.desc = Cabinets by the entrance, a coat rack with clothes and an umbrella stand.
+salon2.s2.komoda.name = Big dresser
+salon2.s2.komoda.short = dresser
+salon2.s2.komoda.desc = Big dresser against the wall.
+salon2.s2.szafka_rog.name = Corner cabinet
+salon2.s2.szafka_rog.short = cabinet
+salon2.s2.szafka_rog.desc = Corner cabinet, another next to it.
+salon2.s2.roslina.name = Plants
+salon2.s2.roslina.short = plants
+salon2.s2.roslina.desc = Potted plants.
+
+salon2.s3.kanapa.name = Sofa
+salon2.s3.kanapa.short = sofa
+salon2.s3.kanapa.desc = Sofa in the middle of the living room, facing the TV.
+salon2.s3.narozna.name = Corner sofa
+salon2.s3.narozna.short = corner sofa
+salon2.s3.narozna.desc = Corner sofa in the corner, an ottoman next to it.
+salon2.s3.stolik.name = Coffee table
+salon2.s3.stolik.short = coffee table
+salon2.s3.stolik.desc = Low table in front of the sofa; books lie on it.
+salon2.s3.telewizor.name = Television on a cabinet
+salon2.s3.telewizor.short = television
+salon2.s3.telewizor.desc = Television on a low cabinet against the wall.
+salon2.s3.regal.name = Bookcase
+salon2.s3.regal.short = bookcase
+salon2.s3.regal.desc = Bookcase in the corner, a low stool next to it.
+salon2.s3.fotel.name = Armchair
+salon2.s3.fotel.short = armchair
+salon2.s3.fotel.desc = Soft armchair, a floor lamp next to it.
+salon2.s3.szafki.name = Cabinets in the entryway
+salon2.s3.szafki.short = cabinets
+salon2.s3.szafki.desc = Cabinets by the entrance, a coat rack with clothes and an umbrella stand.
+salon2.s3.komoda.name = Big dresser
+salon2.s3.komoda.short = dresser
+salon2.s3.komoda.desc = Big dresser against the wall.
+salon2.s3.szafka_rog.name = Corner cabinet
+salon2.s3.szafka_rog.short = cabinet
+salon2.s3.szafka_rog.desc = Corner cabinet, another next to it.
+salon2.s3.roslina.name = Plants
+salon2.s3.roslina.short = plants
+salon2.s3.roslina.desc = Potted plants.
+
+sypialnia2.b2.lozko.name = Bed
+sypialnia2.b2.lozko.short = bed
+sypialnia2.b2.lozko.desc = Big bed against the wall, a nightstand next to it.
+sypialnia2.b2.biurko.name = Desk with a computer
+sypialnia2.b2.biurko.short = desk
+sypialnia2.b2.biurko.desc = Desk with a computer and a chair.
+sypialnia2.b2.szafa.name = Wardrobe
+sypialnia2.b2.szafa.short = wardrobe
+sypialnia2.b2.szafa.desc = Wardrobe for clothes, a mirror next to it.
+sypialnia2.b2.toaletka.name = Vanity
+sypialnia2.b2.toaletka.short = vanity
+sypialnia2.b2.toaletka.desc = Vanity with a mirror and a stool.
+sypialnia2.b2.komoda.name = Long dresser
+sypialnia2.b2.komoda.short = long dresser
+sypialnia2.b2.komoda.desc = Against the wall.
+
+sypialnia4.b4.lozko.name = Bed
+sypialnia4.b4.lozko.short = bed
+sypialnia4.b4.lozko.desc = Big bed, a nightstand next to it.
+sypialnia4.b4.szafa.name = Wardrobe
+sypialnia4.b4.szafa.short = wardrobe
+sypialnia4.b4.szafa.desc = Wardrobe for clothes, a mirror next to it.
+sypialnia4.b4.toaletka.name = Vanity
+sypialnia4.b4.toaletka.short = vanity
+sypialnia4.b4.toaletka.desc = Vanity with a mirror.
+sypialnia4.b4.komoda.name = Long dresser
+sypialnia4.b4.komoda.short = long dresser
+sypialnia4.b4.komoda.desc = Against the wall.
+
+automat.a.kartony.name = Boxes
+automat.a.kartony.short = boxes
+automat.a.kartony.desc = Two boxes by the arcade machine.
+automat.a.drabina.name = Ladder and crates
+automat.a.drabina.short = ladder
+automat.a.drabina.desc = Ladder and wooden crates in the corner.

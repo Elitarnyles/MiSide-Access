@@ -1,0 +1,290 @@
+# MiSide Access: built-in English texts, table "location4" (Scenes\Location4\Location4Strings.cs (T)).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.ciemnosc = darkness|the darkness|the darkness
+
+# --- where ---
+where.dark = You're in the darkness, just past the kitchen door.
+where.dark_end = You're in the darkness.
+
+# --- f1 ---
+f1.dark = Darkness all around. Behind you, {0}, the open door to the kitchen.
+f1.dark_text = " Text floats in the darkness: {0}."
+f1.dark_end = Darkness all around, nothing to see.
+
+# --- cross ---
+cross.dark = Darkness beyond the door. You can't go any farther.
+
+# --- oi ---
+oi.Interactive Cards >> = Low table with cards
+oi.Interactive Aihastion = Controller on the coffee table
+oi.Interactive DoorExit = Front door handle
+oi.Interactive Portal = Long dresser
+oi.Interactive BlueShoes = Blue shoes in the entryway
+oi.Interactive MirrorBedroom = Standing mirror
+oi.Interactive WallClock = Clock above the TV
+oi.Interactive PhotoMita = Photos above the dresser
+oi.Interactive Scarf = Wardrobe
+
+# --- t ---
+t.mita = Mita
+t.front_door = Front door
+
+# --- d ---
+d.front_door = It doesn't move.
+d.front_door_open = Open. Beyond it, a black void where a glowing ERROR sign turns.
+
+# --- t ---
+t.wall_door = Door next to the entrance
+
+# --- d ---
+d.wall_door = In the same wall as the entrance, to its left, near the corner.
+
+# --- t ---
+t.loading = Floating text
+
+# --- d ---
+d.loading = White, on a pink bar. A red loading circle spins at the left end of the bar.
+
+# --- text ---
+text.loading = Text
+
+# --- d ---
+d.caption = Aim at it and the game shows the caption: {0}.
+
+# --- a ---
+a.stove = stands at the stove, busy with something
+a.looks_at_you = stands and looks at you
+a.follows = walks around the house with you
+a.tv = sits next to you with a controller in her hands
+a.cards = sits across from you at the low table
+a.wardrobe = stands in front of you, by the closed wardrobe
+a.no_talk = You can't talk to her now.
+
+# --- b ---
+b.open = You're at the bathroom mirror.
+b.hands = For an instant the reflection shows hands in red sleeves on your shoulders.
+b.toilet_salon = The bathroom door now leads to the living room, not the bedroom.
+b.kitchen_door_shut = The kitchen door closes by itself.
+b.turns = {0}At the stove Mita stops and turns to you.
+b.salon_back = The living room appears again. The text goes out.
+b.approaches = Mita walks up.
+b.front_open = You open the door: beyond it, a black void where a glowing ERROR sign turns.
+b.tv_sit = You sit on the floor by the coffee table, controller in hand.
+b.tv_mita = Mita turns on the TV with the remote, takes the other controller and sits down next to you.
+b.tv_off = Mita turns off the TV with the remote. You both put down your controllers.
+b.cards_sit = You sit down at the low table with cards.
+b.cards_down = You put down the cards.
+b.mita_turns_wardrobe = Mita turns her head toward the wardrobe.
+b.shadow = A shadow covers Mita's face from forehead to nose.
+b.wardrobe_slam = Mita is suddenly right next to you and slams the wardrobe shut.
+b.glasses_off = Mita takes off her glasses.
+b.raise_hand = Mita, her eyes in shadow, grins and raises a hand to snap her fingers.
+b.dark = Everything around you disappears. Only darkness is left.
+
+# --- w ---
+w.hold = You hold the wardrobe handle. The game asks for Q.
+w.state0 = Wardrobe closed.
+w.state1 = Wardrobe slightly open.
+w.state2 = Wardrobe half open.
+w.state3 = Wardrobe almost open.
+w.state4 = Wardrobe open.
+w.moving = The wardrobe door opens bit by bit.
+w.choice = The game is waiting: choose with a game key.
+w.locked = Padlocked.
+
+# --- text ---
+text.board = Board by the wardrobe
+
+# --- w ---
+w.board_row = {0}: {1}
+w.board_tick = check mark
+w.board_cross = cross
+w.board_empty = empty box
+w.board_lock = A padlock on the board.
+
+# --- b ---
+b.black_end = The screen goes dark.
+
+# --- hint ---
+hint.locked = , padlocked
+hint.shakes = , the text shakes
+
+# --- card ---
+card.0 = wizard cat
+card.1 = two cats with a green ball
+card.2 = two cats behind a shield
+card.3 = cat with a sword
+card.4 = cat with a bubble
+card.5 = cat in a tie
+
+# --- cardd ---
+cardd.0 = A cat in a pointed hat with a star throws a pink spiral.
+cardd.1 = An orange cat and a lilac cat over a green ball.
+cardd.2 = Two cats peek out from behind a big gray shield.
+cardd.3 = An orange cat with a sword and a buckler.
+cardd.4 = A pink cat and a big bubble.
+cardd.5 = A blue cat in a tie, with a book, on a cloud.
+
+# --- fishka ---
+fishka.0 = damage
+fishka.1 = defense
+fishka.2 = hearts
+
+# --- c ---
+c.num = {0} {1}
+c.card = {0}: {1}
+c.pos = {0} from the left
+c.pos.1 = first
+c.pos.2 = second
+c.pos.3 = third
+c.pos.4 = fourth
+c.pos.5 = fifth
+c.pos.6 = sixth
+c.pos.7 = seventh
+c.pos.8 = eighth
+c.count_forms = card|cards
+c.dealt = You're holding {0}.
+c.mita_puts = Mita plays: {0}.
+c.your_turn = Your turn. Token: {0}.
+c.mita_turn = Mita's turn.
+c.shown = {0}. Selected: {1}; {2}.
+c.selected = {0}; {1}.
+c.hidden = Cards hidden.
+c.hidden_w = Cards hidden. W shows them.
+c.you_put = You play: {0}.
+c.score = Score: you {0}, Mita {1}.
+c.hints = The game shows: {0}.
+c.f1_table = Token: {0}.
+c.f1_mita_card = On the table, Mita's card: {0}.
+c.f1_your_card = On the table, your card: {0}.
+c.f1_mita_hand = Mita is holding {0}, only the backs show.
+c.f1_deck = On the table, a deck of cards and a token.
+c.f3_hand = Hand from the left: {0}.
+c.f3_mark = {0}, selected
+c.f3_state = You're sitting at the low table; the game holds you there.
+c.f4 = Score: you {0}, Mita {1}. {2}
+c.no_card = No card is selected.
+c.hold = You're playing cards with the game keys. Choose a card with A and D or the left and right arrows, play it with Space or E.
+c.controls = Controls at the table: W or up arrow shows the cards, S or down arrow hides them, {0}, Space or E plays the selected card. Questions: F1 table, F2 selected card, F3 whole hand, F4 score, End picture on the selected card.
+c.questions = Questions: F1 table, F2 selected card, F3 hand, F4 score, End card picture; F1 twice: controls.
+c.ad_unknown = A and D or the left and right arrows change the selected card
+c.ad_known = A or left arrow moves the selection {0}, D or right arrow {1}
+c.dir_left = left
+c.dir_right = right
+c.no_effect_mita = Mita's turn.
+c.end_picture = {0}: {1}
+c.order_left = left
+c.order_right = right
+
+# --- tv ---
+tv.menu = On the TV screen, a game menu: {0}, {1} of {2}.
+tv.menu_keys = The game shows: A and D choose a game, E: {0}.
+tv.menu_keys_q = " Q: {0}."
+tv.case = {0}, {1} of {2}.
+tv.loading = Game loading screen.
+tv.fight_end = The fight is over. Rounds won: you {0}, Mita {1}.
+tv.penguin_end = The game is over. Maps won: you {0}, Mita {1}{2}.
+tv.draws = , draws {0}
+tv.hold = You're playing at the TV with the game keys. F1 to F4 tell you the status, a second quick F1 the controls and sounds.
+tv.f1_menu = Game menu on the TV: {0}, {1} of {2}.
+tv.f3_menu = Games: {0}.
+tv.f4_menu = In the menu: {0}.
+tv.game_forms = game|games
+tv.controls_menu = In the game menu: A and D choose a game, E: play; Q quits when the game shows that key.
+tv.volume = Left Alt minus or left Alt equals: mod sounds quieter or louder.
+tv.wait = The TV is turning on.
+tv.game_wait = The game on the screen hasn't started yet.
+
+# --- f ---
+f.intro = Fight. A left, D right, W jump, S crouch, E kick. F1 twice: sounds.
+f.legend = {0}: a fight seen from the side, you on the left, Mita on the right. A or left arrow: left, D or right arrow: right. W or up arrow: jump, S or down arrow: crouch while you hold it, E or Space: kick. The mod's sound is Mita, from her side: high when she stands, low when she crouches, higher in a jump. It ticks faster the closer she is, and a steady tone means your kick reaches her. Crack: her kick, brighter from above, darker from below. Two rising tones: you hit her. Thud: she hits you. Hiss: a wall right next to you. During a round the mod is silent; F1 says where Mita is.
+f.sounds = The tone is Mita, from her side: high standing, low crouching, higher in a jump; ticks from afar, steady when you reach her. Crack: her kick. Two rising tones: you hit. Thud: she hits you. Hiss: wall.
+f.no_sound = The mod's sounds don't work in this game; F1 to F4 tell you the status.
+f.ko_you = You win the round: you {0}, Mita {1}.
+f.ko_mita = Mita wins the round: you {0}, Mita {1}.
+f.mita = {0} {1}, {2}, {3}.
+f.dir_right = to the right
+f.dir_left = to the left
+f.pose_stand = standing
+f.pose_sit = crouching
+f.pose_air = in the air
+f.in_range = in reach
+f.out_range = out of reach
+f.break = Break between rounds.
+f.you = {0}; wall {1}, {2}.
+f.you_stand = You're standing
+f.you_sit = You're crouching
+f.you_air = You're in the air
+f.wall_right = on the right
+f.wall_left = on the left
+f.state = Health: you {0}, Mita {1}. Rounds won: you {2}, Mita {3}.
+f.goal = Fight: the first to win four rounds wins.
+f.rounds = Rounds won: you {0}, Mita {1}.
+
+# --- p ---
+p.intro = Ice rink. W, S, A and D push the penguin. F1 twice: sounds.
+p.legend = {0}: an ice rink from above, your penguin on the left, Mita's penguin on the right, snowballs everywhere. W, S, A and D or the arrows push the penguin up, down, left and right on the screen; it slides, so brake with the opposite key. The mod's sound leads to one ball, the nearest: from its side, and faster the closer you are. Each pulse has two tones: the first is always the same, the second is higher when the ball is higher on the screen, lower when it's lower. Page Up and Page Down choose another ball, Home goes back to the nearest.{1} A quiet trembling tone is Mita's penguin, louder up close. Two bright tones: you collect, one low: Mita collects. Buzz: you're about to hit a wall. During a map the mod is silent; F1 says where the ball is, F2 where Mita is, F3 twice: where the balls are.
+p.legend_corner = " Double pulse: a turn on the way around an obstacle."
+p.sounds = Pulse: the ball, from its side, faster the closer; second tone higher: ball higher on the screen, lower: lower. Trembling tone: Mita's penguin. Two bright tones: you collect, one low: Mita collects. Buzz: wall.
+p.ball_forms = ball|balls
+p.map_start = Map {0} of 2, {1} on the ice.
+p.map_end = Map over: you {0}, Mita {1}.
+p.target = Ball {0}; {1} still on the ice.
+p.target_none = No more balls on the ice.
+p.no_target = The sound isn't pointing to a ball yet.
+p.pick = Ball {0} of {1} by distance: {2}.
+p.auto = The sound leads to the nearest ball again.
+p.mita = Mita's penguin {0}{1}.
+p.mita_moves = , moving {0}
+p.mita_still = , almost still
+p.overview = Balls around you: right and up {0}, right and down {1}, left and up {2}, left and down {3}.
+p.state = Balls: you {0}, Mita {1}; {2} still on the ice.
+p.goal = Map {0} of 2: whoever collects more balls wins.
+p.maps = Maps won: you {0}, Mita {1}.
+p.break = Break between maps.
+p.here = right by you
+p.and = " and "
+p.dir_right = to the right
+p.dir_left = to the left
+p.dir_up = up
+p.dir_down = down
+
+# --- untr ---
+untr.Continue = Continue
+untr.Play = Play
+untr.Select a game = Select a game
+untr.Finish playing = Finish playing
+untr.Right = Right
+untr.Left = Left
+untr.Down = Down
+untr.Milk scandal = Milk scandal
+untr.Penguin snowballs = Penguin snowballs
+untr.New clothes are available = New clothes are available!
+untr.What are we gonna play? = What are we gonna play?
+untr.In this game, you just have to be a penguin. = In this game, you just have to be a penguin.
+untr.And glide. = And glide.
+untr.Ok, we're done with this game = Ok, we're done with this game
+untr.In this game, we're gonna fight! = In this game, we're gonna fight!
+untr.To see who's more sour = To see who's more sour
+untr.What a game! = What a game!
+untr.We've had enough milk, let's do something else. = We've had enough milk, let's do something else.
+untr.So, shall we play another game? = So, shall we play another game?
+untr.Or are we done here? = Or are we done here?
+untr.It's as simple as that. = It's as simple as that.
+untr.Collect snowballs. = Collect snowballs.
+untr.Obviously, the one with the most snowballs wins! = Obviously, the one with the most snowballs wins!
+untr.Come on, let's play two games. = Come on, let's play two games.
+untr.Wow, where are you going with that much? = Wow, where are you going with that much?
+untr.You're a born to be a penguin! = You're a born to be a penguin!
+untr.Why don't we really let you out on the ice? = Why don't we really let you out on the ice?
+untr.Oops! I have more snowballs. = Oops! I have more snowballs.
+untr.Pf, you're too slow. = Pf, you're too slow.
+untr.Didn't you unload the weight from the last game? = Didn't you unload the weight from the last game?
+untr.Ha, 1:1! = Ha, 1:1!
+untr.Ugh, it's rare for something like this to happen! = Ugh, it's rare for something like this to happen!

@@ -1,0 +1,25 @@
+# MiSide Access: built-in English texts, table "furn.location13" (Scenes\Location13\Location13Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- pokoj15 ---
+pokoj15.szafa.name = Wardrobe
+pokoj15.szafa.short = wardrobe
+pokoj15.szafa.desc = Tall, with two doors, to the left of the door as you look at it from the room.
+pokoj15.roslina.name = Tall plant in the corner
+pokoj15.roslina.short = tall plant
+pokoj15.roslina.desc = In a pot, between the wardrobe and the door.
+pokoj15.lustro.name = Standing mirror
+pokoj15.lustro.short = standing mirror
+pokoj15.lustro.desc = Tall, leaning on the wall between the door and the sofa.
+pokoj15.kanistry.name = Gas cans
+pokoj15.kanistry.short = gas cans
+pokoj15.kanistry.desc = Two blue ones with a red toolbox on top; between the sofa and the Core entrance.
+pokoj15.kosz.name = Basket by the wardrobe
+pokoj15.kosz.short = basket
+pokoj15.kosz.desc = Tall, on the floor, between the wardrobe and the Core entrance.

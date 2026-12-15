@@ -1,0 +1,211 @@
+# MiSide Access: built-in English texts, table "location10" (Scenes\Location10\Location10Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+room.salon1 = living room
+room.salon1.gen = the living room
+room.salon1.ins = the living room
+room.sypialnia2 = dark bedroom
+room.sypialnia2.gen = the dark bedroom
+room.sypialnia2.ins = the dark bedroom
+room.salon2 = dark living room
+room.salon2.gen = the dark living room
+room.salon2.ins = the dark living room
+room.korytarz = corridor with steps
+room.korytarz.gen = the corridor with steps
+room.korytarz.ins = the corridor with steps
+room.automat = arcade room
+room.automat.gen = the arcade room
+room.automat.ins = the arcade room
+room.sypialnia4 = bedroom
+room.sypialnia4.gen = the bedroom
+room.sypialnia4.ins = the bedroom
+
+t.mita = Another Mita
+
+d.mita = A Mita, but not the one you know: short dark hair, down to her neck, with a red headband. Similar clothes: red sweater, blue pleated skirt, red stockings.
+
+a.mita_stands = stands
+a.mita_cabinet = sits on the cabinet
+a.mita_sits = sits on the ladder
+a.no_talk = You can't talk to her now.
+
+oi.automat = Arcade machine
+
+d.automat = Big arcade machine against the wall: a screen in a pink neon frame, buttons below, a small red lever on the right side.
+
+oi.cartridge = Cartridge
+oi.flash = Flash drive
+
+nr.arcade = Note: still in the first living room, high on the bookcase in the corner by the door to the dark bedroom: {0}. Go back there before you play the arcade machine: after you win, that living room will be gone.
+nr.exit4 = Note: still right here, by the small table with a mirror on the right: {0}. Once through the exit door you can't come back to the bedroom.
+
+oi.board = Drawings on the board
+
+t.board = Blackboard
+
+d.board = Blackboard on the wall, with writing in chalk.
+
+t.figures = Figures in the darkness
+
+d.figures_mitas = Many figures like Mita stand in the darkness; when you come near, they bow their heads low and fold their hands under their chins.
+d.figures_dolls = Bald dummies with exposed neck bones stand in the darkness, all over the living room.
+
+t.chair_figure = Dummy on the chair
+
+d.chair_figure = A bald dummy with hinged joints sits on a chair in front of the wardrobe; its head is tilted back, its hands folded on its knees.
+
+t.standing_figure = Standing dummy
+
+d.standing_figure = A dummy stands by the bed, where the other one sat before.
+
+door.back = Door behind you
+
+d.door_back = The door you came in through; closed.
+
+door.side = Door in the wall
+
+d.door_side = Door in the living room wall; closed.
+
+door.ajar = Door ajar
+
+d.door_ajar = Door ajar at the end of the living room; something won't let you through.
+
+door.locked_side = The door is closed.
+door.locked_corridor = The door to the stairs is closed.
+
+item.flashlight = flashlight
+
+b.nosave = This scene doesn't save. If you quit before it ends, Continue takes you back to the start of the previous scene, the one with the factory; best to play it in one go.
+
+pause.nosave = this scene doesn't save: after you quit, Continue takes you back to the start of the previous scene
+
+b.start = A living room like the one in the house you know, only quiet and half dark; just the ceiling lamp by the fan is on.
+b.flashlight = You're holding a flashlight.
+b.flashlight_off = You put the flashlight away.
+b.dark_bedroom = A dark bedroom, so cold that your breath steams. Many figures like Mita stand in the darkness.
+b.mitas_hide = In the flashlight beam a figure like Mita bows her head low and folds her hands under her chin.
+b.dark_salon = A dark living room. Figures like Mita stand here too. At the end of the room, a door ajar.
+b.mita_jump = Another Mita jumps down right in front of you.
+b.dolls = Bald dummies with exposed neck bones now stand in the dark living room.
+b.corridor = Behind the door, a narrow corridor; steep steps lead up.
+b.automat_room = A small room upstairs. Straight ahead, an arcade machine in pink neon, boxes next to it; on the left a blackboard, on the right a ladder.
+b.look_done = You turn around.
+b.bedroom4 = A lit bedroom. The door slams behind you. On a chair, slightly to the left, sits a bald dummy.
+b.attack = The dummy lunges at you from the chair and claws your arm bloody. With both hands you push it back onto the chair.
+b.attack_after = The dummy on the chair is gone. Another stands in its place.
+
+arc.enter = Arcade machine with a game. You pull the small red lever on the side; the screen lights up and the game loads.
+arc.exit = The arcade screen goes dark. You take your hands off the buttons.
+
+mm.enter = The game on the arcade screen is played with the mouse; the mod gives you a list of items. Page Up and Page Down choose an item, Home reads it, End describes it, Enter uses it. When the game waits for a click, Enter moves the text on. F1: what's in view, F4: lights. Silence speech here with right Control. Escape opens this game's menu; leaving through it erases progress and the tutorial.
+mm.hold = You're playing the arcade machine: Page Up and Page Down choose an item, Enter uses it, F1 says what's in view.
+mm.controls = Page Up and Page Down: item; Home: name; End: description; Enter: use, or next in the text. F1: what's in view, F4: lights. Silence speech with right Control. Escape: this game's menu, with an exit that erases progress.
+mm.none = Nothing works here now.
+mm.not_now = {0}: doesn't work now.
+mm.item = {0}, {1} of {2}
+mm.menu_open = This game's menu is open: W and S or the arrows choose, E confirms, Escape closes.
+mm.next = Next.
+mm.busy = Waiting for the last action to finish.
+mm.exit_note = note: this game's progress and the tutorial will be lost
+mm.monitor = Monitor: {0}
+mm.speak = {0}
+mm.click_more = Enter: next.
+mm.pulse = Pulsing: {0}.
+mm.lamp_up = A green light comes on. Green: {0} of 4.
+mm.lamp_down = A green light goes out, a red one blinks. Green: {0} of 4.
+mm.lamps = Green lights: {0} of 4.
+mm.tutorial = The tutorial is on.
+mm.arrive = A prototype comes in behind the window.
+mm.red = The prototype's eyes glow red.
+mm.stands = The prototype stands behind the window.
+mm.view_empty = Nothing behind the window.
+mm.view_proto = Behind the window stands a prototype: a golden-brown dummy with dark joints and round black eyes.
+mm.view_mita = Behind the window stands Mita.
+mm.view_red = Behind the window stands a prototype with red eyes.
+mm.view_monitor = Monitor: {0}
+mm.view_monitor_empty = No text on the monitor.
+mm.view_tape_desk = A data film lies on the desk.
+mm.view_tape_on = The film lies on the standard.
+mm.view_box = A box of clothes lies on the floor.
+mm.no_reaction = No visible reaction.
+
+el.monitor = Monitor
+
+eld.monitor = Monitor on the left. Enter zooms in or out.
+
+el.window = Window
+
+eld.window = Window straight ahead, behind it a place for the prototype. Enter zooms in or out.
+
+el.scanner = Scanner
+
+eld.scanner = Scanner button in the middle, low in front of the window.
+
+el.tape = Data film
+
+eld.tape = Clear film with a pattern of points and lines, on the desk. Enter puts it on the standard.
+
+el.pattern = Standard
+
+eld.pattern = Standard of points and lines on the desk; the film goes on it.
+
+el.emo1 = Button with a face with hearts
+
+eld.emo1 = Left button column, top: face with hearts.
+
+el.emo2 = Button with a crying face
+
+eld.emo2 = Left column, middle: crying face with a tear.
+
+el.emo3 = Button with a blushing face
+
+eld.emo3 = Left column, bottom: blushing face.
+
+el.act1 = Button with an up arrow
+
+eld.act1 = Right button column, top: up arrow.
+
+el.act2 = Button with a curved arrow
+
+eld.act2 = Right column, middle: curved arrow.
+
+el.act3 = Button with a down arrow
+
+eld.act3 = Right column, bottom: down arrow.
+
+el.lever_up = Lever up
+
+eld.lever_up = Lever on the far right. Enter moves it up.
+
+el.lever_down = Lever down
+
+eld.lever_down = Lever on the far right. Enter moves it down.
+
+el.box = Box of clothes
+
+eld.box = Box of clothes that fell from the hatch. Enter hands it to the figure behind the window.
+
+r.zoom_in = The view zooms in.
+r.zoom_out = The view goes back.
+r.scan = Behind the window a red light blinks; the prototype is scanned.
+r.scan_empty = The scanner blinks.
+r.love = Red hearts appear above the prototype.
+r.sad = A blue tear appears by the prototype's head.
+r.shy = A pink blush appears on the prototype's cheeks.
+r.handsup = The prototype puts its hands up.
+r.rotate = The prototype turns all the way around.
+r.sit = The prototype sits down.
+r.tape_match = Film on the standard: all the points and lines match.
+r.tape_diff = Film on the standard: five points match, one doesn't.
+r.tape_back = The film goes back to the desk.
+r.lever_up = The press comes down on the prototype.
+r.box_falls = A box of clothes falls from the hatch.
+r.dressed = The press rises; Mita now stands behind the window in white underwear, barefoot.
+r.lever_down = A trapdoor opens; the prototype drops down.
+r.lever_fail = The lever doesn't budge.
+r.box_ok = You hand over the box. The figure behind the window takes it and leaves.
+r.box_fail = The box falls to the floor.

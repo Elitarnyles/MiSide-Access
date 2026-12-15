@@ -1,0 +1,103 @@
+# MiSide Access: built-in English texts, table "location9" (Scenes\Location9\Location9Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+room.pokoj = factory room
+room.pokoj.gen = the factory room
+room.pokoj.ins = the factory room
+
+t.small = The tiny figure on the table
+t.small_named = Chibi Mita
+
+d.small = A tiny figure, a dozen or so centimeters tall, in a red sweater and a blue skirt, with an orange headband on her navy blue hair.
+
+a.small_stands = stands on the table
+a.small_walks = walks across the table
+a.small_search = searches a tiny piece of furniture
+a.small_nope = shakes her head
+a.small_found = shows a tiny key
+a.small_door = opens a small door in the little room's wall with the key
+a.small_cart = pushes a cart
+a.small_point_cart = points at the cart with iron
+a.small_point_pipe = points at the pipe on the furnace
+a.small_point_wood = points at the wood
+a.small_wood = puts logs in the furnace
+a.small_sit = sits at the bellows
+a.small_cup = opens the crucible
+a.small_button = presses a small button
+a.small_hands = raises her little hands
+a.small_talk = a speech bubble above her head
+a.no_talk = You can't talk to her now.
+
+oi.tumb = Tiny cabinet
+oi.scarf = Tiny wardrobe
+oi.longtumb = Tiny dresser
+oi.shelves = Tiny shelves
+
+d.mini = Miniature furniture in the little pink room on the table, next to the factory.
+d.mark = An exclamation mark glows above it.
+
+oi.cart = Cart with iron
+
+d.cart = Tiny blue cart with iron ingots, by the factory's pipe.
+
+oi.woods = Wood
+
+d.woods = A few tiny logs on a small shelf at the back of the factory.
+
+oi.blowood = Bellows
+
+d.blowood = Tiny bellows by the factory's furnace.
+
+oi.bigbutton = Big button
+
+d.bigbutton = Big red button on the factory's red box, next to the press.
+
+oi.key = Key
+
+nr.exit = Note: still on the stool with the cactus: {0}. Once through this door you can't come back to this room; take it before you leave.
+
+d.key = Gold key fresh from the mold; it lies on the mold's grate.
+
+oi.door = Door
+
+d.door = Wooden door in the wall with the table, right next to it.
+d.door_locked = Wooden door in the wall with the table, right next to it. Locked.
+
+oi.lock = Lock by the door
+
+d.lock = Round metal lock in the torn wall, right next to the door.
+
+oi.flash = Flash drive
+oi.talk = Tiny figure: talk
+
+item.key = key
+
+bellows.note = ; each press of E is one puff of the bellows
+bellows.progress = Bellows: {0} percent.
+bellows.ready = The fire in the furnace blazes.
+
+b.start = A tall room with a mezzanine. Straight ahead, a table with a miniature factory, in a hole torn in the wall and floor.
+b.marks = Exclamation marks light up above four tiny pieces of furniture in the little pink room on the table.
+b.search = Chibi Mita looks inside.
+b.nope = She shakes her head. The exclamation marks above the other furniture still glow.
+b.found = She pulls out a tiny key, hops and waves it.
+b.door = She unlocks a small door in the little room's wall and goes out to the factory.
+b.cart = {0}She brings the cart of iron ingots and leaves it by the pipe.
+b.pour = You pour the ingots from the cart into the furnace pipe.
+b.take_woods = You move the logs from the shelf to the table.
+b.wood = She opens the furnace, throws in the logs one by one, closes the door and presses a button.
+b.sit = She sits on a small stool at the bellows.
+b.cup = She opens the crucible. {0}Molten metal slowly flows into a key-shaped mold; the machine works on its own.
+b.button = She presses a small button. A glass cover swings back and reveals a big red button.
+b.press = The press comes down on the red-hot mold.
+b.key = A gold key pops out of the mold and lands on its grate.
+b.talk_icon = A speech bubble appears above Chibi Mita's head.
+b.unlock = You put the key in the lock and turn it. The lock gives; the key stays in the lock.
+b.ring = The ring flares up; its text {0} changes to {1}.
+b.ring_plain = The ring flares up.
+
+t.small_unnamed = The tiny figure

@@ -1,0 +1,92 @@
+# MiSide Access: built-in English texts, table "location4full" (Scenes\Location4\Location4Strings.cs (Full)).
+# Full-game variants; a key here wins over the same key in location4.
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.fragment = miniature house|the miniature house|the miniature house
+
+# --- b ---
+b.stay_jump = Mita jumps in surprise.
+b.stay_hand = Mita takes your hand.
+b.stay_blush = Mita blushes.
+b.stay_click = Mita snaps her fingers twice; sparks flash in her hand.
+b.stay_change = The picture hisses like a TV changing channels and flashes pink. The room disappears: from above you see a miniature house among stars, and in it you and Mita as tiny figures, in the bedroom by the wardrobe. The music changes.
+
+# --- fr ---
+fr.b_tv = In the living room Mita sits on the sofa, the TV on in front of her.
+fr.b_sit = You sit down on the sofa next to Mita, in front of the TV.
+fr.b_phone = The camera pulls back farther and farther; the house turns out to be a picture on a phone screen. The music fades.
+fr.b_phone_away = The phone screen goes dark and the house disappears; the phone turns, floats away and shrinks until it's gone.
+fr.b_star = A small star flashes in the middle of the black screen.
+fr.b_finish_tail = Back to the menu in a moment.
+fr.finish = A window pops up on the black screen, "{0}": {1}
+fr.intro = Shift Home takes your tiny figure to the pink marker by the sofa. Or steer with the arrows or W, S, A, D in screen directions; Page Up and Page Down are the list, F1 says where you are.
+fr.room_bedroom = in the bedroom
+fr.room_kitchen = in the kitchen
+fr.room_living = in the living room
+fr.room_bath = in the bathroom
+fr.right = {0} to the right
+fr.left = {0} to the left
+fr.up = {0} up
+fr.down = {0} down
+fr.here = right next to you
+fr.item = {0}: {1}, {2}.
+fr.t_marker = Pink marker by the sofa
+fr.d_marker = A pink marker on the floor by the sofa in the living room, blinking. When you reach it, the game sits you down itself.
+fr.t_mita = Mita
+fr.d_mita_walks = Mita is walking to the living room.
+fr.d_mita_sits = Mita is sitting on the sofa in front of the TV.
+fr.t_tv = Television
+fr.d_tv = The TV in the living room, turned on.
+fr.hold_walk = You steer the tiny figure with the arrows or W, S, A, D; Shift Home takes it to the marker.
+fr.hold_scene = Nothing to press now; the game returns to the menu by itself.
+fr.controls = Arrows or W, S, A, D: the tiny figure walks that way on the screen. Shift Home: walk to the marker, again to stop. Page Up and Page Down: target list, Home: selected target, End: its description. F1 or B: where you are; F2: selected target; F3: the whole view; F4: what the game is waiting for.
+fr.f1 = You're in the house, {0}. Marker: {1}.
+fr.no_marker = not visible
+fr.view = The miniature house from above: at the top left the bedroom with the wardrobe, below it the kitchen, in the middle the living room with the sofa and TV, on the right the bathroom.
+fr.you = You: {0}.
+fr.mita_walks_at = Mita is walking: {0}.
+fr.mita_sits_at = Mita is sitting on the sofa: {0}.
+fr.marker_at = Pink marker by the sofa: {0}.
+fr.tv_on = The TV is on.
+fr.f4 = The game is waiting for you to reach the blinking pink marker by the sofa where Mita sits down.
+fr.scene_sit = You're sitting on the sofa next to Mita in front of the TV.
+fr.scene_phone = The house is on a phone screen; nothing to press.
+fr.where = You're in the house, {0}.
+fr.stop = You stop.
+fr.go = Walking to the marker.
+fr.stuck = Can't get there; use the arrows.
+fr.no_path = Walking doesn't work now.
+fr.wall = Wall.
+fr.after_walk = Marker: {0}.
+
+# --- p ---
+p.intro = Ice rink. The autopilot plays for you: it pushes the penguin just like W, S, A and D. Shift Home stops and resumes it. F1 twice: sounds.
+p.intro_manual = Ice rink. W, S, A and D push the penguin; Shift Home starts the autopilot. F1 twice: sounds.
+p.auto_on = The autopilot is playing: it pushes the penguin itself. Shift Home stops it.
+p.auto_off = Autopilot stopped: you push with W, S, A and D. Shift Home starts it again.
+p.auto_map1 = The autopilot plays this map for you.
+p.auto_map = The autopilot plays this map too.
+
+# --- tv ---
+tv.penguin_cloth_retry = The collectible outfit takes two map wins in one session, and the TV won't repeat this game. To try again, load this chapter from the start: Load game, item 3.
+
+# --- nr ---
+nr.penguins = Note: the ball game for a collectible outfit is still waiting at the TV. The cards on the low table end the free time and switch off the TV controllers for the rest of the chapter; play first.
+
+# --- f ---
+f.intro = Fight. A left, D right, W jump, S crouch, E kick; Shift Home starts the autopilot. F1 twice: sounds.
+f.intro_auto = Fight. The autopilot fights for you. Shift Home stops and resumes it. F1 twice: sounds.
+f.auto_on = The autopilot is fighting. Shift Home stops it.
+f.auto_off = Autopilot stopped: you fight now. Shift Home starts it again.
+f.auto_round = Round {0}, the autopilot is fighting.
+f.auto_key = Shift Home starts an autopilot that fights for you.
+f.auto_key_stop = The autopilot is fighting; Shift Home or any fight key stops it.
+f.legend = {0}: a fight seen from the side, you on the left, Mita on the right. A or left arrow: left, D or right arrow: right. W or up arrow: jump, S or down arrow: crouch while you hold it, E or Space: kick. The mod's sound is Mita, from her side: high when she stands, low when she crouches, higher in a jump. It ticks faster the closer she is, and a steady tone means your kick reaches her. Crack: her kick, brighter from above, darker from below. Two rising tones: you hit her. Thud: she hits you. Hiss: a wall right next to you. During a round the mod is silent; F1 says where Mita is.
+
+# --- fr ---
+fr.and = " and "

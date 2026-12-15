@@ -1,0 +1,32 @@
+# MiSide Access: built-in English texts, table "furn.location3" (Scenes\Location3\Location3Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- salon ---
+salon.szafka_dluga.desc = Low, against the kitchen wall, between the kitchen door and the entryway. On it a potted plant and a small framed picture.
+
+# --- lazienka ---
+lazienka.kaczka.name = Rubber duck
+lazienka.kaczka.short = rubber duck
+lazienka.kaczka.desc = Small, low, on the bottom shelf of the cabinet next to the sink, by the plastic basin.
+lazienka.kaczki.name = Rubber ducks in the shower
+lazienka.kaczki.short = rubber ducks
+lazienka.kaczki.desc = A few small ones and one bigger, on the shower floor.
+
+# --- kuchnia ---
+kuchnia.kaczka.name = Rubber duck on the cabinets
+kuchnia.kaczka.short = rubber duck
+kuchnia.kaczka.desc = High up, on the wall cabinets above the counter by the stove.
+
+# --- sypialnia ---
+sypialnia.stol.name = Table with the machine
+sypialnia.stol.short = table with the machine
+sypialnia.stol.desc = Long, metal, against the wall opposite the bed, covered by a red machine: a scanner, a small screen, battery sockets and cables.
+sypialnia.platforma.name = Round platform by the table
+sypialnia.platforma.short = round platform
+sypialnia.platforma.desc = Pink, flat and round, on the floor next to the table with the machine, joined to it by thick cables. You can step on it.

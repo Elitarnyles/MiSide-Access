@@ -1,0 +1,165 @@
+# MiSide Access: built-in English texts, table "location6" (Scenes\Location6\Location6Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.dol = basement
+room.dol.gen = the basement
+room.dol.ins = the basement
+room.schody = stairs
+room.schody.gen = the stairs
+room.schody.ins = the stairs
+
+# --- t ---
+t.cage = Mita in the cage
+t.knife = Mita with the knife
+
+# --- a ---
+a.no_talk = You can't talk to her now.
+a.sits = sits on the cage floor
+a.stands = stands at the bars
+a.back = stands with her back turned
+a.talks_knife = talks to the Mita with the knife
+a.looks = looks at you
+a.k_runs_down = hurries down the stairs
+a.k_runs = runs
+a.k_checks = searches the basement
+a.k_talks = talks to the Mita in the cage
+a.k_walks = walks
+a.k_looks = stands and looks around
+
+# --- d ---
+d.cage = Behind the bars of the cage, under the stairs.
+d.knife = She's holding a knife.
+d.key = On the boiler's gray box, next to the orange lamp.
+
+# --- oi ---
+oi.key = Key
+oi.console = Console
+oi.cartridge = Cartridge
+oi.safe_btn = Safe: button {0}
+oi.safe_back = Safe: arrow, undoes a digit
+oi.safe_handle = Safe: handle
+oi.safe_console = Console in the safe
+
+# --- item ---
+item.key = key
+item.ring = ring on your finger
+item.ring_hand = ring in your hand
+item.console = console in your hand
+
+# --- t ---
+t.stairs_up = Stairs up
+
+# --- d ---
+d.stairs_up = Steep stairs up to a door.
+
+# --- t ---
+t.stairs_down = Stairs down
+
+# --- d ---
+d.stairs_down = Steep stairs down to the basement.
+
+# --- t ---
+t.marker = Path marker
+
+# --- d ---
+d.marker = A trail of light the ring keeps sending along the way to where it points; a pointer turns on the ring.
+
+# --- text ---
+text.screen = Console screen
+text.screen_work = a pink room seen through someone's eyes; their hands put something together, Mita sits next to them
+text.safe = Safe display
+
+# --- d ---
+d.lamp = An orange lamp is on by the boiler.
+
+# --- b ---
+b.open = In front of you, steep stairs down to the basement.
+b.flash_gone = The flashlight goes out and disappears from your hand.
+b.cage_stands = The Mita in the cage stands up and turns to you.
+b.lamp = At the far end of the basement, an orange lamp comes on by the boiler.
+b.point_key = The Mita in the cage points deep into the basement.
+b.key_give = You pass the key through the bars; Mita takes it.
+b.ring_give = Mita puts a ring in your palm.
+b.ring_on = You slide the ring onto your right middle finger; green symbols light up on it.
+b.icon = A talk icon appears above the Mita in the cage.
+b.point_console = In the cage Mita points at a console on a box.
+b.console_take = You pick up the console and open it.
+b.screen_stop = On the screen the person falls down.
+b.screen_look = On the screen Mita looks straight at you.
+b.screen_off = The screen suddenly goes dark.
+b.drop = You close the console and put it down.
+b.cage_back = In the cage Mita turns her back to you.
+b.door_top = The Mita with the knife comes in at the top of the stairs.
+b.crouch = You crouch; the game keeps you down.
+b.stand = You stand up. The ring disappears from your hand.
+b.k_talk = The Mita with the knife stops at the cage.
+b.k_leaves = The Mita with the knife walks off.
+b.k_leaves_you = The Mita with the knife walks from the cage toward you.
+b.k_pass = The Mita with the knife passes right by you.
+b.k_looks = The Mita with the knife stands at the far end and looks around.
+b.k_back = The Mita with the knife comes running back.
+b.cage_looks = The Mita in the cage looks at you.
+b.exit = You leave the basement.
+
+# --- kp ---
+kp.intro = Lock keypad. The number row presses the buttons, Backspace undoes the last digit, F1 says what's on the display. No need to confirm: the lock checks the entry itself after the fourth digit. The entry disappears six seconds after the last button.
+kp.intro_right = F1 also gives the code, and Shift Enter pressed twice enters it for you.
+kp.intro_short = Lock keypad.
+kp.spot = Spot in front of the lock keypad
+kp.entered = Entered: {0}.
+kp.back = Undone. Entered: {0}.
+kp.back_empty = Undone. Display empty.
+kp.back_none = Display empty, nothing to undo.
+kp.wrong = Entered: {0}. The display blinks and goes dark; entry cleared.
+kp.wrong_plain = The display blinks and goes dark; entry cleared.
+kp.timeout = The display went dark; the entry is cleared.
+kp.lock = Entered: {0}. An X appears on the display; the buttons stop working.
+kp.lock_plain = An X appears on the display; the buttons stop working.
+kp.busy = The display is still blinking; the button entered nothing.
+kp.need_on = Enter on "Safe" starts entering the code.
+kp.far = The lock keypad is too far away. Shift Enter on "Safe" takes you to it.
+kp.open = Entered: {0}. The display doesn't blink or go dark, the digits stay; the lock has released. You can use the handle.
+kp.open_plain = The display doesn't blink or go dark; the lock has released. You can use the handle.
+kp.code = Code from the scene after the ending: {0}.
+kp.f1 = Lock keypad. On the display: {0}.
+kp.f1_off = Lock keypad. The display is dark, the entry empty.
+kp.f1_open = The lock is open; you can use the handle.
+kp.f1_opening = The small door is opening.
+kp.f1_lock = The lock is blocked: an X on the display, the buttons don't work.
+kp.f1_far = Safe with a lock keypad: {0}, {1}.
+kp.furn_ready = A safe in the wall; the lock has released, you can use the handle.
+kp.furn_open = A safe in the wall; its door is open.
+kp.furn_lock = A safe in the wall; an X on the display, the buttons don't work.
+kp.furn_off = A safe in the wall; the lock doesn't respond.
+kp.auto_ask = Lock autopilot: press Shift Enter again within ten seconds, and the mod enters the code.
+kp.auto_go = Entering the code.
+kp.auto_none = The autopilot can't help here.
+kp.auto_nocode = The autopilot doesn't know the code: it couldn't be read in the menu.
+kp.auto_never = The autopilot is off in setting PuzzleAutoSolve.
+kp.auto_stop = Autopilot interrupted.
+kp.handle = You turn the handle; the small door opens.
+kp.inside = Inside is an open handheld console, purple, with a cartridge in it; its screen shows what you see, live, a picture within a picture. Next to it, on a cable, a small round device with a tiny screen that says {0}.
+kp.inside_plain = Inside is an open handheld console, purple, with a cartridge in it; its screen shows what you see, live, a picture within a picture.
+kp.empty = The small door is open; empty inside.
+kp.take = You take the console in your hand. The game does the rest itself.
+kp.end = You take the cartridge out of the console. The console screen goes dark, the picture tears and tilts, red floods everything and the death sound plays; then black. The game returns to the main menu.
+
+# --- fail ---
+fail.time = The Mita with the knife came back and got you. You're back at the cage.
+fail.seen = The Mita with the knife noticed you and got you. You're back at the cage.
+fail.near = The Mita with the knife was right next to you and got you. You're back at the cage.
+
+# --- kp ---
+kp.w_empty1 = one empty space
+kp.w_empty2 = two empty spaces
+kp.w_empty3 = three empty spaces
+kp.w_empty4 = four empty spaces
+kp.w_empty_n = " empty spaces"
+kp.w_off = dark
+kp.w_blank = empty
+kp.w_and = " and "

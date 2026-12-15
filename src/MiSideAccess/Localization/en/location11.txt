@@ -1,0 +1,505 @@
+# MiSide Access: built-in English texts, table "location11" (Scenes\Location11\Location11Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+room.korytarz13 = corridor
+room.korytarz13.gen = the corridor
+room.korytarz13.ins = the corridor
+room.labirynt = maze
+room.labirynt.gen = the maze
+room.labirynt.ins = the maze
+room.pierscien = ring corridor
+room.pierscien.gen = the ring corridor
+room.pierscien.ins = the ring corridor
+room.schody = stairs down
+room.schody.gen = the stairs down
+room.schody.ins = the stairs down
+room.hala = flooded hall
+room.hala.gen = the flooded hall
+room.hala.ins = the flooded hall
+room.galeria = gallery above the hall
+room.galeria.gen = the gallery above the hall
+room.galeria.ins = the gallery above the hall
+room.sluza = passage between the doors
+room.sluza.gen = the passage between the doors
+room.sluza.ins = the passage between the doors
+room.miasto = round shaft
+room.miasto.gen = the round shaft
+room.miasto.ins = the round shaft
+room.wyjscie6 = small entry with an iron door
+room.wyjscie6.gen = the small entry with an iron door
+room.wyjscie6.ins = the small entry with an iron door
+room.dalej = next part
+room.dalej.gen = the next part
+room.dalej.ins = the next part
+
+b.start = A tiled corridor, almost completely dark. Pale light comes from around the bend.
+b.maze = A maze of blue-tiled partitions, like a big bathhouse. A lamp glides along the ceiling and stops above the spot where you stand.
+b.ring = A short ring corridor around a shaft with a railing. Up and down the shaft you see identical floors.
+b.stairs = Stairs lead down to the water.
+b.hall = In front of you a dark, flooded hall with rows of thick arches; warm light glows at the far end.
+b.hall_f1 = A dark, flooded hall with rows of thick arches; warm light glows at the far end.
+b.bodies = Motionless dummies stand around the ladder. The ones that chased you freeze beside them with a crack.
+b.gallery = A round tiled gallery with railings in the middle. Straight ahead, a door.
+b.city = A huge, dark tiled shaft. On the right, a narrow ledge with a crumbling edge runs along the wall above the abyss.
+b.exit6 = In front of you, a massive iron door.
+
+g.start_on = Chase. A dummy has appeared a few meters behind you. It moves only when you're not looking at it, stands still while you see it and kills only up close. The autopilot leads: it walks and watches the dummy. Press nothing; Shift Home stops the autopilot.
+g.start_off = Chase. A dummy has appeared a few meters behind you. It moves only when you're not looking at it, stands still while you see it and kills only up close. The escape autopilot is off in settings; Shift Home starts it, Shift Enter follows Way forward, and F4 says which dummies are moving.
+g.wake_on = A dark, flooded hall with rows of thick arches; fast dummies have started moving. The autopilot leads along the walls and keeps them all in view.
+g.wake_off = A dark, flooded hall with rows of thick arches; fast dummies have started moving. The autopilot is stopped; Shift Home resumes it, F4 says which dummies are moving.
+g.fail = A dummy caught you. The game takes you back to the checkpoint; the autopilot starts by itself.
+g.fail_off = A dummy caught you. The game takes you back to the checkpoint.
+g.finish = Ladder. You climb up; the chase ends here.
+g.flash_hold = End of the path. The autopilot stands in the circle by the ladder where the dummies stop for good; they won't catch you here. Above the ladder, in a dummy's hand, is a flash drive for the collection: Enter or G takes it, whatever is selected on the list, and then the autopilot climbs the ladder by itself. Shift Home: up the ladder without the flash drive.
+g.flash_go = The autopilot walks to the ladder.
+g.flash_skip = No flash drive: the autopilot walks to the ladder.
+g.flash_unsafe = It isn't safe to wait here: the autopilot walks to the ladder without the flash drive. It'll be back the next time the chapter loads.
+
+nr.ladder = Note: still above the ladder, in a dummy's hand: {0}. Once up the ladder you can't come back to the hall. The item is selected on the list; G takes it from here.
+nr.wardrobe = Note: still in this bedroom, on the shelf in the corner: {0}. Once you leave through the wardrobe you can't come back to the bedroom.
+
+oi.ladder = Ladder
+
+d.ladder = Metal ladder up to the gallery above the hall.
+
+oi.iron_door = Iron door
+
+d.iron_door = Massive iron door.
+
+oi.flash = Flash drive, optional
+
+room.mgla = fog
+room.mgla.gen = the fog
+room.mgla.ins = the fog
+room.dom = house in the fog
+room.dom.gen = the house in the fog
+room.dom.ins = the house in the fog
+room.pietro = upper floor
+room.pietro.gen = the upper floor
+room.pietro.ins = the upper floor
+room.most = bridge
+room.most.gen = the bridge
+room.most.ins = the bridge
+room.tunel = tunnel
+room.tunel.gen = the tunnel
+room.tunel.ins = the tunnel
+room.stacja = cable car station
+room.stacja.gen = the cable car station
+room.stacja.ins = the cable car station
+room.wagon = cable car
+room.wagon.gen = the cable car
+room.wagon.ins = the cable car
+room.trasa = cable car line
+room.trasa.gen = the cable car line
+room.trasa.ins = the cable car line
+room.peron = last station
+room.peron.gen = the last station
+room.peron.ins = the last station
+room.obraz = picture room
+room.obraz.gen = the picture room
+room.obraz.ins = the picture room
+room.czarny = pink bedroom
+room.czarny.gen = the pink bedroom
+room.czarny.ins = the pink bedroom
+room.pokoj9b = room with a door
+room.pokoj9b.gen = the room with a door
+room.pokoj9b.ins = the room with a door
+
+b.fog = Behind the door, metal catwalks hang high in thick fog. A giant sphere glows far away, and on the right stands a two-story house.
+b.house = On the catwalks, two closed electric doors in tall frames. By the house, a terminal with a round screen and a switch.
+b.upper = Behind a round window by the stairs a bald dummy looks around. Then a long balcony, at its end a second terminal and a switch.
+b.door1 = The first electric door opens.
+b.door2 = The second electric door opens.
+b.fridge = A fridge crashes down right in front of you.
+b.plane = {0}In the fog a giant silhouette moves past. Mita is no longer by the house.
+b.bridge = The catwalk leads to an entrance in a huge wall of metal plates. Next to it two windows hang in the air.
+b.bridge2 = In front of you, a long hanging bridge over the void; furniture flies in the wind.
+b.station = A round tunnel with rows of yellow lamps; at the end a purple glow.
+b.station2 = The fog disappears and it gets dark; the platform's edges glow yellow.
+b.lift_arrive = A red cable car stops. Chibi Mita gets off and walks back the way you came.
+b.wagon = Inside the cable car; at the front, a cannon with a seat.
+b.button = A start button lights up by the cannon.
+b.ride = The car moves off; you sit down at the cannon.
+b.lift_end = The cable car stops and opens its door.
+b.platform = A dark platform of crooked slabs. An arcade machine stands on it; farther on there's a hole in the wall, behind it a pink room.
+b.picture_room = An empty pink room. Straight ahead hangs a small, bright picture: a black figure sits curled up on a bed.
+b.look_wait = You look at the picture up close. Hold still a moment.
+b.shift = The picture fills your whole view and darkness falls. Then it hangs in front of you again, but there's a door behind you.
+
+g.talk_guard = Mita is still talking to you; walking away ends the conversation. Press the same key again to go anyway.
+
+way.arrived_door = You're at the door; Shift Enter goes through.
+way.arrived_wagon_door = You're at the cable car door; Shift Enter gets off onto the platform.
+way.arrived_terminal = You're at the terminal; Shift Enter starts the puzzle.
+way.arrived_switch = You're at the switch; Shift Enter flips it.
+way.arrived_button = You're at the start button; Shift Enter presses it.
+way.arrived_iron = You're at the iron door; Shift Enter opens it.
+way.stage = One stage done; Shift Home goes on.
+way.wait_door = The electric door is still opening; Way forward in a moment.
+way.wait_lift = The cable car is still on its way; Way forward will lead to it when it stops.
+way.wait_lift_door = The cable car door is opening; Way forward in a moment.
+way.wait_radio = The voice on the radio is still talking; the start button lights up when it's done.
+way.wait_lift_end = The cable car is still moving; Way forward will be back when it stops.
+
+t.radio = The voice on the radio
+t.mita_roof = Mita
+t.mini = Chibi Mita
+
+d.mita_roof = Mita stands on the house's upper catwalk, leaning over the railing.
+
+a.mita_roof = higher up, behind the railing
+
+d.mini = Chibi Mita, a tiny figure, walks back the way you came.
+d.figure = A bald dummy with empty eye sockets; it chases you and moves when you're not looking at it.
+
+oi.terminal = Terminal with a screen
+
+d.terminal = Terminal with a round screen; on the screen a line puzzle. Enter starts it.
+
+oi.switch = Switch
+
+d.switch = Big lever on the catwalk, next to the terminal.
+
+oi.lift_button = Start button
+
+d.lift_button = Button by the cannon; it starts the ride.
+
+oi.arcade = Arcade machine, optional
+
+d.arcade = Arcade machine with a dark screen. An optional game; the way forward doesn't depend on it. Enter starts the game.
+d.arcade_gone = The machine is only here; when you go on, it disappears.
+
+arc.shooter_enter = Arcade machine with a first-person shooter in an arena above lava, with three waves of enemies. You pull the small red lever on the side; the screen lights up and the game loads. When the intro ends, Enter starts the round, and the mod's autopilot plays for you. Escape opens this game's menu: W and S or the arrows change the selection, E selects, the Exit item ends the game.
+arc.shooter_enter_manual = Arcade machine with a first-person shooter in an arena above lava, with three waves of enemies; you aim with the mouse. The mod's autopilot is off in settings. When the intro ends, Enter or a game key starts the round; the mod's keys and left Control don't start it. Escape opens this game's menu: W and S or the arrows change the selection, E selects, the Exit item ends the game.
+arc.exit = The arcade screen goes dark. You take your hands off the buttons.
+
+sh.start = Shooter. The autopilot plays for you: it turns the view to the enemies and shoots. Press Enter to start. Shift Home stops the autopilot.
+sh.start_manual = Shooter. You play: the mouse turns the view, the left mouse button shoots, W, S, A, D walk, Space jumps. Press Enter to start. Shift Home starts the autopilot.
+sh.go = The autopilot plays.
+sh.death = Your character is down; the same wave starts over.
+sh.win_clean = You win without taking a hit.
+sh.win = You win, hits taken: {0}.
+sh.result = Results screen. Enter ends the game.
+sh.auto_off = Shooter autopilot stopped. You play now, with the mouse and game keys.
+sh.auto_on = The shooter autopilot plays.
+sh.f1 = Wave {0} of 3: {1} of {2} enemies left, hits taken {3}. {4}
+sh.f1_wait = Shooter intro screen; Enter starts the round. {0}
+sh.f1_result = Shooter results screen; Enter ends the game.
+sh.state_auto = The autopilot is playing.
+sh.state_manual = You're playing.
+sh.hold = You're playing the arcade shooter.
+sh.controls = The autopilot turns the view and shoots. Shift Home stops and resumes it; when it's stopped, you play with the mouse and game keys. Left Control doesn't shoot. Escape opens the game's menu. F1 says the wave, enemies and hits.
+sh.controls_manual = You play: the mouse turns the view, the left mouse button shoots, W, S, A, D walk, Space jumps. Left Control doesn't shoot. Shift Home starts the autopilot. Escape opens the game's menu. F1 says the wave, enemies and hits.
+sh.remind = The arcade machine on the platform works only until you go on, and your save still lacks achievements from its game.
+sh.guard = Way forward leads past the arcade machine, which then disappears. Press again within 8 seconds to go.
+sh.start_retry = After a hit the autopilot starts over by itself; eight attempts at most.
+sh.hit_retry = Hit. This attempt can't earn the no-hit achievement anymore; the autopilot starts over.
+sh.hit_keep = Hit. This attempt can't earn the no-hit achievement anymore; the autopilot plays on to a normal win. After the win the arcade machine disappears, and a run without a hit will need the chapter loaded again. To keep the machine, leave now: Escape, Exit.
+sh.hit_giveup = Hit in the last, eighth attempt. The autopilot leaves the game, and the arcade machine stays on the platform; Enter on it starts over.
+sh.hit_manual = Hit. This attempt can't earn the no-hit achievement anymore. To start over: Escape, Exit, then Enter on the arcade machine.
+sh.retry_enter = Attempt {0} of {1}; the game is loading.
+sh.retry_stuck = The retry got stuck at step: {0}. Go to the arcade machine yourself: Enter on it on the list.
+sh.f1_attempt = Attempt {0} of {1}.
+sh.step_exit = leaving the game
+sh.step_stand = stepping away from the machine
+sh.step_load = loading the game
+sh.step_start = starting the round
+
+oi.prayer = Keyboard and screen, optional
+
+d.prayer = Keyboard in front of a big screen; optional. The game may ask here to open a page in the browser outside the game; the mod never confirms that.
+
+t.prayer_zone = Corner with a keyboard on the balcony, optional
+
+d.prayer_zone = The game lights up the keyboard and screen only when you stand there. Shift Home leads there.
+
+b.prayer_zone = On the balcony there's an optional corner with a keyboard; it's on the list.
+b.prayer_room = The keyboard and screen light up; the keyboard is on the list. Enter at it sits you down to type.
+b.prayer_sit = You're sitting at the keyboard. Each key types the next letter of a ready text; after thirty-three presses the game submits the entry itself. Q gets you up.
+
+pr.typed = Entry submitted: {0}.
+pr.frame = The screen asks whether to open a page in the browser, outside the game. Left and right arrows change the choice, E or Space confirms and gets you up from the keyboard.
+pr.sel_open = Selected: open the page.
+pr.sel_no = Selected: don't open.
+pr.guard = This E will open the browser outside the game. If you really want that, press E again after this sentence, within two seconds; an arrow selects "don't open".
+
+ln.hold = Line puzzle: the arrows move on the board, Page Up and Page Down jump from point to point, Enter draws the line, Backspace undoes a segment, Shift Enter starts the autopilot.
+ln.controls = The line is drawn with the button held, through all the points, always from point 1; it can't cross a barrier or itself. The board is a grid of {0} by {0} squares: columns count from the left, rows from the top. Arrows: square by square; Shift arrow: the nearest point that way. Page Up and Page Down: previous and next point. Home: the square you're on. End: the whole board. Enter on a point: the first time it starts the line at point 1, then it draws the line straight to that point, like a mouse move. Backspace: undoes the last segment. Shift Backspace: erases the whole line. Shift Enter twice: the autopilot solves the level. F4: state of the line.
+ln.level = Level {0} of {1}. Points: {2}. The line starts at point 1, must go through all the points and can't cross a barrier or itself. Board of {3} by {3} squares: the arrows move on the squares, Enter draws the line, Backspace undoes a segment, Shift Enter starts the autopilot.
+ln.hold_noauto = Line puzzle: the arrows move on the board, Page Up and Page Down jump from point to point, Enter draws the line, Backspace undoes a segment.
+ln.controls_noauto = The line is drawn with the button held, through all the points, always from point 1; it can't cross a barrier or itself. The board is a grid of {0} by {0} squares: columns count from the left, rows from the top. Arrows: square by square; Shift arrow: the nearest point that way. Page Up and Page Down: previous and next point. Home: the square you're on. End: the whole board. Enter on a point: the first time it starts the line at point 1, then it draws the line straight to that point, like a mouse move. Backspace: undoes the last segment. Shift Backspace: erases the whole line. F4: state of the line. The autopilot is off in setting LinesAutoSolve.
+ln.level_noauto = Level {0} of {1}. Points: {2}. The line starts at point 1, must go through all the points and can't cross a barrier or itself. Board of {3} by {3} squares: the arrows move on the squares, Enter draws the line, Backspace undoes a segment.
+ln.resumed = Level {0} of {1}. Your line is still there: {2}; it ends at point {3}. {4}
+ln.resumed_off = Level {0} of {1}, {2} points. No line yet; Enter starts it at point 1.
+ln.level_next = Level {0} of {1}. Points: {2}.
+ln.level_auto = Level {0} of {1}, {2} points. The autopilot solves it.
+ln.level_done = Level {0} complete.
+ln.all_done = Level {0} complete. The puzzle on this terminal is solved.
+ln.no_blocks = No barriers.
+ln.blocks = Barriers, {0} in all: {1}.
+ln.o_v = vertical
+ln.o_h = horizontal
+ln.o_d = diagonal
+ln.o_d_down = diagonal from top left to bottom right
+ln.o_d_up = diagonal from bottom left to top right
+ln.b_col = {0} in column {1}, {2}
+ln.b_row = {0} in row {1}, {2}
+ln.b_diag = {0} from column {1}, row {2} to column {3}, row {4}
+ln.rows1 = in row {0}
+ln.rows2 = in rows {0} and {1}
+ln.rowsN = in rows {0} to {1}
+ln.cols1 = in column {0}
+ln.cols2 = in columns {0} and {1}
+ln.colsN = in columns {0} to {1}
+ln.cell = Column {0}, row {1}.
+ln.c_empty = Empty.
+ln.c_block = Barrier, {0}.
+ln.c_blocks = Barriers.
+ln.c_line = Your line.
+ln.c_also_block = There's a barrier on this square too.
+ln.edge = Edge of the board.
+ln.no_point_row = No more points that way in this row.
+ln.no_point_col = No more points that way in this column.
+ln.p = Point {0}
+ln.p_start = , start
+ln.p_end = , end of the line
+ln.p_in = , in the line
+ln.direct = Clear straight line to: {0}.
+ln.direct_none = No clear straight line to any point.
+ln.next = Next, straight to: {0}.
+ln.next_none = No straight way on; Backspace undoes a segment.
+ln.hint_free = From the line's end: the way is clear.
+ln.hint_cross = From the line's end: crosses a barrier.
+ln.hint_self = From the line's end: crosses your line.
+ln.hint_pass = From the line's end: touches point {0}.
+ln.board = Level {0} of {1}, board {2} by {2}. Points: {3}.
+ln.board_point = {0} in column {1}, row {2}
+ln.board_line = Your line: {0}.
+ln.board_line_start = The line is at point 1.
+ln.board_no_line = No line yet.
+ln.start = Starting the line at point 1.
+ln.started = Line at point 1. {0}
+ln.to = Drawing to point {0}.
+ln.taken = Point {0}. In the line: {1} of {2}. {3}
+ln.taken_way = Point {0} caught on the way.
+ln.blocked = A barrier stopped the line; the cursor goes back to point {0}, the line stays.
+ln.blocked_self = Your line got in the way; the cursor goes back to point {0}, the line stays.
+ln.not_point = There's no point on this square.
+ln.already = Point {0} is already in the line.
+ln.is_end = That's the end of the line.
+ln.busy = One moment, the cursor is still moving.
+ln.line_gone = The line is gone.
+ln.undo = Undoing the last segment.
+ln.undo_none = No segment to undo.
+ln.undone = Undone. The line ends at point {0}. {1}
+ln.clear = Erasing the line.
+ln.cleared = No line now; Enter starts from point 1.
+ln.not_holding = No line yet; Enter starts it at point 1.
+ln.stuck = The cursor couldn't make it; try again.
+ln.auto_ask = The autopilot will solve this level for you. Press Shift Enter again to confirm.
+ln.auto_go = The autopilot draws the line.
+ln.auto_done = The autopilot solved level {0}.
+ln.auto_done_last = The autopilot solved level {0}. The puzzle on this terminal is solved.
+ln.auto_off = The autopilot is off in setting LinesAutoSolve.
+ln.auto_fail = The autopilot couldn't draw the line. Shift Enter tries again; you can also draw it yourself.
+ln.auto_none = The autopilot found no solution for this level.
+ln.auto_busy = It's already drawing.
+ln.f4 = Level {0} of {1}. In the line: {2} of {3} points{4}.
+ln.f4_end = , end at point {0}
+ln.f4_off = ; no line yet
+ln.wait = The puzzle hasn't appeared yet.
+ln.no_bridge = The mod can't move the cursor here; use the mouse.
+
+tu.intro = Cannon. Winged creatures fly at the cable car; I aim and shoot for you, press nothing. Shift Home stops the autopilot, F4 says how many creatures there are.
+tu.again = Cannon. I aim and shoot.
+tu.intro_off = Cannon. Winged creatures fly at the cable car. You aim with the mouse: the barrel follows your gaze, a click shoots. The aiming autopilot is off; Shift Home starts it.
+tu.hold_on = At the cannon the autopilot aims; Shift Home stops it.
+tu.hold_off = At the cannon you aim with the mouse; Shift Home starts the aiming autopilot.
+tu.controls = Cannon in the cable car: the barrel follows your gaze, a click shoots. The aiming autopilot turns your gaze like a hand on the mouse and shoots only when the barrel is on a creature. Shift Home: stop and resume. F4: how many creatures and how far the nearest one is.
+tu.stopped = Aiming autopilot stopped. You aim now, with the mouse; Shift Home resumes it.
+tu.resumed = Aiming autopilot resumed.
+tu.status_on = The aiming autopilot is shooting.
+tu.status_off = Aiming autopilot stopped.
+tu.none = No creatures in sight now.
+tu.count = Creatures: {0}, nearest at {1}.
+tu.fail = A creature got you. The car goes back to the station; the autopilot returns to the cannon.
+tu.fail_off = A creature got you. The car goes back to the station.
+tu.end = End of the ride.
+
+pause.nosave = In this part of the scene the game doesn't save: after you quit to the menu, Continue starts from the beginning of the scene.
+
+room.dom10 = dark house
+room.dom10.gen = the dark house
+room.dom10.ins = the dark house
+
+pause.nosave_ghost = In this part of the scene the game doesn't save: after you quit to the menu, Continue returns to the doorway of the pink bedroom, and the search starts over.
+
+b.ghost_room = A bright pink bedroom. The mirrors, the monitor, the window and the pictures are smashed. Two doors opposite each other; you came in through the first. Looking from there: on the left a bed, then a desk; on the right a long dresser, then a wardrobe.
+b.clock_sign = Above the long dresser hangs a clock in black and purple checks: the hands jump every second with a tick, and dark smoke drifts around it.
+b.loop = Behind the door, the same room again; the doors lead in a circle.
+b.windows = {0}Above the corner cabinet error windows pop up, one on top of another. Close them one by one; on the list they're Error windows.
+b.windows_first = {0}Above the corner cabinet a computer error window hangs in midair.
+b.windows_end = The last window falls onto the corner cabinet. A drawing piece lies there.
+b.clock_done = Black cracks spread from the clock across the wall. A sheet of paper slips out from under the clock and falls onto the long dresser.
+b.puzzle_ready = The pieces have joined into a whole drawing. You take a tube of glue.
+b.empty = There's nothing here.
+b.glue_done = The drawing is glued: a girl like Mita, her face blacked out. You get up from the desk with it.
+b.give = You hand Mita the drawing.
+b.color = The black drains from Mita and the colors return: red sweater, blue skirt.
+b.pointer = Mita points at the wardrobe behind you.
+b.wardrobe = You turn away from the wardrobe; the room has changed. In the corner lies a pile of dummies.
+b.hand = {0}The black hand of Mita almost touches you: the picture tears and hisses, and red spreads in from the edges.
+b.exit10 = You open the door at the end of the corridor.
+b.ring_version = The ring flares up; its text {0} changes to {1}.
+
+t.mita_dark = Mita
+
+d.mita_dark = Mita, all black like a shadow; you see only her outline. She walks around the room with her hand out, looking for something; sometimes she sits down.
+d.mita_color = Mita in a red sweater, a blue skirt and red stockings.
+
+a.mita_sits = sits
+a.mita_walks = walks around the room
+a.mita_bed = sits on the bed, all black like a shadow
+
+oi.mutable = Vanity with a mirror
+oi.bedtumb = Nightstand
+oi.longtumb = Long dresser under the clock
+oi.tumb = Narrow cabinet by the door
+oi.corner = Corner cabinet
+oi.wardrobe_check = Wardrobe
+oi.paper_table = Drawing piece on the vanity
+oi.paper_error = Drawing piece on the corner cabinet
+oi.paper_clock = Drawing piece on the long dresser
+oi.table = Desk, assemble the drawing
+oi.give = Mita, give her the drawing
+oi.wardrobe_exit = Wardrobe, entrance
+oi.win_ok = Error window, OK button
+oi.win_cancel = Error window, CANCEL button
+oi.win_close = Error window, close button in the corner
+
+d.search = Not searched yet: Enter opens and searches it.
+d.paper = A torn piece of paper with a drawing.
+d.table = Desk with a computer; Enter sits you down and lays out the pieces you found.
+d.give = Mita sits on the bed; Enter gives her the glued drawing.
+d.wardrobe_exit = The wardrobe door is closed; Enter opens it and looks inside.
+d.win_first = Error window with the text {0}. Buttons: OK, CANCEL and close in the corner.
+
+win.name = Error windows
+win.name_n = Error windows, {0}
+win.count1 = one window
+win.countN = {0} in all
+win.describe = Windows above the corner cabinet. {0}. Enter closes the one the game points at; Shift Enter twice closes them all one by one.
+win.describe_noauto = Windows above the corner cabinet. {0}. Enter closes the one the game points at.
+win.text = Text: {0}
+win.closed_left = Closed; {0} left.
+win.closed_jump = The window jumped to another place; clicks left: {0}.
+win.closed_first = Window closed.
+win.cancel_back = The window disappeared, but it'll be back in a moment.
+win.closed_last = Last window closed.
+win.none = No more windows.
+win.far = The windows are {0} from you; go closer with Shift Home.
+win.blocked = The game isn't pointing at any window now.
+win.approach = The window is {0} from you, out of reach; I'm moving closer.
+win.auto_ask = The autopilot will close all the windows one by one. Press Shift Enter again within 10 seconds.
+win.auto_go = The autopilot closes the windows.
+win.auto_off = The puzzle autopilot is off in settings (PuzzleAutoSolve); close the windows with Enter.
+win.auto_done = The autopilot closed all the windows.
+win.busy = Closing the window.
+win.t.System error = System error
+win.t.File not found! = File not found!
+win.t.Repeat? = Repeat?
+win.t.>_< WoW LOL -_- = emoticons, wow, lol
+win.t.File found!!! :3 COOL! = File found!!! :3 COOL!
+
+clock.name = Clock above the long dresser
+clock.describe = Round clock in black and purple checks, high on the wall above the long dresser. The hands jump every second with a tick, and dark smoke drifts around it. G turns your gaze to it and holds it there.
+clock.hold = You're looking at the clock; hold still.
+clock.stage = The wall cracks, stage {0} of 4.
+clock.back = The cracks disappear.
+clock.stop = Your gaze left the clock.
+clock.lost = Your gaze is no longer held on the clock; G tries again.
+clock.done_hold = The wall by the clock has already cracked.
+
+wall.name = Wall with the wardrobe
+wall.describe = The wall behind you: wardrobe, long dresser and clock. G turns your gaze to it.
+wall.look = You turn your gaze to the wall with the wardrobe.
+
+way.wait_talk = Mita is talking; wait until she's done.
+way.wait_game = The game is moving your character; wait a moment.
+way.arrived_search = You're at a piece of furniture to search; Shift Enter searches it.
+way.arrived_take = You're at a drawing piece; Shift Enter takes it.
+way.arrived_windows = You're at the error windows; Enter closes the one the game points at.
+way.arrived_clock = The clock is in front of you, high up; G turns your gaze to it and holds it there.
+way.arrived_table = You're at the desk; Shift Enter sits down.
+way.arrived_give = You're next to Mita; Shift Enter gives her the drawing.
+way.arrived_wall = You're looking at the wall with the wardrobe.
+way.arrived_wardrobe = You're at the wardrobe; Shift Enter looks inside.
+way.arrived_corner = You're in the corner by the cabinet.
+
+door.second = Second door
+door.loop_first = The door you came in through; behind it the same room
+door.loop_second = Second door; behind it the same room
+
+pz.hold = You're sitting at the desk with the drawing pieces. Page Up and Page Down choose a piece, Enter picks up and puts down, the arrows move it, Q gets up.
+pz.controls = Puzzle at the desk: Page Up and Page Down choose a piece, Enter picks up and puts down, the arrows move it half a centimeter, Shift arrow moves it 2 centimeters; up arrow is farther from you, left is to the left. The mod says "fits" when a piece touches its neighbor so that the drawing lines up. F1 describes the desk, F3 says what already fits. Shift Enter twice: the autopilot assembles the rest. Q gets up from the desk.
+pz.controls_noauto = Puzzle at the desk: Page Up and Page Down choose a piece, Enter picks up and puts down, the arrows move it half a centimeter, Shift arrow moves it 2 centimeters; up arrow is farther from you. The mod says "fits" when a piece touches its neighbor so that the drawing lines up. F1 describes the desk, F3 says what already fits. Q gets up from the desk.
+pz.start = The drawing pieces lie on the desk: {0}. Page Down chooses a piece, Enter takes it.
+pz.piece = Piece {0}, {1} by {2} cm, {3}
+pz.held = you're holding it
+pz.select = {0}.
+pz.take = You take piece {0}.
+pz.drop = You put down piece {0}.
+pz.fits = Fits piece {0}.
+pz.gap = To piece {0}: {1}.
+pz.no_piece = First choose a piece with Page Down.
+pz.edge = No farther: the edge of the space on the desk.
+pz.missing = {0} of 5 pieces on the desk; you don't have the rest yet. Q gets up from the desk.
+pz.fit_list = Matching pairs: {0}.
+pz.fit_none = No two pieces fit together yet.
+pz.auto_ask = The autopilot will assemble the rest of the pieces. Press Shift Enter again within 10 seconds.
+pz.auto_go = The autopilot assembles the pieces.
+pz.auto_off = The puzzle autopilot is off in settings (PuzzleAutoSolve).
+pz.auto_need = The autopilot needs all five pieces on the desk.
+pz.auto_fail = The autopilot couldn't assemble the drawing; try again or do it yourself.
+pz.busy = The autopilot isn't done yet.
+pz.wait = One moment: the pieces are still landing on the desk.
+
+dir.left = to the left
+dir.right = to the right
+dir.far = farther from you
+dir.near = closer to you
+
+pos.left = on the left
+pos.right = on the right
+pos.center = in the center
+pos.far = farther
+pos.near = closer
+
+gl.hold = You're holding an open tube of glue over the drawing. Enter: the mod moves it along the seams.
+gl.controls = Gluing: the drawing needs glue along its seams. Enter: the mod moves the tube itself, like a hand on the mouse, and says how much is glued. F4: progress.
+gl.wait = One moment: you're just picking up the glue.
+gl.go = Moving the glue along the seams.
+gl.busy = Already moving along the seams.
+gl.progress = Glued {0} of {1}; {2} needed.
+gl.stuck = The glue can't reach the other seams; Enter tries again.
+
+g2.start_on = Chase. Dummies stand in the dark house: they move only when you're not looking at them, and they kill only up close. The autopilot leads: it walks and watches them. Press nothing; Shift Home stops the autopilot.
+g2.start_off = Chase. Dummies stand in the dark house: they move only when you're not looking at them, and they kill only up close. The autopilot is off in settings; Shift Home starts it, Shift Enter follows Way forward, and F4 says which dummies are moving.
+g2.wake_off = Behind you another dummy has started moving.
+g2.fail = A dummy caught you. The game takes you back to the wardrobe; the autopilot starts by itself.
+g2.fail_off = A dummy caught you. The game takes you back to the wardrobe.
+g2.finish = End of the corridor; the chase ends here.
+
+d.figure2 = A bald dummy with empty eye sockets; it moves when you're not looking at it.
+
+item.piece = drawing piece
+item.picture = glued drawing
+
+pz.and = " and "
+pz.pair = {0} with {1}
+
+item.piece_forms = drawing piece|drawing pieces

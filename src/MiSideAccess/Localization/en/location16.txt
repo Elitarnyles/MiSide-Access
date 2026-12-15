@@ -1,0 +1,20 @@
+# MiSide Access: built-in English texts, table "location16" (Scenes\Location16\Location16Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+room.pokoj = room|the room|the room
+b.enter = You wake up with your head on the desk, in your room. You look around; the clock on the shelf shows six twenty in the evening.
+s.phone = You take the phone from the desk. At the bottom of the screen, among other icons, is this game's icon with Mita's face.
+b.delete = You hold your finger on the game's icon and press the trash can. The icon spins, shrinks and disappears.
+b.drop = You put the phone down on the desk, screen down.
+b.slow = Everything slows down, as if time were stopping.
+b.last = The picture freezes. The game ends and takes you to the menu.
+f1.wake = Your room. You're waking up; the game moves you.
+f1.wait = Your room, six twenty in the evening. You're holding the phone; the game is waiting for E: {0}.
+f1.wait_plain = Your room, six twenty in the evening. You're holding the phone; the game is waiting for E.
+f1.delete = Your room. You're deleting the game from the phone; the game moves you.
+f1.slow = Your room. Everything slows down; in a moment the game goes to the menu.
+pause.note = This scene saves nothing.

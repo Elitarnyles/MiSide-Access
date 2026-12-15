@@ -1,0 +1,19 @@
+# MiSide Access: built-in English texts, table "endingmenu" (Screens\Full\EndingMenu.cs (EndingMenuStrings)).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- b ---
+b.scene = Mita's hand taps a code on the safe. Inside stands a console, your room on its screen.
+
+# --- s ---
+s.console = Mita picks up the console.
+s.cartridge = She takes out a cartridge labeled {0} and the screen goes dark. Mita smiles.
+s.cartridge_plain = She takes out its cartridge and the screen goes dark. Mita smiles.
+
+# --- msg ---
+msg.wait = The scene after the ending is playing; the menu will appear by itself.
+msg.auto = In a moment the game moves on by itself.
+msg.note = After the ending the Continue button is gone; the chapters are under Load game in the menu.

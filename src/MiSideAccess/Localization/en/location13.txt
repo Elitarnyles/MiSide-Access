@@ -1,0 +1,178 @@
+# MiSide Access: built-in English texts, table "location13" (Scenes\Location13\Location13Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.pokoj = Core room|the Core room|the Core room
+room.korytarz = corridor|the corridor|the corridor
+
+# --- oi ---
+oi.talk = Talk to Mita
+oi.pc = Console
+
+# --- d ---
+d.pc = A console on a platform, straight ahead from the entrance: a screen with a green frame among dark monitors. Enter uses it.
+
+# --- oi ---
+oi.sofa = Sofa
+
+# --- d ---
+d.sofa = A low sofa in the corner, next to the mirror; two striped cushions lie on it. Enter sits down on it.
+
+# --- oi ---
+oi.cartridge = Cartridge, optional
+
+# --- d ---
+d.cartridge = Optional: a cartridge to collect, as in the earlier scenes.
+
+# --- oi ---
+oi.door16 = Door
+
+# --- d ---
+d.door16 = The same door Mita left through, now ajar; through the gap you see a dark room with a small table. Enter opens it.
+
+# --- t ---
+t.drawing = Drawing by the monitor
+
+# --- d ---
+d.drawing = A hand drawing in white lines, flat by the toppled monitor to the right of the Core, at platform height. It shows the same layout of fourteen circles joined by lines as the console's login screen. Three circles are filled in: the far upper left one, the one below center and the fork to the right of center.
+d.mita = She looks like Mita from the earlier scenes: long dark hair with a red clip, a red sweater, a blue skirt and red stockings with stripes at the top.
+
+# --- a ---
+a.mita_wall = stands on the other side of the entrance, her hand on the red lines
+a.no_talk = You can't talk to her right now.
+
+# --- d ---
+d.talk_icon = Above her head hangs a talk icon: Enter opens the questions.
+
+# --- b ---
+b.enter = In the doorway stands Mita; she grabs your hand and pulls you inside.
+b.hit_door = Something hits the closed door.
+b.ring = The ring flares up; its text {0} changes to {1}.
+b.ring_plain = The ring flares up.
+
+# --- s ---
+s.room = A small room: a sofa, a wardrobe, a mirror. Opposite the door a wide entrance, crossed by trembling red lines; next to it stands Mita.
+
+# --- b ---
+b.entry = A dark hall full of machines, in red light. Under the ceiling a round chamber with a bare leg hanging from it.
+b.core = {0}In the chamber under the ceiling a figure rises.
+b.core_seen = {0}In the chamber under the ceiling sits a figure like a naked doll and looks at you with a glowing eye.
+b.drawing = {0}By the toppled monitor lies a drawing in white lines.
+b.mita_exit = Mita goes out and closes the door.
+b.sit = You sit down on the sofa.
+b.sleep = The picture goes dark, you fall asleep.
+b.wake = You wake up on the sofa.
+b.door_ajar = {0}The door is ajar.
+
+# --- s ---
+s.small_figure = In front of Mita a small figure appears and runs in circles.
+s.zoom = The picture moves in on the head of the figure in the Core.
+
+# --- c ---
+c.intro = You're at the console. It works with the game's keys: arrows move, E or Space confirms, Enter too, outside the character field. F1 reads the whole screen. You can't leave whenever you like. Shift Enter twice within ten seconds: autopilot finishes what the game expects here; Shift Home stops and resumes it.
+c.hold = Console: arrows, E or Space; Enter too, outside the character field. F1 reads the whole screen.
+c.back = Backspace does nothing here; it only deletes a character in the character field.
+c.input_keys = Character field: number row digits type directly, Backspace deletes, Enter confirms the whole field. Left and right arrows pick a button on the screen, E or Space presses it.
+c.no_sphere = No circle there.
+c.list_end = End of the list.
+c.no_change = No change.
+c.screen = Screen: {0}
+c.entry = Login screen: fourteen circles joined by lines. Cursor on: {0}.
+c.graph = Four lines leave the center circle. Left to the circle left of center, and from it two lines: up to the upper left and on to the far upper left, and down to the lower left and on to the far lower left. Up to the circle above center and on to the top one. Down to the circle below center and on to the bottom one. Right to the fork, from which lines go to the middle right and to the upper right; the upper right joins the far right, and the far right joins the middle right.
+c.sphere = {0}, {1}.
+c.lit = lit
+c.unlit = not lit
+c.nb = {0}: {1}
+c.nb_right = right
+c.nb_left = left
+c.nb_up = up
+c.nb_down = down
+c.lit_count = Lit circles: {0}.
+c.lit_list = Lit: {0}.
+c.fail = Incorrect login. The game moves you away from the console.
+c.folders = Folders. Selected: {0}. Items: {1}.
+c.folder_item = {0}.
+c.input = Character field: {0}. Button: {1}.
+c.input_wait = The character field is waiting; the game doesn't let you type yet.
+c.typed = Entered: {0}.
+c.btn_digit = digit {0}
+c.btn_back = delete
+c.btn_enter = confirm
+c.empty = empty
+c.comma = comma
+c.game = Arcade game on the console, optional: left and right arrows move, E or Space shoots. Holding Q returns to the folders.
+c.game_exit = You return to the folders.
+c.game_exit_stopped = You return to the folders. The console autopilot is waiting; Shift Enter twice moves it on.
+c.game_exit_auto = You return to the folders; the console autopilot goes on.
+c.game_exit_paused = You return to the folders. The console autopilot is stopped; Shift Home resumes it.
+c.auto_ask = Console autopilot: press Shift Enter again within ten seconds.
+c.auto_go = The autopilot finishes up at the console. Shift Home stops it.
+c.auto_game = The console autopilot will start when you leave the arcade game: hold Q.
+
+# --- ql ---
+ql.intro_auto = Arcade game on the console, optional. The autopilot plays for you: it moves and shoots to the end of all waves. Shift Home stops and resumes it. Holding Q returns to the folders.
+ql.intro_manual = Arcade game on the console, optional: left and right arrows move, E or Space shoots. Shift Home starts the autopilot. Holding Q returns to the folders.
+ql.auto_on = The autopilot plays: it moves and shoots. Shift Home stops it.
+ql.auto_off = Autopilot stopped: left and right arrows move, E or Space shoots. Shift Home starts it again.
+ql.lose = You lose. The game starts from the first wave.
+ql.lose_auto = You lose. The autopilot starts from the first wave.
+ql.win = You win: all waves cleared. Holding Q returns to the folders.
+
+# --- c ---
+c.auto_never = The console autopilot is off in setting PuzzleAutoSolve.
+c.auto_done_lever = The autopilot finished on the confirmation screen. Now use the lever to the right of the console; in a moment the game will move you away from the console.
+c.flash_note = For the collection: this console holds a flash drive, in the folder {0}. Take it now, before you select a version: once the index is entered, the console turns off for good. F1 repeats this.
+c.auto_flash_stop = The autopilot waits before the version is selected, because the console holds a flash drive for the collection, in the folder {0}. Shift Enter twice: autopilot takes it for you and goes on. You can also do it yourself: arrows to that folder, Enter, then arrows to the flash drive item and Enter. F1 repeats this.
+c.auto_flash_take = The autopilot takes the flash drive for the collection, then goes on.
+c.auto_flash_taken = Flash drive taken and saved in the collection. The autopilot goes on.
+c.auto_flash_fail = The autopilot didn't take the flash drive and waits so as not to lose it. Take it yourself with the arrows and Enter, or press Shift Enter twice for the autopilot to try again.
+c.auto_flash_gone = The flash drive item is no longer in the console, and the game didn't save it in the collection. The autopilot waits; Shift Enter twice moves it on without the flash drive.
+c.auto_flash_input = The autopilot waits at the version field, because the console still holds a flash drive for the collection, and from this field the autopilot can't go back to it. Once the version and index are entered, the console turns off for good and the flash drive is lost. Shift Enter twice: autopilot enters them anyway.
+c.flash_folder_unknown = with the extra functions
+c.auto_arcade_stop = The autopilot waits at the folder list, because the arcade game on this console hasn't given you an achievement yet. The game is in the folder {0}: arrows to that folder, Enter, then arrows to the game and Enter. {1} Holding Q returns from the game to the folders. Shift Enter twice: autopilot moves the console on without the game. F1 repeats this.
+c.auto_arcade_here = The autopilot waits, because the arcade game on this console hasn't given you an achievement yet. The game is on this list: arrows to it and Enter. {0} Holding Q returns from the game to the folders. Shift Enter twice: autopilot moves the console on without the game. F1 repeats this.
+c.arcade_auto_on = In the game the autopilot plays for you to the end.
+c.arcade_auto_off = In the game Shift Home starts the autopilot.
+c.auto_paused = Console autopilot stopped; the console keys are yours. Shift Home resumes it.
+c.auto_resumed = The console autopilot goes on. Shift Home stops it.
+c.auto_not_running = The console autopilot isn't running now. Shift Enter twice within ten seconds starts it.
+c.log = Technical entries scroll next to the list. F1 reads the last two.
+c.log_last = Last entries next to the list: {0}.
+
+# --- circles of the login screen ---
+s1 = center
+s2 = left of center
+s3 = upper left
+s4 = far upper left
+s5 = lower left
+s6 = far lower left
+s7 = above center
+s8 = top
+s9 = below center
+s10 = bottom
+s11 = fork to the right of center
+s12 = middle right
+s13 = upper right
+s14 = far right
+
+# --- way ---
+way.arrived_mita = You're next to Mita. Shift Enter or Enter on her opens the questions.
+way.arrived_zone = You're there.
+way.arrived_pc = You're at the console. Shift Enter or Enter uses it.
+way.arrived_sofa = You're at the sofa. Shift Enter or Enter sits down on it.
+way.arrived_door = You're at the door. Shift Enter or Enter opens it.
+way.wait_game = The game plays this moment itself; you have to wait.
+way.wait_talk = Conversation in progress; you have to wait.
+
+# --- pause ---
+pause.note = This scene doesn't save progress: Continue returns to the start of the previous one, to the kitchen of the house.
+
+# --- t ---
+t.mita = Mita
+
+# --- c ---
+c.sphere_n = "circle "

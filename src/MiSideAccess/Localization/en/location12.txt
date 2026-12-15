@@ -1,0 +1,136 @@
+# MiSide Access: built-in English texts, table "location12" (Scenes\Location12\Location12Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+room.korytarz = corridor|the corridor|the corridor
+
+t.girl = The pale girl
+t.girl_named = Pale Mita
+
+d.girl = A very pale girl with long light brown hair; her bangs cover one eye. A black band around her neck, a light dress with buttons, a small black bow at the collar and a dark stripe near the hem. Long fingers with black nails, bare feet.
+
+a.sits_floor = sits on the sofa in the living room
+a.door = stands in the doorway and looks at you without expression
+a.chair = sits on a stool in the living room
+a.chair_knife = is by the stool, knife in hand
+a.chase = comes after you with a knife
+a.no_talk = You can't talk to her right now.
+
+d.talk_icon = Above her head hangs a talk icon: Enter opens the questions.
+d.give = Enter gives her the teddy.
+
+s.distorted = Her captions are distorted; the mod reads them in normal spelling.
+
+oi.teddy = Teddy bear
+
+d.teddy = Small teddy bear on the floor in the corner of the bedroom, in the gap between the mirror and the wardrobe.
+
+oi.exit_door = Front door, optional
+
+d.exit_door = The house's front door in the living room entryway, all in a purple and black checkerboard.
+
+oi.flash = Flash drive, optional
+
+d.flash = Optional: a flash drive to collect, as in the earlier scenes.
+
+oi.cartridge = Cartridge, optional
+
+nr.chase_bed = Note: still in the bedroom, by the desk: {0}. After the third question a chase starts and it disappears; take it before the questions.
+nr.chase_kitchen = Note: still in the kitchen: {0}. After the third question a chase starts and it disappears; take it before the questions.
+
+d.cartridge = Optional: a cartridge to collect, as in the earlier scenes.
+
+oi.give = Give the teddy
+oi.talk = Talk
+
+door.corridor_locked = The far bedroom door won't give.
+
+enter.chain = The wooden door is at your back. Night, the dark part of the kitchen in a familiar house; at the far end a lamp glows above the counter. Many things are covered in a purple and black checkerboard.
+enter.menu = Night. You stand in the dark part of the kitchen in a familiar house, your back to a wooden door; at the far end a lamp glows above the counter. Many things are covered in a purple and black checkerboard.
+enter.way = The living room door is in the right wall, at the far end. Way forward is on the list.
+
+b.hide = The bedroom door opens. The game hides you behind the sofa.
+b.cs_crawl = A pale girl in a light dress comes out of the bedroom on all fours.
+b.cs_sniff = The girl sticks her head out from behind the sofa right next to you and sniffs at the floor.
+b.cs_sit = The pale girl sits down in the armchair in the corner.
+b.cs_mita = Mita walks up to her and leans over her.
+b.cs_knife = Mita walks to the front door, knife in hand.
+b.cs_exit = Mita looks around and leaves.
+b.cs_end = {0}The pale girl now sits right next to you on the sofa, grinding her teeth.
+b.stands_door = {0}A door opens; the pale girl stands there, looking at you without expression.
+
+s.wait_turn = The game is waiting for you to look at the door. G turns your gaze there.
+s.tp_wait = The game is waiting for free space behind you: your back is right up against {0}. Way forward leads a bit farther, where there's enough room behind you.
+s.tp_wait_wall = the wall
+s.tp_wait_thing = some furniture
+s.tp_wait_her = The game is waiting for you to move away from her: you're too close. Way forward leads a bit farther, where there's enough room behind you.
+s.tp_wait_none = The game is waiting for free space behind you. The mod found none in the kitchen; step away from the wall to the middle of the kitchen, facing the door.
+
+b.dark = The light goes out.
+b.dark_bedroom = The light goes out; darkness falls. The game moves you back to the kitchen, facing the living room door.
+b.light = The light returns. {0}The pale girl now stands right next to you, with a huge head.
+b.spiders_door = {0}On the door at the far end sit four big spiders with skulls for bodies.
+b.teddy_taken = You pick up the teddy.
+
+s.frozen = You can't move, only look around. The game is waiting for you to look at the head; G turns your gaze there.
+
+b.head = {0}A huge head hangs right next to you; its neck stretches across the whole room from the living room door.
+b.head_hides = The head draws back through the living room door and disappears.
+
+frozen.hold = You can't move, only look around. G turns your gaze to where the game is waiting.
+frozen.f1 = You stand with the teddy in your hand and can't move; the game is waiting for you to look. G turns your gaze.
+frozen.g = Looking where the game wants.
+
+b.give = You hand over the teddy. The pale girl takes it in her hands.
+
+s.questions = The game is waiting for questions: you have to ask three of the six, and after each answer the window comes back.
+
+b.ape = The girl jerks her head from side to side.
+b.spider = A big spider crawls out from behind her head onto the wall.
+b.picture = The spider vanishes into a painting, which turns into a checkerboard.
+b.knife = {0}The girl rips a knife out of the teddy.
+b.chase = {0}The girl stands up and comes at you with the knife.
+
+s.chase_auto = The autopilot leads you through the house; Shift Home stops and resumes it.
+s.chase_manual = The autopilot is off; Shift Home starts it.
+
+b.tp1 = Suddenly she's at the far bedroom door.
+b.tp2 = Suddenly she's in the living room.
+b.tp3 = She's at the far bedroom door again.
+b.tp_short = Suddenly she's somewhere else.
+b.caught = She gets you and stabs you with a bloody knife. Darkness. You're back in the living room, and she sets off from the stool again.
+b.caught_px = She gets you and stabs you with a knife; the blood on the blade is blurred with pixels. Darkness. You're back in the living room, and she sets off from the stool again.
+b.caught_short = She caught you. Back in the living room; she sets off from the stool.
+b.spiders_run = The spiders have fled from the far bedroom door.
+b.kick = The spiders at the door lunge at you and push you back.
+b.corridor = A long, dark corridor; at the end a red light.
+
+chase.hold_auto = The autopilot is running for you. Shift Home stops it.
+chase.hold_manual = Chase without the autopilot: you run on your own. Shift Home starts the autopilot.
+chase.controls = Arrows, and Shift to run, as usual; Shift Home turns the autopilot on and off.
+chase.f1 = Chase. {0} She's {1} behind you.
+chase.f1_auto = The autopilot leads.
+chase.f1_manual = Autopilot off.
+chase.auto_on = Autopilot on.
+chase.auto_off = Autopilot stopped. You run on your own.
+chase.pre = A chase starts in a moment. The autopilot puts you in the living room in front of the bedroom door, facing her.
+
+way.arrived_door = You're at the door. Shift Enter goes through.
+way.arrived_wall = You stand in the kitchen, looking at its far wall.
+way.arrived_zone = You're there.
+way.arrived_use = You're next to her. Shift Enter, or Enter on the character.
+way.arrived_teddy = You're at the teddy. Shift Enter or Enter takes it.
+way.arrived_tp = There's enough room behind you now; the game should go on.
+way.wait_game = The game plays this moment itself; you have to wait.
+way.wait_tp = The game is waiting for free space behind you; the mod is still looking for it.
+way.wait_look = The game is waiting for you to look at the figure in the doorway. You're looking there now.
+way.wait_chase = The autopilot is running for you.
+
+b.exit_door = You yank the front door; it tears loose and flies away. There's no way out here.
+
+pause.restart = Continue returns to the start of this scene, to the kitchen.
+
+item.teddy = teddy bear

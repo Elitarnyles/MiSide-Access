@@ -1,0 +1,176 @@
+# MiSide Access: built-in English texts, table "location3" (Scenes\Location3\Location3Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.ciemnosc = darkness|the darkness|the darkness
+
+# --- where ---
+where.dark = You're in the darkness.
+
+# --- f1 ---
+f1.dark = Darkness all around, nothing to see.
+
+# --- oi ---
+oi.Interactive Electro = Fuse box by the front door
+oi.Interactive Television = Remote on the coffee table
+oi.Interactive Books = Bookcase
+oi.Interactive OldTV = Small TV on a cabinet
+oi.Interactive HandlerExit = Front door handle
+oi.Interactive Mirror = Mirror above the sink
+oi.Interactive Umbr = Umbrella in the stand
+oi.Interactive Ring = Ring on the counter
+oi.Interactive Smartphone = Phone on the coffee table
+oi.Interactive Glasses = Glasses on the dresser by the bedroom door
+oi.Interactive Scanner = Scanner
+oi.Interactive PC = Computer on the desk
+oi.Interactive PortativeMonitor = Machine screen
+oi.Interactive AddCloth = School uniform on the side of the wardrobe
+oi.Interactive Anita = Figurine on the shelf
+oi.Kitchen CutBoard = Cutting board with a carrot
+oi.Scissors Item = Scissors
+oi.Bathroom Vents/VentsCap = Vent
+oi.Kitchen Chair 4 = Chair at the table
+oi.InteractiveMita = Mita
+
+# --- t ---
+t.mita = Mita
+t.board = Cutting board with a carrot
+t.cartridges = Cartridges with stickers in the vent opening
+t.front_door = Front door
+t.wall_door = Door behind the table
+
+# --- d ---
+d.front_door = It doesn't move.
+d.wall_door = In the wall farthest from the stove, behind the table.
+
+# --- t ---
+t.screen = Machine screen
+
+# --- item ---
+item.ItemScissors = scissors
+item.ItemPlateFork = plate with a fork
+item.ItemPlate = plate with a fork
+
+# --- text ---
+text.screen = Screen
+text.tv = Text on the TV screen
+
+# --- untr ---
+untr.Continue = Continue
+untr.Cartridge = Cartridge
+
+# --- d ---
+d.glows = It shines.
+d.caption = Aim at it and the game shows the caption: {0}.
+d.question_icon = A question mark above her head.
+d.board_cooking = It lies flat on the counter, next to it a carrot, other vegetables and a knife.
+d.cartridges = Names on the stickers: {0}.
+d.cartridges_none = No stickers in sight.
+
+# --- a ---
+a.looks_at_you = stands and looks at you
+a.talks = talks to you
+a.points_device = points at the machine on the table
+a.walks_to_desk = walks to the desk
+a.sits_pc = sits at the desk, facing the room
+a.follows = walks around the house with you
+a.kitchen_door = stands in the kitchen doorway
+a.cooking = cooks at the stove
+a.shows_carrot = points at the cutting board with a carrot on the counter next to her
+a.at_table = sits at the set table
+a.eating = eats at the table
+a.smiles = stops eating, looks at you and smiles
+a.kneels = kneels beside you
+a.leads = leads you by the hand
+a.mirror = stands beside you in the bathroom
+a.no_talk = You can't talk to her now.
+
+# --- b ---
+b.open = You're in the bedroom again, in bright daylight. You stand on the platform by the table with the machine.
+b.noise = The picture tears a few times.
+b.hello = Mita folds her hands at her chest.
+b.points_device = Mita points at the machine, {0}.
+b.goes_sit = Mita walks to the desk and sits down on the chair, facing the room.
+b.question_icon = A question mark floats above Mita's head.
+b.yawn = Mita yawns.
+b.yawn_sound = A yawn, {0}.
+b.goes_sit_sound = Footsteps and a chair being moved, {0}.
+b.steps_sound = Footsteps, {0}.
+b.enters_kitchen_sound = Footsteps and the kitchen door closing, {0}.
+
+# --- a ---
+a.show_meet = points at the set table and the chair opposite her
+
+# --- b ---
+b.talk_story = The picture goes dark for a moment.
+b.stands = {0}At the desk Mita stands up and walks toward you.
+b.tv1 = On the TV screen: darkness, a flashlight beam and a hand with a bloody knife.
+b.tv2 = On the TV screen a circle of white kittens spins.
+b.tv3 = On the TV screen a juice ad: a carton flexes its muscles.
+b.photo = Mita takes a photo of you both with the phone; you see it on the screen.
+b.mirror = Mita snaps her fingers. {0}In the mirror a reflection appears.
+b.glasses = Mita puts on the glasses.
+b.approaches = Mita walks up.
+b.kitchen_door_sound = The kitchen door, {0}.
+b.enters_kitchen = Mita goes into the kitchen and closes the door behind her.
+b.cooking_set = On the counter a cutting board and vegetables, on the stove a pan of meat.
+b.to_stove = Mita moves to the stove, {0}.
+b.shows_carrot = {0}By the stove Mita points at the cutting board with a carrot on the counter next to her.
+b.still_carrot = Mita still points at the board with the carrot.
+b.vent_falls = The vent by the floor loses its screws with a bang and tilts away from the wall; the game turns your view to it.
+b.vent_open = You take the vent off. Cockroaches run out of the opening. Inside lies a pile of pink cartridges with names on stickers: {0}.
+b.cartridge_hand = On the cartridge in your hand a sticker with a name: {0}.
+b.show_meet = Mita points at the set table and the chair opposite her.
+b.sauce = Mita cuts open a sauce packet with the scissors and squeezes it onto her food.
+b.eat = You start eating. The picture goes dark for a moment, and when it returns, the plate is empty.
+b.stand_plate = You stand up with the plate and fork in your hands. The music stops.
+b.drop_plate = You put the dishes in the sink. Heavy static in the picture.
+b.smiles = {0}At the table Mita stops eating, looks at you and smiles.
+b.fall = The picture blurs and breaks into streaks. You fall to the floor.
+b.kneels = Mita runs up, kneels beside you and grabs your hand.
+b.led_start = Mita leads you by the hand, and the picture keeps tearing. You walk while you hold the up arrow or W.
+b.led_door_bedroom = The bedroom door opens.
+b.led_door_toilet = The bathroom door opens.
+b.led_end = You're in the bathroom, Mita stops in front of you.
+b.dark = Everything around you disappears. Only darkness is left.
+b.duck_kitchen = A rubber duck appears in the kitchen, high on the cabinets.
+b.specs_take = Mita takes red glasses from the dresser and puts them on.
+b.specs_drop = Mita takes off the glasses and puts them back on the dresser.
+b.specs_sound = Footsteps and rustling by the dresser, {0}.
+b.nod = Mita nods.
+b.turns_windows = Mita looks over her shoulder at the windows.
+b.sauce_player = You take a sauce packet, cut it open with the scissors and pour the sauce on your food.
+b.hearts = Glowing hearts float before your eyes, and the picture sharpens.
+b.hearts_eyes = Hearts glow in Mita's eyes.
+b.hearts_gone = The hearts go out.
+b.tv_on = You turn on the TV, and Mita takes the remote from you at once.
+b.tv3_fall = The carton falls over and bursts.
+b.juice_from_tv = Mita reaches into the TV screen and takes out a glass of juice.
+b.vent_close = You put the cartridge back and screw the vent on again.
+b.food = On the table in front of you a plate of pasta with vegetables and a sauce packet.
+b.mirror_stand = You stand at the mirror; Mita stands behind you and holds your shoulders.
+b.pills = In your palm two white pills; you swallow them.
+
+# --- cut ---
+cut.start = You chop a carrot: down arrow or S, up arrow or W. Now down.
+cut.down = down
+cut.up = up
+cut.done = The carrot is chopped.
+cut.hold = You're chopping a carrot; now {0}.
+cut.hold_auto = You're chopping a carrot; now the game moves the knife.
+cut.now = Now {0}.
+cut.now_auto = Now the game moves the knife.
+cut.state = Cut off: {0} of the carrot.
+cut.state0 = The carrot is whole, nothing cut off yet.
+cut.p1 = less than a quarter
+cut.p2 = about a quarter
+cut.p3 = about half
+cut.p4 = about three quarters
+cut.p5 = almost all
+
+# --- led ---
+led.hold = Mita is leading you. You walk while you hold the up arrow or W.

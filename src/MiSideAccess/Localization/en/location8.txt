@@ -1,0 +1,191 @@
+# MiSide Access: built-in English texts, table "location8" (Scenes\Location8\Location8Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+room.korytarz = corridor
+room.korytarz.gen = the corridor
+room.korytarz.ins = the corridor
+room.pokoj = room
+room.pokoj.gen = the room
+room.pokoj.ins = the room
+room.zakrety = winding corridor
+room.zakrety.gen = the winding corridor
+room.zakrety.ins = the winding corridor
+
+oi.door = Door
+
+d.door_first = Door at the end of the corridor, around the bend.
+d.door_exit = Door at the end of the short passage behind the grandfather clock; it leads on.
+
+oi.door_back = Door behind you
+
+d.door_back = The door you came in through.
+
+oi.clock = Alarm clock
+
+d.clock = Red alarm clock with two bells, on the cabinet next to the TV.
+
+oi.bat = Bat
+
+d.bat = Purple baseball bat; it lies behind the smashed window.
+
+oi.spider = Spider on the cables
+
+d.spider = A head on thin little legs hangs from the ceiling on cables and blocks the way.
+
+oi.window = Window
+
+d.window = Big window in the long corridor.
+
+oi.help = Small figure on the floor
+
+d.help = A small figure sits on the floor at the end of the winding corridor; you can lean over her.
+
+oi.talk = Small figure: talk
+oi.cartridge = Cartridge
+oi.flash = Flash drive
+
+nr.loop = Note: on the dresser in this room for the last time: {0}. It won't be in the next room; take it before you leave.
+
+d.door_finish = Door at the end of the dark corridor.
+
+t.spider_ceiling = Something under the ceiling
+
+d.spider_ceiling = In the corner under the ceiling, above the grandfather clock, lurks a pale head with dark eyes, on thin little legs.
+
+t.tv = Television
+
+d.tv = Portable TV on the cabinet; the screen is on.
+
+t.clocks = Clocks
+
+d.clocks = Many clocks with hands on the walls and shelves.
+
+t.small = The small figure
+
+d.small = A little girl in a red dress, with red bows in her dark hair; a crack runs across her face and neck.
+
+a.small_sits = sits
+a.small_stands = stands
+a.small_walks = walks toward you
+a.small_holds = holds your hand
+a.no_talk = You can't talk to her now.
+
+t.creature = The hunched creature
+
+d.creature = A tall, hunched creature; it follows your path.
+
+a.creature_walks = walks
+
+loop.same = Nothing changed.
+loop.changed = The same room again, but different: {0}.
+loop.first = Room: by the entrance a small table with a digital clock; then a small entry, to the left a long corridor with windows on the right, at its end, to the right, a passage to the door.
+loop.digital_now = It shows {0}.
+loop.light_change = the light outside is different
+loop.light_pink = the light outside turns pink
+loop.light_dusk = dusk falls outside
+loop.light_night = night outside and a red glow
+loop.dark = the lights go out
+loop.light = the lights are on again
+loop.rain = it's raining, wind rattles the window
+loop.rain_off = the rain has stopped
+loop.tv_on = the TV is on
+loop.tv_off = the TV has gone dark
+loop.small_here = the small figure is in the room
+loop.small_gone = the small figure is gone
+loop.writing = writing on the walls
+loop.cables = thick cables hang from above
+loop.knives = knives stuck in the wall by the stool
+loop.blood = a bloodstain on the wall by the stool
+loop.circles = black stains grow on the walls
+loop.window_open = the corridor window is smashed
+
+sign.again = again?
+sign.u = You're different
+sign.there = It's here
+sign.prefix = Writing on the wall
+sign.places = , in {0} places
+
+clk.on = at {0}
+clk.between_near = between {0} and {1}, closer to {2}
+clk.half = halfway between {0} and {1}
+clk.hands = hour hand {0}, minute hand {1}
+clk.spin = All the clocks in the room suddenly spin like mad, the alarm clock on the cabinet too. On the TV screen, a cartoon clock with spinning hands.
+clk.stop = The clocks on the walls and shelves all stop at once. They all show the same time: {0}. The lights come on.
+clk.room_normal = The clocks in the room run normally and tick; the hands show the current time.
+clk.room_now = The clocks on the walls and shelves have stopped; they all show: {0}.
+clk.room_run = The hands of all the clocks in the room spin like mad.
+clk.room_won = The clocks in the room are running again.
+clk.alarm = Alarm clock: {0}.
+clk.alarm_short = {0}.
+clk.take = Alarm clock in your hand: {0}. Clocks on the walls: {1}.
+clk.take_only = Alarm clock in your hand: {0}.
+clk.win = The clocks in the room start again.
+clk.lose = You put down the alarm clock; the others are still stopped.
+
+grab.start = The small figure grabs your hand from behind.
+grab.start_key = The small figure grabs your hand from behind. {0} to let go.
+grab.resume = Walking on.
+
+way.arrived_door = You're at the door. Enter on the door from the list opens it; so does Shift Enter on Way forward.
+way.arrived_look = You're looking into the corner under the ceiling, as the game wants. Hold still a moment.
+way.arrived_tv = You're in front of the TV, looking at the screen. Hold still a moment.
+way.arrived_bat = You're at the smashed window; behind it lies a bat. Enter or G on the bat from the list.
+way.arrived_spider = You're in front of the spider on the cables. Enter or G on it knocks it down with the bat.
+way.arrived_clock = You're at the alarm clock. Enter or G on it takes it.
+way.arrived_help = You're at the small figure on the floor. Enter or G on her.
+way.arrived_window = You're at the window.
+way.arrived_ahead = You're looking ahead, toward the way forward.
+way.arrived_curve = You're at the entrance to the winding corridor.
+
+cor.start = Walking down the winding corridor. Shift Home stops.
+cor.end = End of the winding corridor.
+cor.stopped = Stopping.
+cor.resume = Walking on down the winding corridor.
+cor.held = Corridor walk stopped; Shift Home on Way forward starts it again.
+cor.stuck = Stuck in the corridor, not moving. Shift Home on Way forward tries again.
+cor.far = Go to the corridor first: Way forward leads to its entrance.
+
+b.look_back = You look back: through the open door you see the grandfather clock from the room you left. The door closes.
+b.dark = The lights go out.
+b.light_on = The lamps in the room come on.
+b.light_back = The lights are on again.
+b.flashlight = You're holding a flashlight.
+b.spider_gone = The thing under the ceiling flees into the dark.
+b.screamer = A huge pale face jumps out of the darkness ahead; the picture tears.
+b.blood = Blood sprays onto the wall around the knives; bloody prints of bare feet appear on the rug, step by step.
+b.bat_fall = Outside, something falls; the glass cracks.
+b.kick = You strike with the bat; the spider falls off the cables in a bright flash.
+b.tv_on = The TV turns on.
+b.tv_off = The TV goes dark.
+b.tv_screen = A clock on the TV screen.
+b.tv_release = A new picture on the TV screen.
+b.tv_text = {0} Text: {1}.
+b.small_door = {0}The small figure runs into the passage and shuts the door behind her.
+b.red_light = Red light floods everything.
+b.corridor = Past the passage, instead of a door, a winding corridor.
+b.help = You lean over and give the small figure your hand. She grabs it and stands up.
+b.back = It gets dark; the small figure disappears. {0}At the end of the corridor there's now a door.
+b.chase = Behind you a door opens. The hunched creature comes in.
+b.caught = The creature gets you. The picture shakes.
+b.restart = You're back at the entrance to the room.
+b.window_push = You push on the window with both hands.
+b.window_broke = The panes crack one by one. You fall into the darkness.
+b.giant = In the darkness a giant Mita smiles and reaches out a hand to you.
+b.version = The ring flares up; its text V 1.75 changes to V 1.3B.
+b.nosave = This scene saves only at its start. If you quit partway, Continue takes you back to its start; best to play it in one go, until the game saves in the next scene.
+
+pause.nosave = this scene saves only at its start: after you quit, Continue takes you back there
+
+esc.auto_off = Shift Home starts the escape autopilot.
+
+l8.start = Behind the door, a pink corridor with white paneling and a long rug; around the bend to the left, sun in the windows and clocks.
+
+hand.flashlight = flashlight
+hand.bat = bat
+hand.alarm_clock = alarm clock
+
+clk.running = running

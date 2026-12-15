@@ -1,0 +1,15 @@
+# MiSide Access: built-in English texts, table "furn.location14" (Scenes\Location14\Location14Profile.cs (Location14ExtraFurniture)).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+pokoj16.krzeslo.name = Desk chair
+pokoj16.krzeslo.short = chair
+pokoj16.krzeslo.desc = A swivel chair, at the computer desk.
+pokoj16.drzwi.name = Room door
+pokoj16.drzwi.short = door
+pokoj16.drzwi.desc = The room's only door, in the corner by the dresser.

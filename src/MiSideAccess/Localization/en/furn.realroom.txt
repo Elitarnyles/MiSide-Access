@@ -1,0 +1,76 @@
+# MiSide Access: built-in English texts, table "furn.realroom" (Scenes\RealRoom\RoomFurniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- pokoj ---
+pokoj.lozko.name = Bed
+pokoj.lozko.short = bed
+pokoj.lozko.desc = Single, under the window in the wall opposite the door. In the headboard on the desk side a small shelf: a mug, glasses, a watch, pill packs. Under the bed boxes and clothes, next to it on the floor bottles and a can.
+pokoj.biurko.name = Desk with a computer
+pokoj.biurko.short = desk with a computer
+pokoj.biurko.desc = In the right corner opposite the door. On top a monitor, headphones, a lamp, a mug with pens, magazines and instant noodle cups. Above it an air conditioner.
+pokoj.krzeslo.name = Desk chair
+pokoj.krzeslo.short = chair
+pokoj.krzeslo.desc = A swivel chair, pushed back from the desk toward the middle of the room.
+pokoj.polka_biurko.name = Shelf above the desk
+pokoj.polka_biurko.short = shelf above the desk
+pokoj.polka_biurko.desc = On the wall above the desk. It holds books with a globe, a framed photo of two people, a digital alarm clock and a binder.
+pokoj.tablica.name = Board with notes above the desk
+pokoj.tablica.short = board with notes
+pokoj.tablica.desc = On the wall above the desk, next to the shelf. Pinned notes, photos, charts and a world map.
+pokoj.szafa.name = Wardrobe
+pokoj.szafa.short = wardrobe
+pokoj.szafa.desc = Tall, against the door wall, to the right of the entrance. Boxes on top.
+pokoj.komoda.name = Dresser by the door
+pokoj.komoda.short = dresser by the door
+pokoj.komoda.desc = Right next to the door, on the right. On it a lamp, a comb and magazines. Above it a mirror, next to it a light switch, below it shoes.
+pokoj.lustro.name = Mirror above the dresser
+pokoj.lustro.short = mirror
+pokoj.lustro.desc = Rectangular, on the door wall, above the dresser. It reflects the room and you.
+pokoj.regal.name = Shelves with a boombox
+pokoj.regal.short = shelves with a boombox
+pokoj.regal.desc = In the corner by the door wall, next to the wardrobe. On the shelves a boombox, a game console, a speaker, a model airplane, binders and a cactus.
+pokoj.szafka_niska.name = Low cabinet with binders
+pokoj.szafka_niska.short = low cabinet
+pokoj.szafka_niska.desc = Against the window wall, by the corner with the shelves. On it a vase with a twig and a row of books, inside binders and boxes of discs. Higher up, on a shelf, a framed portrait.
+pokoj.wentylator.name = Standing fan
+pokoj.wentylator.short = fan
+pokoj.wentylator.desc = On the floor against the window wall, next to the low cabinet.
+pokoj.okno_bok.name = Window in the wall on the right
+pokoj.okno_bok.short = window on the right
+pokoj.okno_bok.desc = With curtains, in the wall to the right of the entrance. Under it a radiator, on the windowsill boxes and a bottle.
+pokoj.okno_lozko.name = Window above the bed
+pokoj.okno_lozko.short = window above the bed
+pokoj.okno_lozko.desc = With curtains, in the wall opposite the door, above the bed.
+pokoj.szafka_wysoka.name = Tall cabinet in the corner
+pokoj.szafka_wysoka.short = tall cabinet
+pokoj.szafka_wysoka.desc = In the left corner opposite the door, next to the bed. On it a plant, an iron, a bag and clothes, above it a small picture.
+pokoj.taboret.name = Stool with a box
+pokoj.taboret.short = stool
+pokoj.taboret.desc = By the bed, on the side of the tall cabinet. A box stands on it.
+pokoj.worek.name = Basket of laundry
+pokoj.worek.short = basket of laundry
+pokoj.worek.desc = Against the wall to the left of the entrance, at the far end of the room.
+pokoj.zegar.name = Wall clock and calendar
+pokoj.zegar.short = clock and calendar
+pokoj.zegar.desc = On the wall to the left of the entrance, at the far end: a square clock, below it a calendar.
+pokoj.szafa_wneka.name = Narrow wardrobe in the wall
+pokoj.szafa_wneka.short = wardrobe in the wall
+pokoj.szafa_wneka.desc = Built-in, in the wall to the left of the entrance, halfway into the room. On its white louvered door a sweatshirt hangs on a hanger.
+pokoj.ubrania.name = Clothes on the coat rack by the door
+pokoj.ubrania.short = clothes on the coat rack
+pokoj.ubrania.desc = On the wall to the left of the entrance, close to the door: a coat, a scarf and an umbrella hang on the rack, above them lies a box.
+pokoj.karton.name = Box on the floor
+pokoj.karton.short = box
+pokoj.karton.desc = Against the wall to the left of the entrance, between the clothes on the coat rack and the wardrobe in the wall.
+pokoj.kosz.name = Trash can by the door
+pokoj.kosz.short = trash can
+pokoj.kosz.desc = Right next to the door, on the left. Around it on the floor bottles, a noodle cup and crumpled paper.
+pokoj.plecak.name = Backpack on the floor
+pokoj.plecak.short = backpack
+pokoj.plecak.desc = Between the dresser and the wardrobe, by the door wall.

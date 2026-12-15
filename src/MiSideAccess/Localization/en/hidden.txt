@@ -1,0 +1,170 @@
+# MiSide Access: built-in English texts, table "hidden" (Localization\HiddenStrings.cs).
+# Texts about later parts of the full game; they are not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+
+# --- pause ---
+pause.list_full = Pause list: {0}.
+pause.list_short = Pause list unchanged, check marks: {0} of {1}. F3 reads it all.
+pause.list_row = {0}: {1}
+pause.tick = check mark
+pause.cross = cross
+pause.empty = empty box
+
+# --- guard ---
+guard.first = {0}. Pause list: {1}. To use it anyway, press {2} within two seconds.
+guard.again_enter = Enter again
+guard.again_g = G again
+guard.again_key = the same key again
+guard.row_unknown = the game warns against this
+
+# --- menu ---
+menu.new_top = New item at the top of the menu: {0}.
+
+# --- walk ---
+walk.following = Following: {0}, till the walk ends.
+walk.follow_lost = You lost sight of: {0}, last seen {1}.
+walk.f2_dark = Darkness ahead, nothing to see.
+
+# --- dlg ---
+dlg.two_speakers = When the speaker changes, the mod says which character it is.
+
+# --- rt ---
+rt.intro = In a moment you walk on your own with the game's movement keys. Two-tone pulse: the game's path marker, second tone higher ahead of you, lower behind. F1 twice explains the other sounds.
+rt.first_marker = Pulse: path marker, second tone higher ahead of you.
+rt.first_arrival = Two rising tones: you've arrived.
+rt.first_threat = Steady tone: {0}, bright when ahead of you.
+rt.first_alarm = Two falling tones meant the game noticed you.
+rt.first_obstacle = Knock: obstacle.
+rt.threat_generic = moving target
+rt.legend = Two-tone pulse: direction of the path marker, second tone higher ahead of you, lower behind you, faster when closer. Two rising tones: arrival. Steady tone: a moving target in sight, bright ahead of you, muffled behind you, louder when closer, trembling when it turns to face you. Two falling tones: you've been noticed. Bright chime: the game showed something important without words. Knock: an obstacle right in front of you. Passages are on the target list.
+rt.first_notice = A chime means the game showed something important without words.
+rt.blocked = Now you walk on your own with the game's movement keys; the mod gives the direction by sound and doesn't walk for you. Turns, the target list, Shift End and F1 to F4 work.
+rt.blocked_short = Now you walk on your own.
+rt.crouch_held = The game keeps you crouched.
+rt.posture_crouch = You crouch.
+rt.posture_stand = You're standing.
+rt.nobody = Nobody in sight.
+rt.f1_marker = {0}: {1}, {2}.
+rt.f1_no_marker = {0}: the game marks nothing now.
+rt.f1_threat = {0}: {1}, {2}, {3}.
+rt.facing = facing you
+rt.turned = turned away
+rt.f1_passage = {0}: {1}, {2}.
+rt.f4_marker = {0} marks a spot {1}, {2}.
+rt.auto.intro = In a moment the mod itself will lead you: to the hiding spots the game marks, and then to the exit, so nobody notices you. Press nothing. Shift Home stops the autopilot and starts it again.
+rt.auto.to_hide = Leading you to the hiding spot.
+rt.auto.wait = We wait.
+rt.auto.next = We move on.
+rt.auto.exit = We're leaving.
+rt.auto.stopped = Autopilot stopped. You walk on your own; Shift Home starts it again.
+rt.auto.started = The autopilot leads.
+rt.auto.searching = Autopilot looking for a way.
+rt.auto.status_off = Autopilot off; Shift Home starts it.
+rt.auto.status_start = The autopilot leads.
+rt.auto.status_hide = The autopilot leads to the hiding spot.
+rt.auto.status_wait = The autopilot waits in hiding.
+rt.auto.status_exit = The autopilot leads to the exit.
+rt.blocked_auto = The autopilot leads now; walking, teleport and use from afar don't work. Shift Home stops the autopilot.
+rt.blocked_auto_short = The autopilot leads.
+
+# --- jn ---
+jn.explain = The corridors branch here. In the list of passages the mod shows only what's in sight from here: junctions, turns, corridor openings and stairs. Walking takes you to one of them and stops there; to other targets only when the whole way to them is in sight. F1 twice at a junction or a turn says where the ways lead.
+jn.opening = Corridor opening
+jn.d_opening = The corridor opens into a wider place here; walking ends a meter inside.
+jn.junction = Junction
+jn.junction_ways = Junction, {0}
+jn.ways_few = {0} ways
+jn.ways_many = {0} ways
+jn.turn_left = Left turn
+jn.turn_right = Right turn
+jn.stairs_down = Stairs down
+jn.stairs_up = Stairs up
+jn.d_junction = The corridor splits several ways here.
+jn.d_turn = The corridor turns.
+jn.d_stairs_down = The stairs lead down; walking ends at the bottom.
+jn.d_stairs_up = The stairs lead up; walking ends at the top.
+jn.exits = From here: {0}.
+jn.way_corridor = corridor {0}
+jn.way_down = stairs down {0}
+jn.way_up = stairs up {0}
+
+# --- way ---
+way.name = Way forward
+
+# --- jn ---
+jn.explain_way = The target "Way forward" leads the whole way the game expects you to take; the GameWayTarget setting hides it.
+
+# --- way ---
+way.desc = The way the game expects; {0} from here. Shift Home takes you there.
+way.desc_wait = The way the game expects; the mod is still working it out.
+way.going = Walking the way forward, {0}.
+way.passing = Walking the way forward.
+way.passing_door = Walking the way forward and through the door.
+way.through = You go through the passage.
+way.no_route = No way forward found from here.
+way.zone_stall = You're standing where the game expects you, but the game doesn't react. Try a step further in with an arrow, or another target from the list.
+
+# --- herd ---
+herd.start = Herding them.
+herd.stopped = Autopilot stopped. You herd them yourself; Shift Home starts it again.
+herd.blocked = The autopilot is herding them now; Shift Home stops it.
+herd.status_on = The autopilot is herding them.
+herd.status_off = Autopilot stopped; Shift Home starts it.
+
+# --- esc ---
+esc.intro = The escape. I'll run for you; press nothing. Shift Home stops the autopilot.
+esc.start = Running.
+esc.door = Through the passage.
+esc.release = Breaking free.
+esc.stopped = Autopilot stopped. You run on your own; Shift Home resumes it.
+esc.resumed = Autopilot resumed.
+esc.searching = Autopilot looking for a way.
+esc.blocked = The autopilot is running now; Shift Home stops it.
+esc.status_on = The escape autopilot leads.
+esc.status_start = The autopilot goes back to the start and sets off.
+esc.status_off = Escape autopilot stopped; Shift Home resumes it.
+esc.status_creature = {0}: {1}, {2}.
+
+# --- gaze ---
+gaze.stopped = Autopilot stopped. You're in control; Shift Home resumes it.
+gaze.resumed = Autopilot resumed.
+gaze.blocked = The autopilot leads now; Shift Home stops it.
+gaze.status_on = The chase autopilot leads.
+gaze.status_off = Chase autopilot stopped; Shift Home resumes it.
+gaze.status_count = Dummies in the chase: {0}, standing: {1}.
+gaze.status_nearest = Nearest in sight: {0}, {1}.
+gaze.status_danger = Dangerous: {0}.
+gaze.fig = {0}, {1}, {2}
+gaze.fig_moving = walking
+gaze.fig_standing = standing
+gaze.fig_unseen = , out of view
+gaze.fig_name = Dummy {0}
+
+# --- hint ---
+hint.optional = ", optional"
+
+# --- rt ---
+rt.first_track = Short ticks come from the selected target, {0}, faster when it's closer. The second tone is higher and brighter ahead of you, lower and duller behind you. The ticks stop when you select another target.
+rt.first_track_short = Ticks mark the selected target: {0}; second tone higher ahead of you.
+rt.track_generic = target
+
+# --- arc ---
+arc.enter = Arcade machine. You sit down at the screen; the game is loading. You play with the game's keys, and the mod reads the text on the screen. Any key starts the game, even a mod key. Escape opens this game's menu and the mod reads its items; W and S or the arrows change the selection, E selects. The exit item ends the game.
+arc.hold = You're playing on the arcade machine; the mod's walking keys don't work here. Escape opens this game's menu with the exit item.
+arc.controls = Controls with the game's keys: arrows or W, A, S, D. Escape opens this game's menu; W and S or the arrows change the selection there, E selects.
+arc.exit = You get up from the arcade machine.
+arc.screen = Screen: {0}
+arc.f1 = You're playing on the arcade machine. Last text on the screen: {0}
+arc.f1_none = You're playing on the arcade machine. Escape opens this game's menu with the exit item.
+arc.menu = Game menu: {0}. Selected: {1}.
+arc.menu_item = {0}, {1} of {2}
+arc.item_n = item {0}
+arc.locked = {0}, locked
+
+# --- gate ---
+gate.minigame = you're playing an arcade game
+
+# --- thr ---
+thr.after_save = This is the end of what version {0} covers. Continue in the menu returns to this spot. From here the mod reads the menu and pause.

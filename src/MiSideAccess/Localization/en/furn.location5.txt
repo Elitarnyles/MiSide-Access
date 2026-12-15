@@ -1,0 +1,23 @@
+# MiSide Access: built-in English texts, table "furn.location5" (Scenes\Location5\Location5Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- sypialnia ---
+sypialnia.lustro.desc = Tall, against the window wall, between the nightstand and the wardrobe.
+
+# --- salon ---
+salon.komoda.desc = Between the bookcase and the bathroom door. On it a radio, above it a shelf with a plant, small pictures next to it.
+
+# --- kuchnia ---
+kuchnia.stol.name = Table with three chairs
+kuchnia.stol.desc = A kitchen table with a pink tablecloth and a salt shaker, in the middle of the nearer part of the kitchen. Around it three chairs.
+
+# --- sypialnia ---
+sypialnia.dluga_szafka.desc = Against the door wall, opposite the bed. On it a vase of roses, above it a shelf with books, and a clock higher up.
+sypialnia.stolik_karty.name = Low table
+sypialnia.stolik_karty.desc = Square, on the rug, between the long dresser and the bench at the foot of the bed.
