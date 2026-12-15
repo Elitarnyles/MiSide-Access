@@ -1,6 +1,6 @@
 ---
 name: Something is read wrong or not at all
-about: Report a problem with what the mod says (English)
+about: Report a problem with what the mod says
 title: ''
 labels: ''
 assignees: ''
