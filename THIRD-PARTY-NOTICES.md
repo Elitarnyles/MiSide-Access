@@ -14,7 +14,7 @@ Since version 0.22.0 the mod speaks through Prism, a screen reader and speech en
 
 ## The model for navigation: BlindLusion
 
-The way you move around the 3D world in this mod follows BlindLusion.KK, the accessibility mod for Koikatsu Party by ON1XN (https://setzaryix.github.io/arozv/): targets in groups, browsed with Page Up and Page Down, Home to read a target and End to describe it, Shift Home to walk to it, left Alt Home to teleport and G to use it from a distance.
+The way you get around the game world in this mod follows BlindLusion.KK, the accessibility mod for Koikatsu Party by ON1XN (https://setzaryix.github.io/arozv/): targets in groups, browsed with Page Up and Page Down, Home to read a target and End to describe it, Shift Home to walk to it, left Alt Home to teleport and G to use it from a distance.
 
 This is credit for the idea and the key layout. MiSide Access contains no code or files from BlindLusion, and its author is not involved in this mod.
 
