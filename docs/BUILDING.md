@@ -34,6 +34,8 @@ pwsh -NoProfile -File tools\package.ps1
 
 It also accepts the game folder: `-GameFolder "D:\SteamLibrary\steamapps\common\MiSide"`.
 
+The zip includes the language packs kept in `src\MiSideAccess\Localization` (except `en`, which is built into the mod).
+
 ## Good to know
 
 - The source code and the text files contain the whole story of the game.

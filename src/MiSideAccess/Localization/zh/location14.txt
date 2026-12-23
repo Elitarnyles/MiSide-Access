@@ -2,7 +2,7 @@
 # Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
 # Format: key = text, one per line. Lines starting with # are comments.
 # Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
-# Keys missing here fall back to English (built-in), then Polish; the mod log gets one LANG-MISSING line per key.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
 # The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
 
 room.rdzen = 核心房间|核心房间|核心房间

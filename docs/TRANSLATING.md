@@ -39,7 +39,7 @@ Start the game again to hear the changes. To use a pack no matter which language
 
 ## Share it
 
-Attach the folder as a zip file to an issue in the mod's repository on GitHub.
+Attach the folder as a zip file to an issue in the mod's repository on GitHub. Finished packs kept in the repository live in `src\MiSideAccess\Localization\<code>`; the packaging script copies each folder there that has a `meta.txt` into the release zip, under `UserData\MiSideAccess\lang\<code>`.
 
 ## Templates with the Polish text
 

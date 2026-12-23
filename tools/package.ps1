@@ -9,6 +9,7 @@
     UserLibs\prism.dll
     UserData\MiSideAccess\            README.html, LICENSE.txt, THIRD-PARTY-NOTICES.html
     UserData\MiSideAccess\licenses\   licenses of Prism
+    UserData\MiSideAccess\lang\<code>\ language packs from src\MiSideAccess\Localization (for example zh)
   The guide is made from README.md. It is HTML, because such a file opens in a browser with Enter and a screen reader can
   move through its headings.
 
@@ -58,6 +59,16 @@ foreach ($d in $docs) {
     if ($private -and $private.IsMatch($text)) { Add-Problem "$($d.From) contains the name of the Windows account or other private data" }
     if ($text -match '\.local\\|ZAWIERA-SPOILERY') { Add-Problem "$($d.From) is a working log (it points to the .local folder), not a guide for players" }
 }
+$packsRoot = Join-Path $repo "src\MiSideAccess\Localization"
+$packs = @()
+if (Test-Path -LiteralPath $packsRoot) {
+    $packs = @(Get-ChildItem -LiteralPath $packsRoot -Directory | Where-Object {
+        $_.Name -ne "en" -and (Test-Path -LiteralPath (Join-Path $_.FullName "meta.txt"))
+    } | Sort-Object Name)
+    foreach ($pack in $packs) {
+        if (-not (Test-Path -LiteralPath (Join-Path $pack.FullName "core.txt"))) { Add-Problem "language pack $($pack.Name) lacks core.txt" }
+    }
+}
 $newest = $null
 if (Test-Path -LiteralPath (Join-Path $repo "CHANGELOG.md")) {
     $head = Select-String -LiteralPath (Join-Path $repo "CHANGELOG.md") -Pattern '^##\s+\[?v?(\d+\.\d+\.\d+)' | Select-Object -First 1
@@ -100,6 +111,11 @@ Copy-Item -LiteralPath $dll -Destination (Join-Path $stage "Mods")
 Copy-Item -LiteralPath (Join-Path $repo "lib\prism.dll") -Destination (Join-Path $stage "UserLibs")
 Copy-Item -LiteralPath (Join-Path $repo "LICENSE") -Destination (Join-Path $user "LICENSE.txt")
 Copy-Item -Path (Join-Path $repo "lib\prism-licenses\*") -Destination (Join-Path $user "licenses") -Recurse
+foreach ($pack in $packs) {
+    $langDir = Join-Path $user "lang\$($pack.Name)"
+    [void](New-Item -ItemType Directory -Force -Path $langDir)
+    Copy-Item -Path (Join-Path $pack.FullName "*") -Destination $langDir -Recurse
+}
 
 $links = @{ "LICENSE" = "LICENSE.txt" }
 foreach ($d in $docs) { $links[$d.From] = $d.To }
@@ -130,7 +146,8 @@ if (Test-Path -LiteralPath $zip) { Remove-Item -LiteralPath $zip -Force -Confirm
 $archive = [IO.Compression.ZipFile]::OpenRead($zip)
 try { $entries = @($archive.Entries | Where-Object { $_.Name } | Select-Object FullName, Length) } finally { $archive.Dispose() }
 $need = @("Mods/MiSideAccess.dll", "UserLibs/prism.dll", "UserData/MiSideAccess/LICENSE.txt", "UserData/MiSideAccess/licenses/prism/mpl-2.0.txt") +
-    @($docs | ForEach-Object { "UserData/MiSideAccess/$($_.To)" })
+    @($docs | ForEach-Object { "UserData/MiSideAccess/$($_.To)" }) +
+    @($packs | ForEach-Object { "UserData/MiSideAccess/lang/$($_.Name)/meta.txt"; "UserData/MiSideAccess/lang/$($_.Name)/core.txt" })
 foreach ($n in $need) { if ($entries.FullName -notcontains $n) { Add-Problem "the zip lacks $n" } }
 if ($problems.Count -gt 0) { Remove-Item -LiteralPath $zip -Force -Confirm:$false; Stop-IfProblems }
 

@@ -31,6 +31,7 @@ public static class LanguageScreen
         public ChangeLanguageStartButton Button;
         public string Folder;
         public string Label;
+        public string Native;
         public bool Selected;
 #if FULL
         public bool Community;
@@ -124,6 +125,7 @@ public static class LanguageScreen
                     Button = btn,
                     Folder = folder,
                     Label = LanguageNames.SpeakLanguage(folder, text),
+                    Native = UiText.Collapse(text ?? string.Empty),
                     Selected = folder != null && string.Equals(folder, current, StringComparison.OrdinalIgnoreCase),
 #if FULL
                     Community = IconActive(btn),
@@ -271,8 +273,7 @@ public static class LanguageScreen
         for (int step = 1; step <= entries.Count; step++)
         {
             int i = ((_index < 0 ? -1 : _index) + step + entries.Count) % entries.Count;
-            string label = entries[i].Label ?? string.Empty;
-            if (label.Length > 0 && char.ToLowerInvariant(label[0]) == letter)
+            if (StartsWithLetter(entries[i].Label, letter) || StartsWithLetter(entries[i].Native, letter) || StartsWithLetter(entries[i].Folder, letter))
             {
                 _index = i;
                 Highlight(picker);
@@ -283,6 +284,12 @@ public static class LanguageScreen
 
         if (_index < 0) _index = 0;
         Say(Strings.T("lang.no_letter", char.ToUpperInvariant(letter)));
+    }
+
+    private static bool StartsWithLetter(string text, char letter)
+    {
+        if (string.IsNullOrEmpty(text)) return false;
+        return char.ToLowerInvariant(text[0]) == letter;
     }
 
     private static void Activate(ChangeLanguageStart picker)
