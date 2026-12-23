@@ -1,8 +1,8 @@
-# MiSide Access: built-in English texts, table "location12" (Scenes\Location12\Location12Strings.cs).
+# MiSide Access: Simplified Chinese language pack, table "location12" (Scenes\Location12\Location12Strings.cs).
 # Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
 # Format: key = text, one per line. Lines starting with # are comments.
 # Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
-# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# Keys missing here fall back to English (built-in), then Polish; the mod log gets one LANG-MISSING line per key.
 # The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
 
 room.korytarz = 走廊|走廊|走廊
@@ -48,7 +48,7 @@ oi.talk = 交谈
 
 door.corridor_locked = 远处的那扇卧室门打不开。
 
-enter.chain = 木门就在你身后。夜晚，熟悉的房子里昏暗的那部分厨房；尽头处一盏灯在台面上方亮着。许多东西都盖着紫黑相间的棋盘格。
+enter.chain = 木门就在你身后。夜晚，你身处熟悉房子里昏暗的厨房；尽头处一盏灯在台面上方亮着。许多东西都盖着紫黑相间的棋盘格。
 enter.menu = 夜晚。你站在熟悉的房子里昏暗的厨房中，背对一扇木门；尽头处一盏灯在台面上方亮着。许多东西都盖着紫黑相间的棋盘格。
 enter.way = 客厅门在右侧墙的尽头。前进路线已在列表中。
 

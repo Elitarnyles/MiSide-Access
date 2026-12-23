@@ -1,7 +1,7 @@
-# MiSide Access: built-in English texts, table "core" (Localization\Strings.cs).
+# MiSide Access: Simplified Chinese language pack, table "core" (Localization\Strings.cs).
 # Format: key = text, one per line. Lines starting with # are comments.
 # Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
-# Keys missing here fall back to Polish, and the mod log gets one LANG-MISSING line per key.
+# Keys missing here fall back to English (built-in), then Polish; the mod log gets one LANG-MISSING line per key.
 
 # --- start ---
 msg.ready = MiSide Access 就绪，版本 {0}。
@@ -9,20 +9,20 @@ msg.ready_full = MiSide Access 就绪，版本 {0}，完整版游戏。
 msg.language_changing = 正在切换语言，请稍候。
 
 # --- language screen ---
-screen.language = 语言和语音选择。
+screen.language = 语言和配音选择。
 lang.section.languages = 语言
-lang.section.voices = 语音
+lang.section.voices = 配音
 lang.apply = 继续，按钮
-lang.hint = 上下方向键在列表中移动，左右方向键在语言、语音和“继续”按钮之间切换，按字母键跳到对应语言，回车选择。
+lang.hint = 上下方向键在列表中移动，左右方向键在语言、配音和“继续”按钮之间切换，按字母键跳到对应语言，回车选择。
 lang.no_letter = 没有以 {0} 开头的语言。
-f1.language = 语言和语音选择。{0}，{1}。
+f1.language = 语言和配音选择。{0}，{1}。
 f1.position_forms = 项|项
 state.selected = 已选中
 state.community = 社区翻译
 state.position = 第 {0} 项，共 {1} 项
 msg.list_empty = 列表为空
 hist.selected_language = 已选择语言：{0}。
-hist.selected_voice = 已选择语音：{0}。
+hist.selected_voice = 已选择配音：{0}。
 
 # --- game languages, by folder name in Data\Languages ---
 lang.Arabic = 阿拉伯语
@@ -264,7 +264,7 @@ f4.version = 版本：{0}。
 f4.save_yes = 有可继续的存档。
 f4.save_no = 没有可继续的存档。
 f4.achievements = 成就：{0}。
-f4.language = 游戏语言：{0}。语音：{1}。
+f4.language = 游戏语言：{0}。配音：{1}。
 
 # --- emo ---
 emo.smile = （微笑）
@@ -763,7 +763,7 @@ walk.key_hints_or = "，或 "
 walk.hint_pair = {0}：{1}
 walk.nothing_changed = 什么也没变。
 walk.nothing_to_use = 这里没有可以使用的东西。
-walk.item_taken = 你拿到了：{0}。
+walk.item_taken = 你随身携带：{0}。
 walk.item_given = 已放下：{0}。
 walk.item_none_left = 你的物品栏是空的。
 walk.appeared = 出现了：{0}。

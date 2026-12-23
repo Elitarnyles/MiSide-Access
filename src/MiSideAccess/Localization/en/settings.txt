@@ -30,7 +30,7 @@ TranslateUntranslated = When the Polish game leaves a text in English, the mod a
 ReadUntranslatedOriginal = When the Polish game shows only question marks instead of a line, the mod adds the English original.
 
 # --- Character voices ---
-VoiceLineMode = Lines with a voice recording. auto: the mod says only the name, and reads the whole line when the voices are in another language than the text. read: always the whole line. speaker: always only the name.
+VoiceLineMode = Lines with a voice recording. auto: the mod says only the name, and reads the whole line when the voices are in a different language from the text. read: always the whole line. speaker: always only the name.
 VoicedSpeakerName = The name before a voiced line. every: always. change: when the speaker changes. never: no name.
 
 # --- Menu and phone ---

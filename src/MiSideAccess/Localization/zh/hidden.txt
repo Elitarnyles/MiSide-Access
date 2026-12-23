@@ -1,8 +1,8 @@
-# MiSide Access: built-in English texts, table "hidden" (Localization\HiddenStrings.cs).
+# MiSide Access: Simplified Chinese language pack, table "hidden" (Localization\HiddenStrings.cs).
 # Texts about later parts of the full game; they are not in the pl.default.txt template.
 # Format: key = text, one per line. Lines starting with # are comments.
 # Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
-# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# Keys missing here fall back to English (built-in), then Polish; the mod log gets one LANG-MISSING line per key.
 
 # --- pause ---
 pause.list_full = 暂停列表：{0}。

@@ -1,10 +1,10 @@
-# MiSide Access: built-in English texts, table "furn.location7" (Scenes\Location7\Location7Furniture.cs).
+# MiSide Access: Simplified Chinese language pack, table "furn.location7" (Scenes\Location7\Location7Furniture.cs).
 # Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
 # keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
 # Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
 # Format: key = text, one per line. Lines starting with # are comments.
 # Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
-# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# Keys missing here fall back to English (built-in), then Polish; the mod log gets one LANG-MISSING line per key.
 # The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
 
 # --- sypialnia ---
