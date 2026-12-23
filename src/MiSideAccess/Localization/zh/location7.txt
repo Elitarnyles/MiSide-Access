@@ -61,8 +61,8 @@ d.tall = 走廊远处一个非常高、被拉长的身影。
 a.tall_stands = 站在走廊远处
 
 # --- t ---
-t.small = 迷你米塔
-t.small_sit = 靠墙坐着的迷你米塔
+t.small = 袖珍米塔
+t.small_sit = 靠墙坐着的袖珍米塔
 
 # --- a ---
 a.small_runs = 跑着
@@ -74,10 +74,10 @@ d.small_door = 带计数器的小门：{0}，{1}。
 
 # --- small ---
 small.nomarch = 模组不会带你走向这些目标；请用游戏的移动键自己走过去，按 Shift+End 会让你转向它们。
-small.nomarch_short = 自己走向迷你米塔。
+small.nomarch_short = 自己走向袖珍米塔。
 
 # --- herd ---
-herd.intro = 正在把迷你米塔们赶到小门那里。什么都不要按；Shift+Home 会停止自动领航并重新启动它。
+herd.intro = 正在把袖珍米塔们赶到小门那里。什么都不要按；Shift+Home 会停止自动领航并重新启动它。
 herd.left1 = 还有一个。
 herd.left2 = 还有两个。
 herd.left3 = 还有三个。
@@ -142,8 +142,8 @@ d.door_side = 侧走廊尽头的一扇门。
 d.door_back = 卧室墙上的一扇门。
 
 # --- f1 ---
-f1.herd = 房间里的迷你米塔：{0}；最近的：{1}，{2}。
-f1.herd_none = 视野里没有迷你米塔。
+f1.herd = 房间里的袖珍米塔：{0}；最近的：{1}，{2}。
+f1.herd_none = 视野里没有袖珍米塔。
 f1.lift = 带计数器的小门：{0}，{1}；计数器 {2}。
 f1.hall = 带柱子的走廊延伸到看不见的远处：{0} 和 {1}。
 
@@ -151,11 +151,11 @@ f1.hall = 带柱子的走廊延伸到看不见的远处：{0} 和 {1}。
 counter = {0}，共 {1}
 
 # --- text ---
-text.small = 迷你米塔上方的文字
+text.small = 袖珍米塔上方的文字
 
 # --- b ---
 b.window = 你从窗户爬了进去。
-b.box_fall = 箱子从柜子上掉下来；许多小迷你米塔从里面散落出来。
+b.box_fall = 箱子从柜子上掉下来；许多小小的袖珍米塔从里面散落出来。
 b.lift_count = 小门上方的计数器：{0}。
 b.unlock = 小门旁边的门里传来一声锁响。
 b.person_pass = {0}一个男人一瘸一拐地从侧走廊经过。
@@ -185,7 +185,7 @@ room.dkuch.ins = 厨房
 # --- t ---
 t.door_room = 通往房间的门
 t.mita = 笼子里的米塔
-t.cap = 戴帽子的米塔
+t.cap = 帽子米塔
 
 # --- d ---
 d.mita = 就是之前坐在栏杆后面的那个米塔。
@@ -255,11 +255,11 @@ b.ring_circles = 小小的绿色圆圈绕着戒指旋转。
 b.question_icon = 米塔头顶出现一个带问号的对话气泡。
 b.stands_door = 米塔站起来。{0}她走向门口。
 b.door_open = {0}在侧墙边，米塔打开门。门后是一间粉色卧室。
-b.cap_jumps = 戴帽子的米塔从床上跳起来。
+b.cap_jumps = 帽子米塔从床上跳起来。
 b.hands = {0}两个米塔牵起彼此的手。
-b.shoulders = {0}床边，米塔抓住戴帽子的米塔的肩膀。
+b.shoulders = {0}床边，米塔抓住帽子米塔的肩膀。
 b.drop = {0}床边，米塔放开她并后退一步。
-b.cap_sits = {0}戴帽子的米塔又坐回床上。
+b.cap_sits = {0}帽子米塔又坐回床上。
 b.points_platform = 米塔指向放着机器的桌子旁的圆形平台，{0}。
 b.reach_hand = {0}床边，米塔向你伸出一只手。
 b.hand_hold = 米塔握住你的手。绿色光芒在你双手周围闪起。
@@ -270,14 +270,14 @@ b.ring_work = {0}在梳妆台前，米塔坐下。一块带圆圈的屏幕浮在
 b.ring_done = {0}屏幕上的圆圈填满了。米塔手里拿着戒指站起来。
 b.ring_take = 米塔把戒指递给你。你把它戴到手指上。
 b.points_door = 米塔指向通往客厅的门，{0}。
-b.cap_waves = 戴帽子的米塔挥手向你道别。
+b.cap_waves = 帽子米塔挥手向你道别。
 b.version = 戒指闪亮起来；上面的文字 V 1.75 变成了 V 1.3B。
 b.start_save = 卧室。米塔坐在梳妆台前，一块带圆圈的屏幕浮在她面前。{0}从床上起身。
-b.cap_follows = 戴帽子的米塔站起来跟着你。
+b.cap_follows = 帽子米塔站起来跟着你。
 
 # --- mg ---
-mg.hammer_start = 戴帽子的米塔拿来一把锤子，指向放着红色按钮的桌子旁的椅子。
-mg.hammer_blocked = 戴帽子的米塔挡住厨房的出口，指着桌子旁的椅子。
+mg.hammer_start = 帽子米塔拿来一把锤子，指向放着红色按钮的桌子旁的椅子。
+mg.hammer_blocked = 帽子米塔挡住厨房的出口，指着桌子旁的椅子。
 mg.dance_song = 电视屏幕上，歌曲：{0}。
 mg.dance_doors = 跳舞期间客厅的门保持关闭。
 mg.dance_rules = 跳舞毯：用游戏按键 A 和 D 选歌，E 确认。即使你不跳，歌曲也会自己结束；然后 Q 结束跳舞，E 再跳一次。跳舞结束前，客厅的门是关着的。
@@ -289,9 +289,9 @@ hm.intro_auto = 按钮：模组来玩。
 hm.hold = 你正坐在按钮前。
 hm.controls_manual = E 按下按钮。高音是绿色图标：立刻按。没有音，不要按。低音：太早了。F1 会说爱心数量。连按两次 Shift+Enter：模组来玩。
 hm.controls_auto = 模组来玩：绿色图标出现时它就按。Shift+Home 停止和继续。F1 会说爱心数量。
-hm.hearts = 爱心：你 {0}，戴帽子的米塔 {1}。
-hm.early_hearts = 太早了。爱心：你 {0}，戴帽子的米塔 {1}。
-hm.win = 你赢了：戴帽子的米塔没有爱心了。
+hm.hearts = 爱心：你 {0}，帽子米塔 {1}。
+hm.early_hearts = 太早了。爱心：你 {0}，帽子米塔 {1}。
+hm.win = 你赢了：帽子米塔没有爱心了。
 hm.controls_never = E 按下按钮。高音是绿色图标：立刻按。没有音，不要按。低音：太早了。F1 会说爱心数量。
 hm.lose = 你输了：没有爱心了。如果游戏不让你再玩，请读取第 6 章。连按两次 Shift+Enter 把游戏交给模组。
 hm.lose_never = 你输了：没有爱心了。如果游戏不让你再玩，请读取第 6 章。
@@ -311,9 +311,9 @@ dn.intro_auto = 跳舞毯：模组来跳。
 dn.hold = 你正站在跳舞毯上。
 dn.controls_manual = A、S、D 分别是左、中、右。提示音会报出你的球：左边低音 A，中间 S，右边高音 D。提示音后立刻按。击中：一声咔嗒；错过球：一声沉闷的响声。设置 DanceCueLead 会改变提示音提前多少。F1 会说分数。连按两次 Shift+Enter：模组来跳。
 dn.controls_auto = 模组会跳这首歌和接下来的歌。轮到你时，你自己按回车踏上跳舞毯。歌曲和重跳由你自己选。Shift+Home 停止和继续。F1 会说分数。
-dn.mita_score = 戴帽子的米塔：{0}。轮到你了：在跳舞毯上按回车。
-dn.result = 你 {0}，戴帽子的米塔 {1}。击中：{2}，共 {3}。
-dn.score_now = 你 {0}，戴帽子的米塔 {1}。
+dn.mita_score = 帽子米塔：{0}。轮到你了：在跳舞毯上按回车。
+dn.result = 你 {0}，帽子米塔 {1}。击中：{2}，共 {3}。
+dn.score_now = 你 {0}，帽子米塔 {1}。
 dn.ask = 再按一次 Shift+Enter，模组就替你跳。
 dn.auto_on = 模组会跳这首歌和接下来的歌。
 dn.auto_off = 现在轮到你跳。

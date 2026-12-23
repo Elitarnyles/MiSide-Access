@@ -7,7 +7,7 @@
 
 room.obraz = 带框的画|带框的画|带框的画
 where = 一张带文本框的手绘画，不能行走。
-lbl.thoughts = 想法
+lbl.thoughts = 思绪
 lbl.mita = 米塔
 lbl.mita3d = 3D 米塔
 hold = 带文本框的场景：按回车或空格继续，F1 描述画面，F4 说明游戏在等待什么。

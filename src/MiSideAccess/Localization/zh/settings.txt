@@ -39,7 +39,7 @@ ConfirmNewGame = 已有存档时，开始新游戏需要再按一次确认。
 PauseArrows = 在暂停菜单中可以使用方向键和回车。
 ParkMouseCursor = 把鼠标光标移到按钮之外，避免它改变当前选项。
 PhoneArrowsAsList = 在手机上，上下方向键可在项目之间移动。
-MinigameExitDoubleBackspace = 在手机上退出小游戏需要再按一次。
+MinigameExitDoubleBackspace = 在手机上退出迷你游戏需要再按一次。
 
 # --- Walking ---
 DoorNamesFromStart = true：从一开始，门就以门后房间的名字命名。false：只有走过之后才显示房间名。
@@ -94,7 +94,7 @@ TurnRelevantFirst = 在回合制游戏中，先播报当前关键的数字。
 LinesCrossHint = 在线条谜题中，播报前往某点的直线路径是否畅通。
 DanceCueLead = 节奏游戏中提示音提前多少毫秒播放，范围 100 到 1500。
 NovelEnterNext = 在阅读游戏中，按回车可以前往下一句。false：只能用空格。
-ArcadeCtrlClick = true：在鼠标小游戏中，左 Ctrl 相当于点击（与游戏内一致）。false：可以用它让读屏软件静音。
+ArcadeCtrlClick = true：在鼠标操作的迷你游戏中，左 Ctrl 相当于点击（与游戏内一致）。false：可以用它让读屏软件静音。
 
 # --- Keys ---
 KeyHelp = 当前场景中可用的按键。本文件中的按键名称例如 PageUp、Comma、LeftBracket。值留空可关闭该按键。
