@@ -241,7 +241,7 @@ internal static class Location4Strings
         ["untr.Obviously, the one with the most snowballs wins!"] = "Obviously, the one with the most snowballs wins! (Oczywiście wygrywa ten, kto ma więcej śnieżek!)",
         ["untr.Come on, let's play two games."] = "Come on, let's play two games. (No dalej, zagrajmy dwie partie.)",
         ["untr.Wow, where are you going with that much?"] = "Wow, where are you going with that much? (Ojej, dokąd ci tyle?)",
-        ["untr.You're a born to be a penguin!"] = "You're a born to be a penguin! (Urodziłeś się, żeby być pingwinem!)",
+        ["untr.You're a born to be a penguin!"] = "You're a natural penguin! (Urodziłeś się, żeby być pingwinem!)",
         ["untr.Why don't we really let you out on the ice?"] = "Why don't we really let you out on the ice? (Może naprawdę wypuścimy cię na lód?)",
         ["untr.Oops! I have more snowballs."] = "Oops! I have more snowballs. (Ups! Mam więcej śnieżek.)",
         ["untr.Pf, you're too slow."] = "Pf, you're too slow. (Pff, jesteś za wolny.)",
