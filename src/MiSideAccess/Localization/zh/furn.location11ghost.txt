@@ -1,0 +1,48 @@
+# MiSide Access: built-in English texts, table "furn.location11ghost" (Scenes\Location11\Location11GhostFurniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+czarny.lozko.name = 床
+czarny.lozko.short = 床
+czarny.lozko.desc = 窗下的大双人床，沿着第一扇门左边的墙摆放；床头朝向床头柜。
+czarny.biurko.name = 带电脑的书桌
+czarny.biurko.short = 书桌
+czarny.biurko.desc = 在第二扇门旁的角落里，靠床那一侧：有一台屏幕碎裂的显示器、一个键盘和一盏灯。书桌前面有一把椅子。
+czarny.szafa.name = 衣柜
+czarny.szafa.short = 衣柜
+czarny.szafa.desc = 高大的双门衣柜，靠床对面的墙，在第二扇门旁的角落里。
+czarny.lustro.name = 落地镜
+czarny.lustro.short = 镜子
+czarny.lustro.desc = 高落地镜，靠有第二扇门的那面墙，在衣柜旁边。镜片碎了。
+czarny.toaletka.name = 带镜子的梳妆台
+czarny.toaletka.short = 梳妆台
+czarny.toaletka.desc = 靠有床的那面墙，在第一扇门旁；前面有一个凳子。镜子碎了。
+czarny.szafka_nocna.name = 床头柜
+czarny.szafka_nocna.short = 床头柜
+czarny.szafka_nocna.desc = 床边，在梳妆台那一侧。
+czarny.komoda.name = 时钟下的长斗柜
+czarny.komoda.short = 长斗柜
+czarny.komoda.desc = 矮而长，靠床对面的墙；上方挂着一个时钟。
+czarny.szafka_drzwi.name = 门边的窄柜
+czarny.szafka_drzwi.short = 窄柜
+czarny.szafka_drzwi.desc = 靠有第一扇门的那面墙，紧挨着门，有几个抽屉。
+czarny.szafka_rog.name = 转角柜
+czarny.szafka_rog.short = 转角柜
+czarny.szafka_rog.desc = 低矮的双门柜，靠有第二扇门的那面墙，在门旁边。上面有一盆盆栽和三个箱子。
+czarny.szafka_torby.name = 放着包的推车
+czarny.szafka_torby.short = 放着包的推车
+czarny.szafka_torby.desc = 靠床对面的墙，在衣柜和斗柜之间。
+czarny.stolik.name = 小圆桌
+czarny.stolik.short = 小圆桌
+czarny.stolik.desc = 在第一扇门旁的角落里，衣柜那一侧，紧挨着扶手椅。
+czarny.krzeslo.name = 带靠垫的扶手椅
+czarny.krzeslo.short = 扶手椅
+czarny.krzeslo.desc = 在第一扇门旁的角落里，紧挨着小圆桌。
+czarny.kosz.name = 梳妆台旁的篮子
+czarny.kosz.short = 篮子
+czarny.kosz.desc = 高高的篮子，在靠有第一扇门那面墙的地板上。

@@ -1,0 +1,4 @@
+name = 简体中文
+game = ChineseSimplified
+plural = en
+decimal = .

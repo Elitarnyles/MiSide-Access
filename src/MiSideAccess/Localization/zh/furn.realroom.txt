@@ -1,0 +1,76 @@
+# MiSide Access: built-in English texts, table "furn.realroom" (Scenes\RealRoom\RoomFurniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- pokoj ---
+pokoj.lozko.name = 床
+pokoj.lozko.short = 床
+pokoj.lozko.desc = 单人床，在门对面墙上的窗户下方。靠书桌一侧的床头里有一个小搁板：放着马克杯、眼镜、手表和药片包装。床下有箱子和衣服，床边的地板上放着瓶子和一个易拉罐。
+pokoj.biurko.name = 带电脑的书桌
+pokoj.biurko.short = 带电脑的书桌
+pokoj.biurko.desc = 在门对面的右角。上面有一台显示器、耳机、一盏灯、一个插着笔的马克杯、杂志和泡面杯。上方有一台空调。
+pokoj.krzeslo.name = 书桌椅
+pokoj.krzeslo.short = 椅子
+pokoj.krzeslo.desc = 一把转椅，从书桌边向后推到了房间中间。
+pokoj.polka_biurko.name = 书桌上方的架子
+pokoj.polka_biurko.short = 书桌上方的架子
+pokoj.polka_biurko.desc = 在书桌上方的墙上。上面放着书、一个地球仪、一张两人的带框照片、一个电子闹钟和一个活页夹。
+pokoj.tablica.name = 书桌上方的便条板
+pokoj.tablica.short = 便条板
+pokoj.tablica.desc = 在书桌上方的墙上，紧挨着架子。上面钉着便条、照片、图表和一张世界地图。
+pokoj.szafa.name = 衣柜
+pokoj.szafa.short = 衣柜
+pokoj.szafa.desc = 高大的衣柜，靠门墙，在入口右侧。顶部放着箱子。
+pokoj.komoda.name = 门边的斗柜
+pokoj.komoda.short = 门边的斗柜
+pokoj.komoda.desc = 紧挨着门，在右边。上面有一盏灯、一把梳子和几本杂志。上方有一面镜子，旁边有一个电灯开关，下面放着鞋子。
+pokoj.lustro.name = 斗柜上方的镜子
+pokoj.lustro.short = 镜子
+pokoj.lustro.desc = 长方形，在门墙上，斗柜上方。它映出房间和你。
+pokoj.regal.name = 放着录音机的架子
+pokoj.regal.short = 放着录音机的架子
+pokoj.regal.desc = 在靠门墙的角落里，紧挨着衣柜。架子上有一个录音机、一台游戏机、一个音箱、一架飞机模型、几个活页夹和一株仙人掌。
+pokoj.szafka_niska.name = 放着活页夹的矮柜
+pokoj.szafka_niska.short = 矮柜
+pokoj.szafka_niska.desc = 靠窗墙，在角落的架子旁。上面有一个插着枝条的花瓶和一排书，里面放着活页夹和光盘盒。更高处的搁板上有一幅带框的肖像。
+pokoj.wentylator.name = 落地扇
+pokoj.wentylator.short = 风扇
+pokoj.wentylator.desc = 在地板上，靠窗墙，紧挨着矮柜。
+pokoj.okno_bok.name = 右侧墙上的窗户
+pokoj.okno_bok.short = 右侧的窗户
+pokoj.okno_bok.desc = 带窗帘，在入口右侧的墙上。窗下有一个暖气片，窗台上放着箱子和一个瓶子。
+pokoj.okno_lozko.name = 床上方的窗户
+pokoj.okno_lozko.short = 床上方的窗户
+pokoj.okno_lozko.desc = 带窗帘，在门对面墙上，床的上方。
+pokoj.szafka_wysoka.name = 角落里的高柜
+pokoj.szafka_wysoka.short = 高柜
+pokoj.szafka_wysoka.desc = 在门对面的左角，紧挨着床。上面有一株植物、一个熨斗、一个包和衣服，上方有一幅小画。
+pokoj.taboret.name = 放着箱子的凳子
+pokoj.taboret.short = 凳子
+pokoj.taboret.desc = 床边，在高柜那一侧。上面立着一个箱子。
+pokoj.worek.name = 脏衣篓
+pokoj.worek.short = 脏衣篓
+pokoj.worek.desc = 靠入口左侧的墙，在房间最里面的一端。
+pokoj.zegar.name = 挂钟和日历
+pokoj.zegar.short = 时钟和日历
+pokoj.zegar.desc = 在入口左侧的墙上，靠房间最里面：一个方形时钟，下面是一本日历。
+pokoj.szafa_wneka.name = 墙里的窄衣柜
+pokoj.szafa_wneka.short = 墙里的衣柜
+pokoj.szafa_wneka.desc = 嵌入式，在入口左侧的墙里，位于房间中段。白色百叶门上，用衣架挂着一件卫衣。
+pokoj.ubrania.name = 门边衣帽架上的衣服
+pokoj.ubrania.short = 衣帽架上的衣服
+pokoj.ubrania.desc = 在入口左侧的墙上，靠近门：衣帽架上挂着一件外套、一条围巾和一把雨伞，它们上方搁着一个箱子。
+pokoj.karton.name = 地板上的箱子
+pokoj.karton.short = 箱子
+pokoj.karton.desc = 靠入口左侧的墙，在衣帽架上的衣服和墙里的衣柜之间。
+pokoj.kosz.name = 门边的垃圾桶
+pokoj.kosz.short = 垃圾桶
+pokoj.kosz.desc = 紧挨着门，在左边。周围的地板上有瓶子、一个泡面杯和揉皱的纸。
+pokoj.plecak.name = 地板上的背包
+pokoj.plecak.short = 背包
+pokoj.plecak.desc = 在斗柜和衣柜之间，靠门墙。

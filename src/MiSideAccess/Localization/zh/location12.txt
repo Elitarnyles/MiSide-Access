@@ -1,0 +1,136 @@
+# MiSide Access: built-in English texts, table "location12" (Scenes\Location12\Location12Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+room.korytarz = 走廊|走廊|走廊
+
+t.girl = 苍白的女孩
+t.girl_named = 苍白米塔
+
+d.girl = 一个非常苍白的女孩，留着浅棕色长发；刘海遮住了一只眼睛。脖子上戴着一圈黑色项圈，穿着带纽扣的浅色连衣裙，领口有一个黑色小蝴蝶结，裙摆附近有一道深色条纹。手指修长，涂着黑色指甲，赤着脚。
+
+a.sits_floor = 坐在客厅的沙发上
+a.door = 站在门口，面无表情地看着你
+a.chair = 坐在客厅的凳子上
+a.chair_knife = 在凳子旁，手里拿着刀
+a.chase = 拿着刀追你
+a.no_talk = 你现在不能和她说话。
+
+d.talk_icon = 她头顶上方悬浮着一个交谈图标：按回车打开提问选项。
+d.give = 回车把泰迪熊递给她。
+
+s.distorted = 她的字幕是扭曲的；模组会用正常拼写朗读。
+
+oi.teddy = 泰迪熊
+
+d.teddy = 卧室角落、镜子与衣柜之间缝隙里的地板上放着一只小泰迪熊。
+
+oi.exit_door = 正门（可选）
+
+d.exit_door = 客厅玄关处房子的正门，全是紫黑相间的棋盘格。
+
+oi.flash = U 盘（可选）
+
+d.flash = 可选：一个收集用 U 盘，和前面的场景一样。
+
+oi.cartridge = 卡带（可选）
+
+nr.chase_bed = 提示：还在卧室里，书桌旁：{0}。第三个问题之后追逐就会开始，它也会消失；请在提问前拿走。
+nr.chase_kitchen = 提示：还在厨房里：{0}。第三个问题之后追逐就会开始，它也会消失；请在提问前拿走。
+
+d.cartridge = 可选：一张收集用卡带，和前面的场景一样。
+
+oi.give = 把泰迪熊给她
+oi.talk = 交谈
+
+door.corridor_locked = 远处的那扇卧室门打不开。
+
+enter.chain = 木门就在你身后。夜晚，熟悉的房子里昏暗的那部分厨房；尽头处一盏灯在台面上方亮着。许多东西都盖着紫黑相间的棋盘格。
+enter.menu = 夜晚。你站在熟悉的房子里昏暗的厨房中，背对一扇木门；尽头处一盏灯在台面上方亮着。许多东西都盖着紫黑相间的棋盘格。
+enter.way = 客厅门在右侧墙的尽头。前进路线已在列表中。
+
+b.hide = 卧室门开了。游戏把你藏到沙发后面。
+b.cs_crawl = 一个穿浅色连衣裙的苍白女孩四肢着地从卧室里爬了出来。
+b.cs_sniff = 女孩从沙发后面探出头，就在你旁边，嗅着地板。
+b.cs_sit = 苍白的女孩在角落的扶手椅上坐下。
+b.cs_mita = 米塔走到她面前，俯身靠近她。
+b.cs_knife = 米塔手里拿着刀走向正门。
+b.cs_exit = 米塔环顾四周，然后离开了。
+b.cs_end = {0}苍白的女孩现在紧挨着你坐在沙发上，咬着牙。
+b.stands_door = {0}一扇门开了；苍白的女孩站在那里，面无表情地看着你。
+
+s.wait_turn = 游戏正在等你看向门。按 G 把视线转向那里。
+s.tp_wait = 游戏正在等你身后腾出空位：你的背正紧贴着{0}。前进路线会带你稍微往前，那里你身后有足够的空间。
+s.tp_wait_wall = 墙
+s.tp_wait_thing = 一些家具
+s.tp_wait_her = 游戏正在等你离开她：你离得太近了。前进路线会带你稍微往前，那里你身后有足够的空间。
+s.tp_wait_none = 游戏正在等你身后腾出空位。模组在厨房里没找到；从墙边走到厨房中间，面朝门。
+
+b.dark = 灯灭了。
+b.dark_bedroom = 灯灭了；黑暗降临。游戏把你移回厨房，面朝客厅门。
+b.light = 灯重新亮起。{0}苍白的女孩现在紧挨着你站着，头大得惊人。
+b.spiders_door = {0}尽头的门上趴着四只大蜘蛛，身体像骷髅头。
+b.teddy_taken = 你捡起了泰迪熊。
+
+s.frozen = 你不能动，只能环顾四周。游戏正在等你看向那个头；按 G 把视线转向那里。
+
+b.head = {0}一个巨大的头悬挂在你旁边；它的脖子从客厅门一直伸过整个房间。
+b.head_hides = 那个头缩回客厅门后，消失了。
+
+frozen.hold = 你不能动，只能环顾四周。按 G 把视线转向游戏等待你注视的地方。
+frozen.f1 = 你手里拿着泰迪熊，动弹不得；游戏正在等你注视。按 G 转动视线。
+frozen.g = 看向游戏希望你看的地方。
+
+b.give = 你把泰迪熊递过去。苍白的女孩用双手接过它。
+
+s.questions = 游戏正在等待提问：六个问题里你必须问三个，每回答一个，窗口就会回来。
+
+b.ape = 女孩把头左右猛烈甩动。
+b.spider = 一只大蜘蛛从她头后爬到墙上。
+b.picture = 蜘蛛消失在一幅画里，那幅画变成了棋盘格。
+b.knife = {0}女孩从泰迪熊里扯出一把刀。
+b.chase = {0}女孩站起来，拿着刀朝你走来。
+
+s.chase_auto = 自动领航正在带你穿过房子；按 Shift+Home 停止或恢复。
+s.chase_manual = 自动领航已关闭；按 Shift+Home 开启。
+
+b.tp1 = 她突然出现在远处的卧室门口。
+b.tp2 = 她突然出现在客厅里。
+b.tp3 = 她又出现在远处的卧室门口。
+b.tp_short = 她突然出现在别处。
+b.caught = 她抓住了你，用一把沾满血的刀刺向你。一片黑暗。你回到客厅，她又从凳子那里出发了。
+b.caught_px = 她抓住了你，用刀刺向你；刀上的血被打上了马赛克像素。一片黑暗。你回到客厅，她又从凳子那里出发了。
+b.caught_short = 她抓住了你。回到客厅；她又从凳子那里出发了。
+b.spiders_run = 蜘蛛从远处的卧室门口逃走了。
+b.kick = 门口的蜘蛛扑向你，把你推了回去。
+b.corridor = 一条又长又暗的走廊；尽头有一盏红灯。
+
+chase.hold_auto = 自动领航正在替你跑。按 Shift+Home 停止。
+chase.hold_manual = 不用自动领航追逐：你自己跑。按 Shift+Home 开启自动领航。
+chase.controls = 和平时一样，用方向键移动，按 Shift 奔跑；Shift+Home 开启或关闭自动领航。
+chase.f1 = 追逐。{0} 她在你身后 {1}。
+chase.f1_auto = 自动领航正在带路。
+chase.f1_manual = 自动领航已关闭。
+chase.auto_on = 自动领航已开启。
+chase.auto_off = 自动领航已停止。你自己跑。
+chase.pre = 追逐马上开始。自动领航会把你放到客厅的卧室门前，面朝她。
+
+way.arrived_door = 你到了门前。按 Shift+Enter 穿过去。
+way.arrived_wall = 你站在厨房里，看着尽头的墙。
+way.arrived_zone = 你到了。
+way.arrived_use = 你在她旁边。按 Shift+Enter，或在角色上按回车。
+way.arrived_teddy = 你到了泰迪熊旁。按 Shift+Enter 或回车拿起它。
+way.arrived_tp = 你身后现在有足够空间了；游戏应该会继续。
+way.wait_game = 游戏正在自动播完这一幕；你得等一下。
+way.wait_tp = 游戏正在等你身后腾出空位；模组还在寻找。
+way.wait_look = 游戏正在等你看向门口的身影。你现在正看着那里。
+way.wait_chase = 自动领航正在替你跑。
+
+b.exit_door = 你猛拉正门；它被扯了下来，飞走了。这里没有出口。
+
+pause.restart = 继续会回到这个场景的开头，也就是厨房。
+
+item.teddy = 泰迪熊

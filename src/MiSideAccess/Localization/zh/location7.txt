@@ -1,0 +1,345 @@
+# MiSide Access: built-in English texts, table "location7" (Scenes\Location7\Location7Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.sypialnia = 卧室
+room.sypialnia.gen = 卧室
+room.sypialnia.ins = 卧室
+room.lazienka = 卫生间
+room.lazienka.gen = 卫生间
+room.lazienka.ins = 卫生间
+room.salon = 客厅
+room.salon.gen = 客厅
+room.salon.ins = 客厅
+room.telewizor = 电视房
+room.telewizor.gen = 电视房
+room.telewizor.ins = 电视房
+room.korytarze = 走廊
+room.korytarze.gen = 走廊
+room.korytarze.ins = 走廊
+room.dlugi = 长走廊
+room.dlugi.gen = 长走廊
+room.dlugi.ins = 长走廊
+room.kartony = 箱子房
+room.kartony.gen = 箱子房
+room.kartony.ins = 箱子房
+room.waski = 窄走廊
+room.waski.gen = 窄走廊
+room.waski.ins = 窄走廊
+room.drabina = 梯子房
+room.drabina.gen = 梯子房
+room.drabina.ins = 梯子房
+room.hala = 带柱子的大厅
+room.hala.gen = 带柱子的大厅
+room.hala.ins = 带柱子的大厅
+
+# --- t ---
+t.person = 那个男人
+
+# --- a ---
+a.person_walks = 一瘸一拐地走着
+a.person_stops = 停下脚步看着你
+a.person_exit = 走出门去
+
+# --- d ---
+d.person = 一个穿着普通衣服的男人；他一条腿瘸了。
+
+# --- a ---
+a.no_talk = 你不能按键主动开始和他说话。
+
+# --- t ---
+t.tall = 高大的身影
+
+# --- d ---
+d.tall = 走廊远处一个非常高、被拉长的身影。
+
+# --- a ---
+a.tall_stands = 站在走廊远处
+
+# --- t ---
+t.small = 迷你米塔
+t.small_sit = 靠墙坐着的迷你米塔
+
+# --- a ---
+a.small_runs = 跑着
+a.small_stands = 站着
+a.small_sits = 靠墙坐着
+
+# --- d ---
+d.small_door = 带计数器的小门：{0}，{1}。
+
+# --- small ---
+small.nomarch = 模组不会带你走向这些目标；请用游戏的移动键自己走过去，按 Shift+End 会让你转向它们。
+small.nomarch_short = 自己走向迷你米塔。
+
+# --- herd ---
+herd.intro = 正在把迷你米塔们赶到小门那里。什么都不要按；Shift+Home 会停止自动领航并重新启动它。
+herd.left1 = 还有一个。
+herd.left2 = 还有两个。
+herd.left3 = 还有三个。
+herd.left4 = 还有四个。
+herd.leftn = 还有 {0} 个。
+herd.done = 三个进去了，够了。
+
+# --- way ---
+way.arrived_door = 你到了门前；按 Shift+Enter 穿过去。
+
+# --- nr ---
+nr.hall = 注意：在大厅里还没拿：{0}，在走廊往里几段的一个小箱子上。过了这扇门就没有可靠的返回大厅的路了；离开前先拿上。
+nr.ring = 注意：在房子的厨房里还没拿：{0}，在柜子上的小电视上。一旦你拿回戒指，就回不了厨房了。
+
+# --- oi ---
+oi.box = 柜子上的箱子
+oi.cartridge = 卡带
+oi.arcade = 街机
+
+# --- t ---
+t.window = 窗户
+
+# --- d ---
+d.window = 墙上的窗户，齐腰高的开口；前面是一丛落地灯。
+
+# --- t ---
+t.ladder = 梯子
+
+# --- d ---
+d.ladder = 靠墙的木梯；顶端天花板上有一个方形开口。
+
+# --- t ---
+t.further = 走廊的其余部分
+
+# --- d ---
+d.further = 窄走廊继续向前延伸。
+
+# --- t ---
+t.lift = 带计数器的小门
+
+# --- d ---
+d.lift = 靠近地板的墙上有一扇小金属门，墙纸破损；门上方有一个绿色计数器，{0}。
+
+# --- t ---
+t.stairs_down = 下楼楼梯
+
+# --- d ---
+d.stairs_down = 几级宽阔的台阶向下，通往大厅的下半部分。
+
+# --- t ---
+t.stairs_up = 上楼楼梯
+
+# --- d ---
+d.stairs_up = 几级宽阔的台阶向上，通往大厅的上半部分。
+
+# --- t ---
+t.door = 门
+
+# --- d ---
+d.door_fake = 墙上有一扇门。
+d.door_side = 侧走廊尽头的一扇门。
+d.door_back = 卧室墙上的一扇门。
+
+# --- f1 ---
+f1.herd = 房间里的迷你米塔：{0}；最近的：{1}，{2}。
+f1.herd_none = 视野里没有迷你米塔。
+f1.lift = 带计数器的小门：{0}，{1}；计数器 {2}。
+f1.hall = 带柱子的走廊延伸到看不见的远处：{0} 和 {1}。
+
+# --- counter ---
+counter = {0}，共 {1}
+
+# --- text ---
+text.small = 迷你米塔上方的文字
+
+# --- b ---
+b.window = 你从窗户爬了进去。
+b.box_fall = 箱子从柜子上掉下来；许多小迷你米塔从里面散落出来。
+b.lift_count = 小门上方的计数器：{0}。
+b.unlock = 小门旁边的门里传来一声锁响。
+b.person_pass = {0}一个男人一瘸一拐地从侧走廊经过。
+b.person_stops = 那个男人停下脚步转向你。
+b.person_goes = 那个男人继续走了。
+b.person_exit = 那个男人从侧走廊尽头的门出去了。
+b.ladder = 你爬上梯子，来到天花板的开口处。
+b.ladder_done = 你穿过开口，落到大厅的地板上。
+
+# --- room ---
+room.automat = 街机厅
+room.automat.gen = 街机厅
+room.automat.ins = 街机厅
+room.dsyp = 卧室
+room.dsyp.gen = 卧室
+room.dsyp.ins = 卧室
+room.dlaz = 卫生间
+room.dlaz.gen = 卫生间
+room.dlaz.ins = 卫生间
+room.dsalon = 客厅
+room.dsalon.gen = 客厅
+room.dsalon.ins = 客厅
+room.dkuch = 厨房
+room.dkuch.gen = 厨房
+room.dkuch.ins = 厨房
+
+# --- t ---
+t.door_room = 通往房间的门
+t.mita = 笼子里的米塔
+t.cap = 戴帽子的米塔
+
+# --- d ---
+d.mita = 就是之前坐在栏杆后面的那个米塔。
+d.cap = 戴着蓝色猫耳帽，戴着蓝色手套。
+
+# --- a ---
+a.mita_sits_table = 坐在梳妆台前
+a.mita_works = 坐在梳妆台前，在她面前的屏幕上移动明亮的圆圈
+a.mita_walks = 走着
+a.mita_stands = 站着
+a.cap_sits_bed = 坐在床边
+a.cap_follows = 跟着你
+a.cap_walks = 走着
+a.cap_stands = 站着
+a.no_talk_mita = 你现在不能和她说话。
+cap.greet_look = 你把目光转向她。
+cap.greet_lost = 游戏没有对目光作出反应。走近一点再试。
+cap.greet_far = 你离她太远了。走近一点再试。
+way.arrived_greet = 你在她旁边，朝她那边看。
+a.mita_to_door = 米塔正从你身边走过，朝门口去；等她走过你再开始走。
+
+# --- oi ---
+oi.ring = 戒指
+oi.door_exit = 通往客厅的门
+oi.ring_screen = 带圆圈的屏幕
+oi.armchair = 扶手椅
+oi.button = 红色按钮
+oi.dance = 跳舞毯
+oi.books = 书
+oi.photos = 照片
+oi.photo_cat = 有猫的照片
+oi.boards = 砧板
+oi.apples = 苹果
+oi.top_cupboard = 上柜
+oi.remote = 遥控器
+oi.front_door = 正门
+oi.flash = U 盘
+oi.chair = 桌子旁的椅子
+oi.guitar = 吉他
+
+# --- item ---
+item.ring = 你手指上的戒指
+item.console = 你手中的掌机
+
+# --- d ---
+d.door_closed = 侧墙上的门，离梳妆台几步远；关着。
+
+# --- t ---
+t.door_bedroom = 通往卧室的门
+
+# --- d ---
+d.door_bedroom = 侧墙上一扇开着的门，离梳妆台几步远；门后是卧室。
+
+# --- ring ---
+ring.progress = 屏幕上的圆圈：{0}。
+ring.q0 = 才刚开始
+ring.q1 = 填满四分之一
+ring.q2 = 填满一半
+ring.q3 = 填满四分之三
+ring.q4 = 快满了
+ring.full = 屏幕上的圆圈满了。
+
+# --- b ---
+b.room_enter = 在高大房间的最远处，米塔坐在梳妆台前。她抬起头朝你这边看。
+b.ring_show = 你伸出手；米塔用一根手指碰了碰你的戒指。
+b.ring_circles = 小小的绿色圆圈绕着戒指旋转。
+b.question_icon = 米塔头顶出现一个带问号的对话气泡。
+b.stands_door = 米塔站起来。{0}她走向门口。
+b.door_open = {0}在侧墙边，米塔打开门。门后是一间粉色卧室。
+b.cap_jumps = 戴帽子的米塔从床上跳起来。
+b.hands = {0}两个米塔牵起彼此的手。
+b.shoulders = {0}床边，米塔抓住戴帽子的米塔的肩膀。
+b.drop = {0}床边，米塔放开她并后退一步。
+b.cap_sits = {0}戴帽子的米塔又坐回床上。
+b.points_platform = 米塔指向放着机器的桌子旁的圆形平台，{0}。
+b.reach_hand = {0}床边，米塔向你伸出一只手。
+b.hand_hold = 米塔握住你的手。绿色光芒在你双手周围闪起。
+b.thinks = 米塔停下来思考。
+b.reach_ring = 米塔伸手去拿戒指。
+b.ring_given = 你把戒指交给米塔。
+b.ring_work = {0}在梳妆台前，米塔坐下。一块带圆圈的屏幕浮在她面前；她移动着上面的明亮圆圈。
+b.ring_done = {0}屏幕上的圆圈填满了。米塔手里拿着戒指站起来。
+b.ring_take = 米塔把戒指递给你。你把它戴到手指上。
+b.points_door = 米塔指向通往客厅的门，{0}。
+b.cap_waves = 戴帽子的米塔挥手向你道别。
+b.version = 戒指闪亮起来；上面的文字 V 1.75 变成了 V 1.3B。
+b.start_save = 卧室。米塔坐在梳妆台前，一块带圆圈的屏幕浮在她面前。{0}从床上起身。
+b.cap_follows = 戴帽子的米塔站起来跟着你。
+
+# --- mg ---
+mg.hammer_start = 戴帽子的米塔拿来一把锤子，指向放着红色按钮的桌子旁的椅子。
+mg.hammer_blocked = 戴帽子的米塔挡住厨房的出口，指着桌子旁的椅子。
+mg.dance_song = 电视屏幕上，歌曲：{0}。
+mg.dance_doors = 跳舞期间客厅的门保持关闭。
+mg.dance_rules = 跳舞毯：用游戏按键 A 和 D 选歌，E 确认。即使你不跳，歌曲也会自己结束；然后 Q 结束跳舞，E 再跳一次。跳舞结束前，客厅的门是关着的。
+mg.hammer_rules = 你坐到桌旁的椅子上之后才能离开厨房；按钮游戏几轮后会自动结束，即使你什么都不按。
+
+# --- hm ---
+hm.intro_manual = 按钮：只在高音时按 E。没有音就等着。帮助：连按两次 Shift+Enter。
+hm.intro_auto = 按钮：模组来玩。
+hm.hold = 你正坐在按钮前。
+hm.controls_manual = E 按下按钮。高音是绿色图标：立刻按。没有音，不要按。低音：太早了。F1 会说爱心数量。连按两次 Shift+Enter：模组来玩。
+hm.controls_auto = 模组来玩：绿色图标出现时它就按。Shift+Home 停止和继续。F1 会说爱心数量。
+hm.hearts = 爱心：你 {0}，戴帽子的米塔 {1}。
+hm.early_hearts = 太早了。爱心：你 {0}，戴帽子的米塔 {1}。
+hm.win = 你赢了：戴帽子的米塔没有爱心了。
+hm.controls_never = E 按下按钮。高音是绿色图标：立刻按。没有音，不要按。低音：太早了。F1 会说爱心数量。
+hm.lose = 你输了：没有爱心了。如果游戏不让你再玩，请读取第 6 章。连按两次 Shift+Enter 把游戏交给模组。
+hm.lose_never = 你输了：没有爱心了。如果游戏不让你再玩，请读取第 6 章。
+hm.ask = 再按一次 Shift+Enter，模组就替你玩。
+hm.auto_on = 模组来玩。
+hm.auto_off = 你来玩：高音时按 E。
+hm.auto_never = 按钮自动领航在设置 HammerAutoPlay 中已关闭。
+
+# --- dn ---
+dn.intro_manual = 每个球都有提示音：左 A，中 S，右 D。提示音后立刻按。帮助：连按两次 Shift+Enter。
+dn.intro_never = 每个球都有提示音：左 A，中 S，右 D。提示音后立刻按。
+dn.controls_never = A、S、D 分别是左、中、右。提示音会报出你的球：左边低音 A，中间 S，右边高音 D。提示音后立刻按。击中：一声咔嗒；错过球：一声沉闷的响声。设置 DanceCueLead 会改变提示音提前多少。F1 会说分数。
+dn.timing_early = 你平均提前了 {0} 毫秒；DanceCueLead 设为 {1} 会合适。
+dn.timing_late = 你平均晚了 {0} 毫秒；DanceCueLead 设为 {1} 会合适。
+dn.timing_ok = 你平均正好击中判定窗口中间。
+dn.intro_auto = 跳舞毯：模组来跳。
+dn.hold = 你正站在跳舞毯上。
+dn.controls_manual = A、S、D 分别是左、中、右。提示音会报出你的球：左边低音 A，中间 S，右边高音 D。提示音后立刻按。击中：一声咔嗒；错过球：一声沉闷的响声。设置 DanceCueLead 会改变提示音提前多少。F1 会说分数。连按两次 Shift+Enter：模组来跳。
+dn.controls_auto = 模组会跳这首歌和接下来的歌。轮到你时，你自己按回车踏上跳舞毯。歌曲和重跳由你自己选。Shift+Home 停止和继续。F1 会说分数。
+dn.mita_score = 戴帽子的米塔：{0}。轮到你了：在跳舞毯上按回车。
+dn.result = 你 {0}，戴帽子的米塔 {1}。击中：{2}，共 {3}。
+dn.score_now = 你 {0}，戴帽子的米塔 {1}。
+dn.ask = 再按一次 Shift+Enter，模组就替你跳。
+dn.auto_on = 模组会跳这首歌和接下来的歌。
+dn.auto_off = 现在轮到你跳。
+dn.auto_never = 跳舞自动领航在设置 DanceAutoPlay 中已关闭。
+
+# --- rc ---
+rc.enter = 一台赛车街机。你坐到屏幕前；游戏正在加载。Esc 打开这台游戏机的菜单，模组会读出菜单项；W 和 S 或方向键移动选择，E 选择。退出项会结束游戏。
+rc.start = 比赛。自动领航会来开车：吃金币、超车、用氮气。按回车开始。Shift+Home 停止自动领航；之后用方向键或 W、S、A、D 和 Shift 操作。
+rc.start_manual = 比赛。你来开：方向键或 W、S、A、D，Shift 是氮气。按回车开始。Shift+Home 启动自动领航。
+rc.go = 自动领航正在开车。
+rc.finish = 到达终点：第 {0} 名，金币 {1}/10。
+rc.boss = 战斗。自动领航会躲避攻击并撞击飞行机器人。
+rc.boss_manual = 战斗。躲避攻击并撞击飞行机器人；机器人在路上时 Shift 是氮气。Shift+Home 启动自动领航。
+rc.crash = 车辆损毁，战斗重新开始。
+rc.win = 首领被击败了。
+rc.auto_off = 赛车自动领航已停止。你在驾驶：方向键或 W、S、A、D，Shift 是氮气。
+rc.auto_on = 赛车自动领航正在驾驶。
+rc.f1_race = 比赛：第 {0} 名，金币 {1}/10。{2}
+rc.f1_boss = 战斗：首领还剩 {0}/3。{1}
+rc.f1_wait = 比赛开始画面。{0}
+rc.state_auto = 自动领航驾驶。
+rc.state_manual = 你在驾驶。
+rc.hold = 你正在街机上玩赛车。
+rc.controls_manual = 你在驾驶：方向键或 W、S、A、D，Shift 是氮气。Shift+Home 启动自动领航。Esc 打开游戏菜单。F1 会说名次和金币或战斗状态。
+rc.controls = 自动领航驾驶。Shift+Home 停止和继续；之后方向键或 W、S、A、D，Shift 是氮气。Esc 打开游戏菜单。F1 会说名次和金币或战斗状态。
+rc.remind = 街机只在你和米塔交谈中选择一个话题之前可用。
+
+# --- t ---
+t.door_to = "通往 "

@@ -1,0 +1,122 @@
+# MiSide Access: built-in English texts, table "furn.location6" (Scenes\Location6\Location6Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- dol ---
+dol.klatka.name = 笼子
+dol.klatka.short = 笼子
+dol.klatka.desc = 楼梯下的金属栅栏杆笼子；它那扇挂着挂锁的小门在地下室一侧。
+
+# --- schody ---
+schody.schody.name = 楼梯
+schody.schody.short = 楼梯
+schody.schody.desc = 陡峭的木楼梯，位于地下室和顶端的门之间。
+
+# --- dol ---
+dol.stelaz.name = 带搁板的高架子
+dol.stelaz.short = 架子
+dol.stelaz.desc = 靠墙的金属高架子，带搁板。
+dol.kanapa.name = 转角沙发
+dol.kanapa.short = 沙发
+dol.kanapa.desc = 蓝绿色的转角沙发，老旧磨损，靠墙。
+dol.kociol.name = 锅炉
+dol.kociol.short = 锅炉
+dol.kociol.desc = 白色的供暖锅炉；正面有一个带绿色显示屏的灰色盒子。
+dol.sejf.name = 保险箱
+dol.sejf.short = 保险箱
+dol.sejf.desc = 嵌在墙里的保险箱，带有按键面板和一个小显示屏。
+dol.automat.name = 街机
+dol.automat.short = 街机
+dol.automat.desc = 一台带屏幕和按钮的旧街机。
+dol.stolik.name = 小圆桌
+dol.stolik.short = 小桌子
+dol.stolik.desc = 上面有罐头、一个木箱和电池；旁边有一把椅子。
+dol.krzeslo.name = 椅子
+dol.krzeslo.short = 椅子
+dol.krzeslo.desc = 小圆桌旁的一把普通椅子。
+dol.siedzisko.name = 座位
+dol.siedzisko.short = 座位
+dol.siedzisko.desc = 低矮柔软的座位，没有靠背。
+dol.konsole.name = 游戏机
+dol.konsole.short = 游戏机
+dol.konsole.desc = 沙发旁的一个箱子上放着几台游戏机和卡带。
+dol.kacik_kamera.name = 三脚架上的摄像机
+dol.kacik_kamera.short = 摄像机
+dol.kacik_kamera.desc = 角落里有一台架在三脚架上的摄像机、摄影灯和窗帘。
+dol.taboret.name = 凳子
+dol.taboret.short = 凳子
+dol.taboret.desc = 摄像机角落里的一个凳子。
+dol.regal_schody.name = 楼梯旁的架子
+dol.regal_schody.short = 楼梯旁的架子
+dol.regal_schody.desc = 塞满木箱、箱子、罐子和罐头的架子。
+dol.regal_monitor.name = 放着旧显示器的架子
+dol.regal_monitor.short = 放显示器的架子
+dol.regal_monitor.desc = 放有箱子和篮子的架子；其中一层上有一台旧显示器。
+dol.regal_narzedzia.name = 放着工具的架子
+dol.regal_narzedzia.short = 放着工具的架子
+dol.regal_narzedzia.desc = 角落里的架子；有工具箱、罐子和箱子。
+dol.regal_metal.name = 金属架子
+dol.regal_metal.short = 金属架子
+dol.regal_metal.desc = 敞开的金属架子，放着罐头；旁边的地板上有一台旧显示器。
+dol.regal_kat.name = 角落里的架子
+dol.regal_kat.short = 角落里的架子
+dol.regal_kat.desc = 地下室角落里高高的架子；顶层搁板上躺着一具骸骨。旁边有一个插着拖把的水桶、一把铲子和蜘蛛网。
+dol.polki.name = 墙上架子
+dol.polki.short = 架子
+dol.polki.desc = 墙上的架子；上面挂着一把电锯。
+dol.kartony_klatka.name = 笼子旁的箱子
+dol.kartony_klatka.short = 笼子旁的箱子
+dol.kartony_klatka.desc = 笼子旁的两个箱子。
+dol.kartony.name = 一堆箱子
+dol.kartony.short = 一堆箱子
+dol.kartony.desc = 一个叠一个堆起来的箱子。
+dol.skrzynie.name = 木箱
+dol.skrzynie.short = 木箱
+dol.skrzynie.desc = 两个木箱，一个叠在另一个上面。
+dol.skrzynka_schody.name = 楼梯下的木箱
+dol.skrzynka_schody.short = 木箱
+dol.skrzynka_schody.desc = 楼梯下的一个小木箱。
+dol.beczka.name = 桶
+dol.beczka.short = 桶
+dol.beczka.desc = 一个蓝色金属桶。
+dol.kanister_kociol.name = 锅炉旁的油桶
+dol.kanister_kociol.short = 油桶
+dol.kanister_kociol.desc = 锅炉旁地板上的一个油桶。
+dol.kanister_gasnica.name = 灭火器旁的油桶
+dol.kanister_gasnica.short = 油桶
+dol.kanister_gasnica.desc = 地板上的一个油桶；旁边有衣服。
+dol.gasnica.name = 灭火器
+dol.gasnica.short = 灭火器
+dol.gasnica.desc = 靠墙的红色灭火器。
+dol.drabina.name = 折梯
+dol.drabina.short = 折梯
+dol.drabina.desc = 靠墙的折梯。
+dol.lopata.name = 铲子
+dol.lopata.short = 铲子
+dol.lopata.desc = 靠在楼梯上的铲子。
+dol.worek_schody.name = 楼梯旁的垃圾袋
+dol.worek_schody.short = 垃圾袋
+dol.worek_schody.desc = 一个黑色垃圾袋。
+dol.worek_kanapa.name = 沙发旁的垃圾袋
+dol.worek_kanapa.short = 垃圾袋
+dol.worek_kanapa.desc = 一个黑色垃圾袋。
+dol.skrzynka_kociol.name = 锅炉旁的配电箱
+dol.skrzynka_kociol.short = 配电箱
+dol.skrzynka_kociol.desc = 墙上的配电箱，带着线缆。
+dol.skrzynka_kamera.name = 摄像机角落旁的配电箱
+dol.skrzynka_kamera.short = 配电箱
+dol.skrzynka_kamera.desc = 墙上的配电箱。
+dol.skrzynka_gasnica.name = 灭火器旁的配电箱
+dol.skrzynka_gasnica.short = 配电箱
+dol.skrzynka_gasnica.desc = 墙上的配电箱。
+dol.rury.name = 天花板下的管道
+dol.rury.short = 管道
+dol.rury.desc = 粗管道在天花板下方延伸。
+dol.wentylacja.name = 带风扇的通风口
+dol.wentylacja.short = 通风口
+dol.wentylacja.desc = 墙上的通风口；后面有一个风扇在转。

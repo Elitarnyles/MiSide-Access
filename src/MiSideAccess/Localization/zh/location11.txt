@@ -1,0 +1,505 @@
+# MiSide Access: built-in English texts, table "location11" (Scenes\Location11\Location11Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+room.korytarz13 = 走廊
+room.korytarz13.gen = 走廊
+room.korytarz13.ins = 走廊
+room.labirynt = 迷宫
+room.labirynt.gen = 迷宫
+room.labirynt.ins = 迷宫
+room.pierscien = 环形走廊
+room.pierscien.gen = 环形走廊
+room.pierscien.ins = 环形走廊
+room.schody = 下楼楼梯
+room.schody.gen = 下楼楼梯
+room.schody.ins = 下楼楼梯
+room.hala = 被水淹没的大厅
+room.hala.gen = 被水淹没的大厅
+room.hala.ins = 被水淹没的大厅
+room.galeria = 大厅上方的回廊
+room.galeria.gen = 大厅上方的回廊
+room.galeria.ins = 大厅上方的回廊
+room.sluza = 双门之间的通道
+room.sluza.gen = 双门之间的通道
+room.sluza.ins = 双门之间的通道
+room.miasto = 圆形竖井
+room.miasto.gen = 圆形竖井
+room.miasto.ins = 圆形竖井
+room.wyjscie6 = 带铁门的小入口
+room.wyjscie6.gen = 带铁门的小入口
+room.wyjscie6.ins = 带铁门的小入口
+room.dalej = 下一段区域
+room.dalej.gen = 下一段区域
+room.dalej.ins = 下一段区域
+
+b.start = 一条铺满瓷砖的走廊，几乎完全黑暗。微弱的灯光从拐角处照过来。
+b.maze = 一个由蓝色瓷砖隔板组成的迷宫，像一座大澡堂。一盏灯沿着天花板滑行，停在你站立位置的上方。
+b.ring = 一条环形的短走廊，围绕着带栏杆的竖井。竖井上下都是相同的楼层。
+b.stairs = 台阶向下通向水边。
+b.hall = 你面前是一个昏暗、被水淹没的大厅，有一排排粗大的拱门；尽头处亮着温暖的光。
+b.hall_f1 = 一个昏暗、被水淹没的大厅，有一排排粗大的拱门；尽头处亮着温暖的光。
+b.bodies = 梯子周围站着不动的假人。之前追你的那些在它们旁边咔的一声僵住了。
+b.gallery = 一个圆形的瓷砖回廊，中间有栏杆。正前方是一扇门。
+b.city = 一个巨大而昏暗的瓷砖竖井。右侧，一条边缘破败的窄窄壁架沿着墙壁在深渊上方延伸。
+b.exit6 = 你面前是一扇巨大的铁门。
+
+g.start_on = 追逐。你身后几米处出现了一个假人。它只在你没看它时移动，你看着它时就站着不动，而且只有靠近时才会杀死你。自动领航正在带路：它会行走并盯住假人。什么都别按；按 Shift+Home 停止自动领航。
+g.start_off = 追逐。你身后几米处出现了一个假人。它只在你没看它时移动，你看着它时就站着不动，而且只有靠近时才会杀死你。设置里关闭了逃脱自动领航；按 Shift+Home 开启，按 Shift+Enter 跟随前进路线，F4 说出哪些假人在移动。
+g.wake_on = 昏暗、被水淹没的大厅，有一排排粗大的拱门；快速的假人已经开始移动。自动领航沿着墙壁带路，并让它们全都保持在视野里。
+g.wake_off = 昏暗、被水淹没的大厅，有一排排粗大的拱门；快速的假人已经开始移动。自动领航已停止；按 Shift+Home 恢复，F4 说出哪些假人在移动。
+g.fail = 一个假人抓住了你。游戏把你带回检查点；自动领航会自己启动。
+g.fail_off = 一个假人抓住了你。游戏把你带回检查点。
+g.finish = 梯子。你爬上去；追逐在这里结束。
+g.flash_hold = 路径终点。自动领航停在梯子旁的圆圈里，假人们在那里会彻底停下；它们在这里抓不到你。梯子上方某个假人的手里有一个收集用 U 盘：不管列表选中了什么，按回车或 G 都能拿走它，然后自动领航会自己爬上梯子。按 Shift+Home：不拿 U 盘直接爬梯子。
+g.flash_go = 自动领航走向梯子。
+g.flash_skip = 不拿 U 盘：自动领航走向梯子。
+g.flash_unsafe = 在这里等不安全：自动领航不拿 U 盘直接走向梯子。下次加载章节时会再回来。
+
+nr.ladder = 提示：还在梯子上方某个假人的手里：{0}。一旦爬上梯子，就回不了大厅了。该物品已在列表上选中；从这里按 G 拿走它。
+nr.wardrobe = 提示：还在这间卧室角落的架子上：{0}。一旦从衣柜离开，就回不了卧室了。
+
+oi.ladder = 梯子
+
+d.ladder = 通往大厅上方回廊的金属梯子。
+
+oi.iron_door = 铁门
+
+d.iron_door = 巨大的铁门。
+
+oi.flash = U 盘（可选）
+
+room.mgla = 迷雾
+room.mgla.gen = 迷雾
+room.mgla.ins = 迷雾
+room.dom = 迷雾中的房子
+room.dom.gen = 迷雾中的房子
+room.dom.ins = 迷雾中的房子
+room.pietro = 上层
+room.pietro.gen = 上层
+room.pietro.ins = 上层
+room.most = 桥
+room.most.gen = 桥
+room.most.ins = 桥
+room.tunel = 隧道
+room.tunel.gen = 隧道
+room.tunel.ins = 隧道
+room.stacja = 缆车站
+room.stacja.gen = 缆车站
+room.stacja.ins = 缆车站
+room.wagon = 缆车
+room.wagon.gen = 缆车
+room.wagon.ins = 缆车
+room.trasa = 缆车线路
+room.trasa.gen = 缆车线路
+room.trasa.ins = 缆车线路
+room.peron = 终点站
+room.peron.gen = 终点站
+room.peron.ins = 终点站
+room.obraz = 画作房间
+room.obraz.gen = 画作房间
+room.obraz.ins = 画作房间
+room.czarny = 粉色卧室
+room.czarny.gen = 粉色卧室
+room.czarny.ins = 粉色卧室
+room.pokoj9b = 带门的房间
+room.pokoj9b.gen = 带门的房间
+room.pokoj9b.ins = 带门的房间
+
+b.fog = 门后，金属栈道高高悬挂在浓雾中。远处有一个巨大的球体在发光，右边立着一栋两层楼的房子。
+b.house = 栈道上，高高的门框里有两扇关着的电动门。房子旁有一个带圆形屏幕和开关的终端。
+b.upper = 楼梯旁的一扇圆窗后面，一个光头假人在四处张望。然后是一条长长的阳台，尽头有第二个终端和一个开关。
+b.door1 = 第一扇电动门打开了。
+b.door2 = 第二扇电动门打开了。
+b.fridge = 一台冰箱就在你面前砸了下来。
+b.plane = {0}迷雾中，一个巨大的轮廓掠过。米塔已经不在房子旁边了。
+b.bridge = 栈道通向金属板组成的巨大墙壁上的一个入口。入口旁，两扇窗户悬在空中。
+b.bridge2 = 你面前是一座横跨虚空的吊桥；家具在风中飞舞。
+b.station = 一条圆形的隧道，排列着一排排黄色的灯；尽头有紫色光芒。
+b.station2 = 迷雾散去，天色变暗；站台边缘发出黄光。
+b.lift_arrive = 一辆红色缆车停下。迷你米塔下了车，沿着你来的路往回走。
+b.wagon = 缆车里面；前方有一门带座位的炮。
+b.button = 炮旁一盏启动按钮亮起。
+b.ride = 车厢开动；你在炮前坐下。
+b.lift_end = 缆车停下并打开车门。
+b.platform = 一个由歪斜石板搭成的昏暗站台。上面立着一台街机；再往前墙上有个洞，洞后面是一个粉色的房间。
+b.picture_room = 一个空荡荡的粉色房间。正前方挂着一幅小而明亮的画：一个黑色的身影蜷缩在床上。
+b.look_wait = 你凑近看那幅画。保持不动一会儿。
+b.shift = 那幅画占满了你的整个视野，黑暗降临。然后它又挂在你面前，但你身后出现了一扇门。
+
+g.talk_guard = 米塔还在和你说话；走开会结束对话。再按一次同一个键即可继续走。
+
+way.arrived_door = 你到了门前；按 Shift+Enter 穿过去。
+way.arrived_wagon_door = 你到了缆车门旁；按 Shift+Enter 下车到站台上。
+way.arrived_terminal = 你到了终端旁；按 Shift+Enter 开始解谜。
+way.arrived_switch = 你到了开关旁；按 Shift+Enter 扳动它。
+way.arrived_button = 你到了启动按钮旁；按 Shift+Enter 按下它。
+way.arrived_iron = 你到了铁门旁；按 Shift+Enter 打开它。
+way.stage = 一个阶段完成；按 Shift+Home 继续。
+way.wait_door = 电动门还在打开；前进路线马上回来。
+way.wait_lift = 缆车还在路上；它停下后前进路线会带你过去。
+way.wait_lift_door = 缆车门正在打开；前进路线马上回来。
+way.wait_radio = 收音机里的声音还在说话；说完后启动按钮会亮起。
+way.wait_lift_end = 缆车还在移动；它停下后前进路线会回来。
+
+t.radio = 收音机里的声音
+t.mita_roof = 米塔
+t.mini = 迷你米塔
+
+d.mita_roof = 米塔站在房子的上层栈道上，倚着栏杆俯身往下看。
+
+a.mita_roof = 更高处，栏杆后面
+
+d.mini = 迷你米塔，一个小小的身影，沿着你来的路往回走。
+d.figure = 没有眼窝的光头假人；它会追你，只在你没看它时移动。
+
+oi.terminal = 带屏幕的终端
+
+d.terminal = 带圆形屏幕的终端；屏幕上是一个线条谜题。回车开始。
+
+oi.switch = 开关
+
+d.switch = 栈道上的大拉杆，在终端旁。
+
+oi.lift_button = 启动按钮
+
+d.lift_button = 炮旁的按钮；它启动这趟车程。
+
+oi.arcade = 街机（可选）
+
+d.arcade = 屏幕暗淡的街机。可选游戏；前进路线不依赖它。回车开始游戏。
+d.arcade_gone = 这台机器只在这里；你继续前进后它就会消失。
+
+arc.shooter_enter = 街机里有一个第一人称射击游戏，场景是熔岩上方的竞技场，共有三波敌人。你拉一下侧面的红色小拉杆；屏幕亮起，游戏开始加载。开场结束后，按回车开始这一轮，模组的自动领航会替你玩。Esc 打开这个游戏的菜单：W 和 S 或方向键更改选项，E 选择，退出项结束游戏。
+arc.shooter_enter_manual = 街机里有一个第一人称射击游戏，场景是熔岩上方的竞技场，共有三波敌人；你用鼠标瞄准。设置里关闭了模组的自动领航。开场结束后，按回车或任意游戏按键开始这一轮；模组的按键和左 Ctrl 不会启动它。Esc 打开这个游戏的菜单：W 和 S 或方向键更改选项，E 选择，退出项结束游戏。
+arc.exit = 街机屏幕暗了下来。你把手从按钮上移开。
+
+sh.start = 射击游戏。自动领航替你玩：它会转动视角对准敌人并射击。按回车开始。按 Shift+Home 停止自动领航。
+sh.start_manual = 射击游戏。你自己玩：鼠标转动视角，鼠标左键射击，W、S、A、D 行走，空格跳跃。按回车开始。按 Shift+Home 启动自动领航。
+sh.go = 自动领航正在玩。
+sh.death = 你的角色倒下了；同一波敌人重新开始。
+sh.win_clean = 你一次都没被打中就赢了。
+sh.win = 你赢了，受击次数：{0}。
+sh.result = 结算画面。按回车结束游戏。
+sh.auto_off = 射击游戏自动领航已停止。现在由你玩，使用鼠标和游戏按键。
+sh.auto_on = 射击游戏自动领航正在玩。
+sh.f1 = 第 {0} 波，共 3 波：还剩 {1} 个敌人，共 {2} 个，受击 {3} 次。{4}
+sh.f1_wait = 射击游戏开场画面；按回车开始这一轮。{0}
+sh.f1_result = 射击游戏结算画面；按回车结束游戏。
+sh.state_auto = 自动领航正在玩。
+sh.state_manual = 你在玩。
+sh.hold = 你正在玩街机射击游戏。
+sh.controls = 自动领航转动视角并射击。按 Shift+Home 停止或恢复；停止时，你用鼠标和游戏按键玩。左 Ctrl 不会射击。Esc 打开游戏菜单。F1 说出波次、敌人和受击次数。
+sh.controls_manual = 你自己玩：鼠标转动视角，鼠标左键射击，W、S、A、D 行走，空格跳跃。左 Ctrl 不会射击。按 Shift+Home 启动自动领航。Esc 打开游戏菜单。F1 说出波次、敌人和受击次数。
+sh.remind = 站台上的街机只在你继续前进前有效，而且你的存档还缺少它游戏里的成就。
+sh.guard = 前进路线会经过街机，之后它就会消失。在 8 秒内再按一次即可前进。
+sh.start_retry = 被击中后自动领航会自己重新开始；最多八次尝试。
+sh.hit_retry = 被击中了。这次尝试已经拿不到无伤成就了；自动领航会重新开始。
+sh.hit_keep = 被击中了。这次尝试已经拿不到无伤成就了；自动领航会继续玩到普通胜利。胜利后街机就会消失，要无伤通关需要重新加载章节。想保住街机，现在就离开：Esc，退出。
+sh.hit_giveup = 最后一次，也就是第八次尝试中被击中了。自动领航离开游戏，街机留在站台上；对它按回车可以重新开始。
+sh.hit_manual = 被击中了。这次尝试已经拿不到无伤成就了。想重新开始：Esc，退出，然后在街机上按回车。
+sh.retry_enter = 第 {0} 次尝试，共 {1} 次；游戏正在加载。
+sh.retry_stuck = 重试卡在了这一步：{0}。请自己走到街机旁：在列表上对它按回车。
+sh.f1_attempt = 第 {0} 次尝试，共 {1} 次。
+sh.step_exit = 正在离开游戏
+sh.step_stand = 正在从机器旁走开
+sh.step_load = 正在加载游戏
+sh.step_start = 正在开始这一轮
+
+oi.prayer = 键盘和屏幕（可选）
+
+d.prayer = 大屏幕前的键盘；可选。游戏可能会在这里要求你在游戏外的浏览器中打开一个页面；模组绝不会确认它。
+
+t.prayer_zone = 阳台上带键盘的角落（可选）
+
+d.prayer_zone = 只有你站在那里时游戏才会点亮键盘和屏幕。按 Shift+Home 会带你过去。
+
+b.prayer_zone = 阳台上有一个带键盘的可选角落；它在列表上。
+b.prayer_room = 键盘和屏幕亮了起来；键盘在列表上。在键盘上按回车会让你坐下来打字。
+b.prayer_sit = 你坐在键盘前。每按一个键会输入一段现成文本的下一个字母；按满三十三次后游戏会自己提交输入内容。按 Q 起身。
+
+pr.typed = 已提交输入：{0}。
+pr.frame = 屏幕询问是否要在游戏外的浏览器中打开页面。左右方向键更改选择，E 或空格确认并让你从键盘前起身。
+pr.sel_open = 已选：打开页面。
+pr.sel_no = 已选：不打开。
+pr.guard = 这次按 E 会在游戏外的浏览器中打开页面。如果你真的想这样做，在这句话之后两秒内再按一次 E；按方向键可以选择“不打开”。
+
+ln.hold = 线条谜题：方向键在棋盘上移动，Page Up 和 Page Down 在点之间跳转，回车画线，退格撤销一段，Shift+Enter 启动自动领航。
+ln.controls = 按住按钮拖出一条线，穿过所有点，总是从点 1 开始；线不能穿过障碍或自身。棋盘是 {0} 乘 {0} 格的网格：列从左数，行从上数。方向键：逐格移动；Shift+方向键：朝那个方向最近的点的位置。Page Up 和 Page Down：上一个和下一个点。Home：你所在的格子。End：整个棋盘。在点上按回车：第一次会从点 1 开始画线，之后会像移动鼠标一样直接画线到那个点。退格：撤销最后一段。Shift+退格：清除整条线。连续按两次 Shift+Enter：自动领航解开这一关。F4：线的状态。
+ln.level = 第 {0} 关，共 {1} 关。点数：{2}。线从点 1 开始，必须穿过所有点，不能穿过障碍或自身。棋盘为 {3} 乘 {3} 格：方向键在格子上移动，回车画线，退格撤销一段，Shift+Enter 启动自动领航。
+ln.hold_noauto = 线条谜题：方向键在棋盘上移动，Page Up 和 Page Down 在点之间跳转，回车画线，退格撤销一段。
+ln.controls_noauto = 按住按钮拖出一条线，穿过所有点，总是从点 1 开始；线不能穿过障碍或自身。棋盘是 {0} 乘 {0} 格的网格：列从左数，行从上数。方向键：逐格移动；Shift+方向键：朝那个方向最近的点的位置。Page Up 和 Page Down：上一个和下一个点。Home：你所在的格子。End：整个棋盘。在点上按回车：第一次会从点 1 开始画线，之后会像移动鼠标一样直接画线到那个点。退格：撤销最后一段。Shift+退格：清除整条线。F4：线的状态。自动领航已在设置 LinesAutoSolve 中关闭。
+ln.level_noauto = 第 {0} 关，共 {1} 关。点数：{2}。线从点 1 开始，必须穿过所有点，不能穿过障碍或自身。棋盘为 {3} 乘 {3} 格：方向键在格子上移动，回车画线，退格撤销一段。
+ln.resumed = 第 {0} 关，共 {1} 关。你的线还在：{2}；它终止于点 {3}。{4}
+ln.resumed_off = 第 {0} 关，共 {1} 关，{2} 个点。还没有线；按回车从点 1 开始。
+ln.level_next = 第 {0} 关，共 {1} 关。点数：{2}。
+ln.level_auto = 第 {0} 关，共 {1} 关，{2} 个点。自动领航正在解开。
+ln.level_done = 第 {0} 关完成。
+ln.all_done = 第 {0} 关完成。这个终端上的谜题已解开。
+ln.no_blocks = 没有障碍。
+ln.blocks = 障碍，共 {0} 个：{1}。
+ln.o_v = 垂直
+ln.o_h = 水平
+ln.o_d = 斜向
+ln.o_d_down = 从左上到右下斜向
+ln.o_d_up = 从左下到右上斜向
+ln.b_col = {0}在第 {1} 列，{2}
+ln.b_row = {0}在第 {1} 行，{2}
+ln.b_diag = {0}，从第 {1} 列第 {2} 行到第 {3} 列第 {4} 行
+ln.rows1 = 在第 {0} 行
+ln.rows2 = 在第 {0} 行和第 {1} 行
+ln.rowsN = 在第 {0} 行到第 {1} 行
+ln.cols1 = 在第 {0} 列
+ln.cols2 = 在第 {0} 列和第 {1} 列
+ln.colsN = 在第 {0} 列到第 {1} 列
+ln.cell = 第 {0} 列，第 {1} 行。
+ln.c_empty = 空的。
+ln.c_block = 障碍，{0}。
+ln.c_blocks = 障碍。
+ln.c_line = 你的线。
+ln.c_also_block = 这个格子上也有障碍。
+ln.edge = 棋盘边缘。
+ln.no_point_row = 这一行那个方向没有更多点了。
+ln.no_point_col = 这一列那个方向没有更多点了。
+ln.p = 点 {0}
+ln.p_start = ，起点
+ln.p_end = ，线的终点
+ln.p_in = ，已在线上
+ln.direct = 直线畅通，可以到：{0}。
+ln.direct_none = 到任何点都没有畅通的直线。
+ln.next = 下一步，直线到：{0}。
+ln.next_none = 没有直线可走了；按退格撤销一段。
+ln.hint_free = 从线的终点出发：道路畅通。
+ln.hint_cross = 从线的终点出发：会穿过障碍。
+ln.hint_self = 从线的终点出发：会穿过你的线。
+ln.hint_pass = 从线的终点出发：会经过点 {0}。
+ln.board = 第 {0} 关，共 {1} 关，棋盘 {2} 乘 {2}。点数：{3}。
+ln.board_point = {0}在第 {1} 列，第 {2} 行
+ln.board_line = 你的线：{0}。
+ln.board_line_start = 线在点 1。
+ln.board_no_line = 还没有线。
+ln.start = 从点 1 开始画线。
+ln.started = 线在点 1。{0}
+ln.to = 正在画向点 {0}。
+ln.taken = 点 {0}。线上已有：{1}，共 {2}。{3}
+ln.taken_way = 路上经过了点 {0}。
+ln.blocked = 障碍挡住了线；光标回到点 {0}，线保持不变。
+ln.blocked_self = 你的线挡住了去路；光标回到点 {0}，线保持不变。
+ln.not_point = 这个格子上没有点。
+ln.already = 点 {0} 已经在线上。
+ln.is_end = 这里就是线的终点。
+ln.busy = 稍等，光标还在移动。
+ln.line_gone = 线不见了。
+ln.undo = 正在撤销最后一段。
+ln.undo_none = 没有可以撤销的一段。
+ln.undone = 已撤销。线终止于点 {0}。{1}
+ln.clear = 正在清除线。
+ln.cleared = 现在没有线；按回车从点 1 开始。
+ln.not_holding = 还没有线；按回车从点 1 开始。
+ln.stuck = 光标走不过去；再试一次。
+ln.auto_ask = 自动领航会替你解开这一关。再按一次 Shift+Enter 确认。
+ln.auto_go = 自动领航正在画线。
+ln.auto_done = 自动领航解开了第 {0} 关。
+ln.auto_done_last = 自动领航解开了第 {0} 关。这个终端上的谜题已解开。
+ln.auto_off = 自动领航已在设置 LinesAutoSolve 中关闭。
+ln.auto_fail = 自动领航没能画出线。按 Shift+Enter 重试；你也可以自己画。
+ln.auto_none = 自动领航没有找到这一关的解法。
+ln.auto_busy = 它已经在画了。
+ln.f4 = 第 {0} 关，共 {1} 关。线上已有：{2}，共 {3} 个点{4}。
+ln.f4_end = ，终点在点 {0}
+ln.f4_off = ；还没有线
+ln.wait = 谜题还没出现。
+ln.no_bridge = 模组没法在这里移动光标；请用鼠标。
+
+tu.intro = 炮。有翼生物飞向缆车；我替你瞄准并射击，什么都别按。按 Shift+Home 停止自动领航，F4 说出有多少只生物。
+tu.again = 炮。我正在瞄准并射击。
+tu.intro_off = 炮。有翼生物飞向缆车。你用鼠标瞄准：炮管跟随你的视线，点击射击。瞄准自动领航已关闭；按 Shift+Home 启动它。
+tu.hold_on = 在炮前自动领航负责瞄准；按 Shift+Home 停止它。
+tu.hold_off = 在炮前你用鼠标瞄准；按 Shift+Home 启动瞄准自动领航。
+tu.controls = 缆车里的炮：炮管跟随你的视线，点击射击。瞄准自动领航会像手握鼠标一样转动你的视线，只在炮管对准生物时射击。Shift+Home：停止和恢复。F4：有多少只生物以及最近的一只有多远。
+tu.stopped = 瞄准自动领航已停止。现在由你用鼠标瞄准；按 Shift+Home 恢复。
+tu.resumed = 瞄准自动领航已恢复。
+tu.status_on = 瞄准自动领航正在射击。
+tu.status_off = 瞄准自动领航已停止。
+tu.none = 现在视野里没有生物。
+tu.count = 生物：{0}，最近的位于 {1}。
+tu.fail = 一只生物击中了你。车厢返回车站；自动领航回到炮前。
+tu.fail_off = 一只生物击中了你。车厢返回车站。
+tu.end = 车程结束。
+
+pause.nosave = 在场景的这一部分，游戏不会存档：退出到菜单后，继续会从场景开头开始。
+
+room.dom10 = 昏暗的房子
+room.dom10.gen = 昏暗的房子
+room.dom10.ins = 昏暗的房子
+
+pause.nosave_ghost = 在场景的这一部分，游戏不会存档：退出到菜单后，继续会回到粉色卧室的门口，搜索重新开始。
+
+b.ghost_room = 一间明亮的粉色卧室。镜子、显示器、窗户和画都被砸碎了。两扇门相对而立；你是从第一扇门进来的。从那里看：左边是一张床，然后是书桌；右边是长斗柜，然后是衣柜。
+b.clock_sign = 长斗柜上方挂着一个黑紫相间的格子时钟：指针每一秒随着滴答声跳动，周围飘着黑烟。
+b.loop = 门后还是同一个房间；这些门绕成一个圈。
+b.windows = {0}角落柜子上方弹出错误窗口，一个叠着一个。把它们逐个关闭；在列表上它们是“错误窗口”。
+b.windows_first = {0}角落柜子上方悬着一个电脑错误窗口。
+b.windows_end = 最后一个窗口掉到角落柜子上。那里有一块画作碎片。
+b.clock_done = 黑色裂纹从时钟蔓延到整个墙面。一张纸从时钟下掉出来，落到长斗柜上。
+b.puzzle_ready = 碎片拼成了一幅完整的画。你拿起一管胶水。
+b.empty = 这里什么也没有。
+b.glue_done = 画粘好了：一个像米塔的女孩，脸被涂黑了。你拿着它从书桌前起身。
+b.give = 你把画递给米塔。
+b.color = 米塔身上的黑色褪去，颜色回来了：红毛衣、蓝裙子。
+b.pointer = 米塔指着你身后的衣柜。
+b.wardrobe = 你转身背对衣柜；房间变了。角落里堆着一堆假人。
+b.hand = {0}米塔的黑色手掌几乎碰到你：画面撕裂并发出嘶嘶声，红色从边缘蔓延进来。
+b.exit10 = 你打开走廊尽头的门。
+b.ring_version = 戒指亮起光芒；上面的文字从 {0} 变成了 {1}。
+
+t.mita_dark = 米塔
+
+d.mita_dark = 米塔，全身黑得像影子；你只能看到她的轮廓。她伸着手在房间里走来走去，寻找着什么；有时会坐下。
+d.mita_color = 米塔，穿着红毛衣、蓝裙子和红色长袜。
+
+a.mita_sits = 坐着
+a.mita_walks = 在房间里走动
+a.mita_bed = 坐在床上，全身黑得像影子
+
+oi.mutable = 带镜子的梳妆台
+oi.bedtumb = 床头柜
+oi.longtumb = 时钟下的长斗柜
+oi.tumb = 门边的窄柜
+oi.corner = 转角柜
+oi.wardrobe_check = 衣柜
+oi.paper_table = 梳妆台上的画作碎片
+oi.paper_error = 角落柜子上的画作碎片
+oi.paper_clock = 长斗柜上的画作碎片
+oi.table = 书桌，拼合画作
+oi.give = 米塔，把画给她
+oi.wardrobe_exit = 衣柜，入口
+oi.win_ok = 错误窗口，确定按钮
+oi.win_cancel = 错误窗口，取消按钮
+oi.win_close = 错误窗口，角落的关闭按钮
+
+d.search = 还没搜查：按回车打开并搜查它。
+d.paper = 一片带画的撕碎的纸。
+d.table = 带电脑的书桌；按回车让你坐下，并摆出你找到的碎片。
+d.give = 米塔坐在床上；按回车把粘好的画给她。
+d.wardrobe_exit = 衣柜门关着；按回车打开并往里看。
+d.win_first = 文字为 {0} 的错误窗口。按钮：确定、取消和角落里的关闭。
+
+win.name = 错误窗口
+win.name_n = 错误窗口，{0}
+win.count1 = 一个窗口
+win.countN = 共 {0} 个
+win.describe = 角落柜子上方的窗口。{0}。按回车关闭游戏指向的那个；连续按两次 Shift+Enter 逐个全部关闭。
+win.describe_noauto = 角落柜子上方的窗口。{0}。按回车关闭游戏指向的那个。
+win.text = 文本：{0}
+win.closed_left = 已关闭；还剩 {0} 个。
+win.closed_jump = 窗口跳到了别处；剩余点击次数：{0}。
+win.closed_first = 窗口已关闭。
+win.cancel_back = 窗口消失了，但马上就会回来。
+win.closed_last = 最后一个窗口已关闭。
+win.none = 没有更多窗口了。
+win.far = 窗口离你 {0}；按 Shift+Home 靠近。
+win.blocked = 游戏现在没有指向任何窗口。
+win.approach = 窗口离你 {0}，够不着；我正在靠近。
+win.auto_ask = 自动领航会逐个关闭所有窗口。在 10 秒内再按一次 Shift+Enter。
+win.auto_go = 自动领航正在关闭窗口。
+win.auto_off = 谜题自动领航已在设置（PuzzleAutoSolve）中关闭；用回车关闭窗口。
+win.auto_done = 自动领航关闭了所有窗口。
+win.busy = 正在关闭窗口。
+win.t.System error = 系统错误
+win.t.File not found! = 找不到文件！
+win.t.Repeat? = 重试？
+win.t.>_< WoW LOL -_- = 表情符号、哇、大笑
+win.t.File found!!! :3 COOL! = 找到文件了！！！：3 酷！
+
+clock.name = 长斗柜上方的时钟
+clock.describe = 黑紫格子圆形时钟，高高挂在长斗柜上方的墙上。指针每秒钟伴着滴答声跳动，周围飘着黑烟。按 G 把视线转向它并保持在那里。
+clock.hold = 你正看着时钟；保持不动。
+clock.stage = 墙壁裂开，第 {0} 阶段，共 4 阶段。
+clock.back = 裂纹消失了。
+clock.stop = 你的视线离开了时钟。
+clock.lost = 你的视线不再停留在时钟上；G 再试一次。
+clock.done_hold = 时钟旁的墙已经裂开了。
+
+wall.name = 带衣柜的墙
+wall.describe = 你身后的墙：衣柜、长斗柜和时钟。按 G 把视线转向它。
+wall.look = 你把视线转向带衣柜的墙。
+
+way.wait_talk = 米塔正在说话；等她说完。
+way.wait_game = 游戏正在移动你的角色；稍等。
+way.arrived_search = 你到了一件可以搜查的家具旁；按 Shift+Enter 搜查它。
+way.arrived_take = 你到了一块画作碎片旁；按 Shift+Enter 拿走它。
+way.arrived_windows = 你到了错误窗口旁；按回车关闭游戏指向的那个。
+way.arrived_clock = 时钟就在你面前的高处；按 G 把视线转向它并保持在那里。
+way.arrived_table = 你到了书桌旁；按 Shift+Enter 坐下。
+way.arrived_give = 你在米塔旁边；按 Shift+Enter 把画给她。
+way.arrived_wall = 你正看着带衣柜的墙。
+way.arrived_wardrobe = 你到了衣柜旁；按 Shift+Enter 往里看。
+way.arrived_corner = 你在柜子旁的角落里。
+
+door.second = 第二扇门
+door.loop_first = 你进来的那扇门；门后还是同一个房间
+door.loop_second = 第二扇门；门后还是同一个房间
+
+pz.hold = 你坐在书桌前，面前是画作碎片。Page Up 和 Page Down 选择碎片，回车拿起和放下，方向键移动它，按 Q 起身。
+pz.controls = 书桌前的拼图：Page Up 和 Page Down 选择碎片，回车拿起和放下，方向键移动半厘米，Shift+方向键移动 2 厘米；上方向键是远离你，左方向键是向左。当碎片与相邻碎片接触且画面线条对齐时，模组会说“吻合”。F1 描述书桌，F3 说出已经吻合的部分。连续按两次 Shift+Enter：自动领航拼好剩下的部分。按 Q 从书桌前起身。
+pz.controls_noauto = 书桌前的拼图：Page Up 和 Page Down 选择碎片，回车拿起和放下，方向键移动半厘米，Shift+方向键移动 2 厘米；上方向键是远离你。当碎片与相邻碎片接触且画面线条对齐时，模组会说“吻合”。F1 描述书桌，F3 说出已经吻合的部分。按 Q 从书桌前起身。
+pz.start = 画作碎片放在书桌上：{0}。按 Page Down 选择碎片，按回车拿起它。
+pz.piece = 碎片 {0}，{1} × {2} 厘米，{3}
+pz.held = 你正拿着它
+pz.select = {0}。
+pz.take = 你拿起了碎片 {0}。
+pz.drop = 你放下了碎片 {0}。
+pz.fits = 与碎片 {0} 吻合。
+pz.gap = 到碎片 {0}：{1}。
+pz.no_piece = 先用 Page Down 选择一块碎片。
+pz.edge = 不能更远了：已经到了书桌上可用空间的边缘。
+pz.missing = 书桌上有 {0} 块碎片，共 5 块；剩下的你还没拿到。按 Q 从书桌前起身。
+pz.fit_list = 吻合的组合：{0}。
+pz.fit_none = 还没有两块碎片拼在一起。
+pz.auto_ask = 自动领航会拼好剩下的碎片。在 10 秒内再按一次 Shift+Enter。
+pz.auto_go = 自动领航正在拼合碎片。
+pz.auto_off = 谜题自动领航已在设置（PuzzleAutoSolve）中关闭。
+pz.auto_need = 自动领航需要全部五块碎片都在书桌上。
+pz.auto_fail = 自动领航没能拼好画；再试一次或自己拼。
+pz.busy = 自动领航还没完成。
+pz.wait = 稍等：碎片还在落到书桌上。
+
+dir.left = 向左
+dir.right = 向右
+dir.far = 离你更远
+dir.near = 离你更近
+
+pos.left = 在左边
+pos.right = 在右边
+pos.center = 在中间
+pos.far = 更远
+pos.near = 更近
+
+gl.hold = 你正拿着一管打开的胶水在画上方。回车：模组会沿着接缝移动它。
+gl.controls = 涂胶：画需要沿着接缝涂上胶水。回车：模组会像手握鼠标一样自己移动胶水管，并说出涂了多少。F4：进度。
+gl.wait = 稍等：你正在拿起胶水。
+gl.go = 正在沿着接缝移动胶水。
+gl.busy = 已经在沿着接缝移动了。
+gl.progress = 已粘 {0}，共 {1}；需要 {2}。
+gl.stuck = 胶水够不到其他接缝；按回车重试。
+
+g2.start_on = 追逐。昏暗的房子里站着假人：它们只在你没看它们时移动，而且只有靠近时才会杀死你。自动领航正在带路：它会行走并盯着它们。什么都别按；按 Shift+Home 停止自动领航。
+g2.start_off = 追逐。昏暗的房子里站着假人：它们只在你没看它们时移动，而且只有靠近时才会杀死你。设置里关闭了自动领航；按 Shift+Home 开启，按 Shift+Enter 跟随前进路线，F4 说出哪些假人在移动。
+g2.wake_off = 你身后另一个假人开始移动了。
+g2.fail = 一个假人抓住了你。游戏把你带回衣柜；自动领航会自己启动。
+g2.fail_off = 一个假人抓住了你。游戏把你带回衣柜。
+g2.finish = 走廊尽头；追逐在这里结束。
+
+d.figure2 = 没有眼窝的光头假人；它只在你没看它时移动。
+
+item.piece = 画作碎片
+item.picture = 粘好的画
+
+pz.and = " 和 "
+pz.pair = {0}和{1}
+
+item.piece_forms = 画作碎片|画作碎片

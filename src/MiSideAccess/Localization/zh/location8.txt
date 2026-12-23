@@ -1,0 +1,191 @@
+# MiSide Access: built-in English texts, table "location8" (Scenes\Location8\Location8Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+room.korytarz = 走廊
+room.korytarz.gen = 走廊
+room.korytarz.ins = 走廊
+room.pokoj = 房间
+room.pokoj.gen = 房间
+room.pokoj.ins = 房间
+room.zakrety = 蜿蜒的走廊
+room.zakrety.gen = 蜿蜒的走廊
+room.zakrety.ins = 蜿蜒的走廊
+
+oi.door = 门
+
+d.door_first = 走廊尽头拐弯处的门。
+d.door_exit = 落地钟后面短通道尽头的门；它通向更深处。
+
+oi.door_back = 你身后的门
+
+d.door_back = 你进来的那扇门。
+
+oi.clock = 闹钟
+
+d.clock = 红色双铃闹钟，在电视旁的柜子上。
+
+oi.bat = 棒球棍
+
+d.bat = 紫色棒球棍；它躺在被砸碎的窗户后面。
+
+oi.spider = 缆线上的蜘蛛
+
+d.spider = 一颗长着细小腿的头挂在从天花板垂下的缆线上，挡住了路。
+
+oi.window = 窗户
+
+d.window = 长走廊里的大窗户。
+
+oi.help = 地板上的小身影
+
+d.help = 一个小身影坐在蜿蜒走廊尽头的地板上；你可以向她弯下身。
+
+oi.talk = 小身影：交谈
+oi.cartridge = 卡带
+oi.flash = U 盘
+
+nr.loop = 注意：在这个房间的斗柜上最后一次出现：{0}。下个房间就没有了；离开前拿上。
+
+d.door_finish = 昏暗走廊尽头的门。
+
+t.spider_ceiling = 天花板下的什么东西
+
+d.spider_ceiling = 天花板下的角落里，落地钟上方，潜伏着一颗苍白、长着黑眼睛的头，下面垂着细小的腿。
+
+t.tv = 电视机
+
+d.tv = 柜子上的便携电视；屏幕亮着。
+
+t.clocks = 时钟
+
+d.clocks = 墙上和架子上有许多带指针的时钟。
+
+t.small = 小身影
+
+d.small = 一个穿红裙子的小女孩，深色头发上系着红色蝴蝶结；一道裂缝横过她的脸和脖子。
+
+a.small_sits = 坐着
+a.small_stands = 站着
+a.small_walks = 朝你走来
+a.small_holds = 牵着你的手
+a.no_talk = 你现在不能和她说话。
+
+t.creature = 佝偻的生物
+
+d.creature = 一个高大、佝偻的生物；它沿着你的路线跟着你。
+
+a.creature_walks = 走着
+
+loop.same = 什么也没变。
+loop.changed = 又是同一个房间，但有些不同：{0}。
+loop.first = 房间：入口旁有一张小桌子，上面放着电子钟；然后是一个小入口，左边是一条长走廊，右边有窗户，走廊尽头向右有一条通往门的通道。
+loop.digital_now = 上面显示 {0}。
+loop.light_change = 外面的光线变了
+loop.light_pink = 外面的光变成粉色
+loop.light_dusk = 外面到了黄昏
+loop.light_night = 外面是夜晚，还有一片红光
+loop.dark = 灯灭了
+loop.light = 灯又亮了
+loop.rain = 下雨了，风吹得窗户咯咯响
+loop.rain_off = 雨停了
+loop.tv_on = 电视开着
+loop.tv_off = 电视黑了
+loop.small_here = 小身影在房间里
+loop.small_gone = 小身影不见了
+loop.writing = 墙上有字
+loop.cables = 粗电缆从上方垂下
+loop.knives = 凳子旁的墙上插着刀
+loop.blood = 凳子旁的墙上有血迹
+loop.circles = 墙上长出黑色污渍
+loop.window_open = 走廊的窗户被砸碎了
+
+sign.again = 又来了？
+sign.u = 你不一样
+sign.there = 它在这里
+sign.prefix = 墙上的字
+sign.places = ，在 {0} 处
+
+clk.on = 在 {0}
+clk.between_near = 在 {0} 和 {1} 之间，更接近 {2}
+clk.half = 在 {0} 和 {1} 的正中间
+clk.hands = 时针 {0}，分针 {1}
+clk.spin = 房间里所有的时钟突然疯狂旋转，柜子上的闹钟也是。电视屏幕上，一个卡通时钟的指针也在飞转。
+clk.stop = 墙上和架子上的所有时钟一下子都停了。它们都指着同一个时间：{0}。灯亮了。
+clk.room_normal = 房间里的时钟正常走动，发出滴答声；指针显示着当前时间。
+clk.room_now = 墙上和架子上的时钟停了；它们都显示：{0}。
+clk.room_run = 房间里所有时钟的指针都在疯狂旋转。
+clk.room_won = 房间里的时钟又开始走了。
+clk.alarm = 闹钟：{0}。
+clk.alarm_short = {0}。
+clk.take = 你手中的闹钟：{0}。墙上的时钟：{1}。
+clk.take_only = 你手中的闹钟：{0}。
+clk.win = 房间里的时钟重新开始走了。
+clk.lose = 你放下闹钟；其他的钟还停着。
+
+grab.start = 小身影从后面抓住了你的手。
+grab.start_key = 小身影从后面抓住了你的手。按 {0} 松开。
+grab.resume = 继续走。
+
+way.arrived_door = 你到门口了。在列表里对门按回车会打开它；在“前进路线”上按 Shift+Enter 也会。
+way.arrived_look = 你正按游戏的要求看着天花板下的角落。保持不动一会儿。
+way.arrived_tv = 你在电视前，看着屏幕。保持不动一会儿。
+way.arrived_bat = 你在被砸碎的窗户旁；后面躺着一根棒球棍。在列表里对棒球棍按回车或 G。
+way.arrived_spider = 你在缆线上的蜘蛛前面。对它按回车或 G，会用棒球棍把它打下来。
+way.arrived_clock = 你在闹钟旁。对它按回车或 G 拿起它。
+way.arrived_help = 你在地板上的小身影旁。对她按回车或 G。
+way.arrived_window = 你在窗户旁。
+way.arrived_ahead = 你正看着前方，朝着前进路线。
+way.arrived_curve = 你在蜿蜒走廊的入口。
+
+cor.start = 正在沿着蜿蜒走廊走。Shift+Home 停止。
+cor.end = 蜿蜒走廊的尽头。
+cor.stopped = 正在停下。
+cor.resume = 继续沿着蜿蜒走廊走。
+cor.held = 走廊行走已停止；在“前进路线”上按 Shift+Home 会重新开始。
+cor.stuck = 卡在走廊里，没在移动。在“前进路线”上按 Shift+Home 再试一次。
+cor.far = 先去走廊：“前进路线”会带你到入口。
+
+b.look_back = 你回头看：透过开着的门，你看到你离开的房间里的落地钟。门关上了。
+b.dark = 灯灭了。
+b.light_on = 房间里的灯亮了。
+b.light_back = 灯又亮了。
+b.flashlight = 你手里拿着手电筒。
+b.spider_gone = 天花板下的东西逃进了黑暗。
+b.screamer = 前方黑暗中跳出一张巨大的苍白面孔；画面撕裂。
+b.blood = 血溅到刀周围的墙上；地毯上出现一个个光脚的血脚印。
+b.bat_fall = 外面有什么东西掉了下来；玻璃裂开了。
+b.kick = 你用棒球棍一击；蜘蛛在一道亮光中从缆线上掉下来。
+b.tv_on = 电视打开了。
+b.tv_off = 电视黑了。
+b.tv_screen = 电视屏幕上的一个时钟。
+b.tv_release = 电视屏幕上出现了新画面。
+b.tv_text = {0}文字：{1}。
+b.small_door = {0}小身影跑进通道，随手关上了身后的门。
+b.red_light = 红光淹没了一切。
+b.corridor = 过了通道，不是门，而是一条蜿蜒的走廊。
+b.help = 你弯下身，把手伸给小身影。她抓住你的手站了起来。
+b.back = 天暗了下来；小身影消失了。{0}走廊尽头现在有了一扇门。
+b.chase = 你身后有一扇门打开了。佝偻的生物走了进来。
+b.caught = 生物抓住了你。画面晃动起来。
+b.restart = 你回到了房间入口。
+b.window_push = 你用双手推窗户。
+b.window_broke = 玻璃一块接一块地裂开。你坠入黑暗。
+b.giant = 黑暗中，一个巨大的米塔微笑着向你伸出手。
+b.version = 戒指闪亮起来；上面的文字 V 1.75 变成了 V 1.3B。
+b.nosave = 这个场景只在开始时存档。如果你中途退出，继续会让你回到它的开头；最好一口气玩到游戏在下一个场景存档为止。
+
+pause.nosave = 这个场景只在开始时存档：退出后，“继续”会带你回到那里
+
+esc.auto_off = 按 Shift+Home 启动逃脱自动领航。
+
+l8.start = 门后是一条粉色走廊，白色镶板，铺着长地毯；向左拐弯后，窗户里有阳光，还有许多时钟。
+
+hand.flashlight = 手电筒
+hand.bat = 棒球棍
+hand.alarm_clock = 闹钟
+
+clk.running = 正在走

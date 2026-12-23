@@ -1,0 +1,165 @@
+# MiSide Access: built-in English texts, table "location6" (Scenes\Location6\Location6Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.dol = 地下室
+room.dol.gen = 地下室
+room.dol.ins = 地下室
+room.schody = 楼梯
+room.schody.gen = 楼梯
+room.schody.ins = 楼梯
+
+# --- t ---
+t.cage = 笼子里的米塔
+t.knife = 拿着刀的米塔
+
+# --- a ---
+a.no_talk = 你现在不能和她说话。
+a.sits = 坐在笼子里的地板上
+a.stands = 站在栏杆旁
+a.back = 背对着站着
+a.talks_knife = 和拿着刀的米塔说话
+a.looks = 看着你
+a.k_runs_down = 匆匆下楼
+a.k_runs = 跑着
+a.k_checks = 搜查地下室
+a.k_talks = 和笼子里的米塔说话
+a.k_walks = 走着
+a.k_looks = 站着环顾四周
+
+# --- d ---
+d.cage = 楼梯下面的笼子栏杆后。
+d.knife = 她拿着一把刀。
+d.key = 在锅炉的灰色箱子上，橙色灯的旁边。
+
+# --- oi ---
+oi.key = 钥匙
+oi.console = 掌机
+oi.cartridge = 卡带
+oi.safe_btn = 保险箱：按钮 {0}
+oi.safe_back = 保险箱：箭头，撤销一位数字
+oi.safe_handle = 保险箱：把手
+oi.safe_console = 保险箱里的掌机
+
+# --- item ---
+item.key = 钥匙
+item.ring = 你手指上的戒指
+item.ring_hand = 你手中的戒指
+item.console = 你手中的掌机
+
+# --- t ---
+t.stairs_up = 上楼楼梯
+
+# --- d ---
+d.stairs_up = 通往一扇门的陡峭楼梯。
+
+# --- t ---
+t.stairs_down = 下楼楼梯
+
+# --- d ---
+d.stairs_down = 通往地下室的陡峭楼梯。
+
+# --- t ---
+t.marker = 路径标记
+
+# --- d ---
+d.marker = 戒指不断朝它指向的地方留下一道光迹；戒指上会亮起一个指针。
+
+# --- text ---
+text.screen = 掌机屏幕
+text.screen_work = 透过某人的眼睛看到的一个粉色房间；那双手把什么东西拼在一起，米塔坐在旁边
+text.safe = 保险箱显示屏
+
+# --- d ---
+d.lamp = 锅炉旁亮着一盏橙色的灯。
+
+# --- b ---
+b.open = 你面前是通往地下室的陡峭楼梯。
+b.flash_gone = 手电筒熄灭，从你手中消失了。
+b.cage_stands = 笼子里的米塔站起来转向你。
+b.lamp = 地下室最远处，锅炉旁亮起一盏橙色的灯。
+b.point_key = 笼子里的米塔指向地下室深处。
+b.key_give = 你把钥匙穿过栏杆递过去；米塔接过了钥匙。
+b.ring_give = 米塔把一枚戒指放进你的手心。
+b.ring_on = 你把戒指套到右手的中指上；戒指上亮起绿色符号。
+b.icon = 笼子里的米塔头上出现一个对话图标。
+b.point_console = 笼子里米塔指着箱子上的掌机。
+b.console_take = 你拿起掌机并打开它。
+b.screen_stop = 屏幕上的人倒下了。
+b.screen_look = 屏幕上米塔直直地看着你。
+b.screen_off = 屏幕突然黑了。
+b.drop = 你合上掌机把它放下。
+b.cage_back = 笼子里的米塔背过身去。
+b.door_top = 拿着刀的米塔从楼梯顶端走了进来。
+b.crouch = 你蹲下；游戏让你保持蹲着。
+b.stand = 你站起来。戒指从你手中消失了。
+b.k_talk = 拿着刀的米塔在笼子旁停下。
+b.k_leaves = 拿着刀的米塔走开了。
+b.k_leaves_you = 拿着刀的米塔从笼子那边朝你走来。
+b.k_pass = 拿着刀的米塔从你身边经过。
+b.k_looks = 拿着刀的米塔站在最远处环顾四周。
+b.k_back = 拿着刀的米塔跑了回来。
+b.cage_looks = 笼子里的米塔看着你。
+b.exit = 你离开了地下室。
+
+# --- kp ---
+kp.intro = 密码锁键盘。数字行按下按钮，退格撤销最后一位数字，F1 会说显示屏上的内容。不用确认：输入第四位数字后锁会自己检查。最后一次按键六秒后输入内容会消失。
+kp.intro_right = F1 也会给出密码，连按两次 Shift+Enter 会替你输入。
+kp.intro_short = 密码锁键盘。
+kp.spot = 密码锁键盘前的位置
+kp.entered = 已输入：{0}。
+kp.back = 已撤销。已输入：{0}。
+kp.back_empty = 已撤销。显示屏为空。
+kp.back_none = 显示屏为空，没有可撤销的内容。
+kp.wrong = 已输入：{0}。显示屏闪烁后变暗；输入已清除。
+kp.wrong_plain = 显示屏闪烁后变暗；输入已清除。
+kp.timeout = 显示屏变暗；输入已清除。
+kp.lock = 已输入：{0}。显示屏上出现一个 X；按钮不再起作用。
+kp.lock_plain = 显示屏上出现一个 X；按钮不再起作用。
+kp.busy = 显示屏还在闪烁；按钮没有输入任何内容。
+kp.need_on = 在“保险箱”上按回车开始输入密码。
+kp.far = 密码锁键盘太远了。在“保险箱”上按 Shift+Enter 会带你过去。
+kp.open = 已输入：{0}。显示屏不闪也不变暗，数字保留着；锁已打开。你可以使用把手。
+kp.open_plain = 显示屏不闪也不变暗；锁已打开。你可以使用把手。
+kp.code = 结局之后场景中的密码：{0}。
+kp.f1 = 密码锁键盘。显示屏上：{0}。
+kp.f1_off = 密码锁键盘。显示屏是暗的，输入为空。
+kp.f1_open = 锁已打开；你可以使用把手。
+kp.f1_opening = 小门正在打开。
+kp.f1_lock = 锁被卡住：显示屏上有一个 X，按钮不起作用。
+kp.f1_far = 带密码锁键盘的保险箱：{0}，{1}。
+kp.furn_ready = 墙里有个保险箱；锁已打开，你可以使用把手。
+kp.furn_open = 墙里有个保险箱；它的门开着。
+kp.furn_lock = 墙里有个保险箱；显示屏上有一个 X，按钮不起作用。
+kp.furn_off = 墙里有个保险箱；锁没有反应。
+kp.auto_ask = 密码锁自动领航：在十秒内再按一次 Shift+Enter，模组就会输入密码。
+kp.auto_go = 正在输入密码。
+kp.auto_none = 自动领航在这里帮不上忙。
+kp.auto_nocode = 自动领航不知道密码：在菜单里没能读到。
+kp.auto_never = 自动领航已在设置 PuzzleAutoSolve 中关闭。
+kp.auto_stop = 自动领航已中断。
+kp.handle = 你转动把手；小门打开了。
+kp.inside = 里面是一台打开的紫色掌机，插着一张卡带；它的屏幕实时显示你看到的画面，画中有画。旁边用小线缆连着一个小巧的圆形设备，上面的小屏幕上写着 {0}。
+kp.inside_plain = 里面是一台打开的紫色掌机，插着一张卡带；它的屏幕实时显示你看到的画面，画中有画。
+kp.empty = 小门开着；里面是空的。
+kp.take = 你把掌机拿在手里。游戏会自己完成剩下的部分。
+kp.end = 你把卡带从掌机里取出来。掌机屏幕变暗，画面撕裂并倾斜，红色淹没了一切，响起死亡音效；然后是一片漆黑。游戏回到主菜单。
+
+# --- fail ---
+fail.time = 拿着刀的米塔回来了，抓住了你。你回到了笼子那里。
+fail.seen = 拿着刀的米塔发现了你，抓住了你。你回到了笼子那里。
+fail.near = 拿着刀的米塔就在你旁边，抓住了你。你回到了笼子那里。
+
+# --- kp ---
+kp.w_empty1 = 一个空位
+kp.w_empty2 = 两个空位
+kp.w_empty3 = 三个空位
+kp.w_empty4 = 四个空位
+kp.w_empty_n = " 个空位"
+kp.w_off = 暗的
+kp.w_blank = 空
+kp.w_and = " 和 "

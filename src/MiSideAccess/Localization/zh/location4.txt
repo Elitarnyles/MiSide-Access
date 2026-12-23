@@ -1,0 +1,290 @@
+# MiSide Access: built-in English texts, table "location4" (Scenes\Location4\Location4Strings.cs (T)).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.ciemnosc = 黑暗|黑暗|黑暗
+
+# --- where ---
+where.dark = 你在黑暗中，刚过厨房门。
+where.dark_end = 你在黑暗中。
+
+# --- f1 ---
+f1.dark = 四周一片黑暗。你身后，{0}，是敞开的厨房门。
+f1.dark_text = " 黑暗中浮现出一行文字：{0}。"
+f1.dark_end = 四周一片黑暗，什么也看不见。
+
+# --- cross ---
+cross.dark = 门外一片黑暗。你不能再往前走了。
+
+# --- oi ---
+oi.Interactive Cards >> = 放着纸牌的矮桌
+oi.Interactive Aihastion = 茶几上的手柄
+oi.Interactive DoorExit = 正门把手
+oi.Interactive Portal = 长斗柜
+oi.Interactive BlueShoes = 玄关里的蓝色鞋子
+oi.Interactive MirrorBedroom = 落地镜
+oi.Interactive WallClock = 电视上方的时钟
+oi.Interactive PhotoMita = 斗柜上方的照片
+oi.Interactive Scarf = 衣柜
+
+# --- t ---
+t.mita = 米塔
+t.front_door = 正门
+
+# --- d ---
+d.front_door = 它纹丝不动。
+d.front_door_open = 开着。门外是一片黑色虚空，一个发光的“ERROR”标志在其中旋转。
+
+# --- t ---
+t.wall_door = 入口旁的门
+
+# --- d ---
+d.wall_door = 和入口在同一面墙上，在入口左边，靠近角落。
+
+# --- t ---
+t.loading = 漂浮的文字
+
+# --- d ---
+d.loading = 白色，在一条粉色横条上。一个红色加载圆圈在横条左端旋转。
+
+# --- text ---
+text.loading = 文字
+
+# --- d ---
+d.caption = 把准星对准它，游戏会显示说明：{0}。
+
+# --- a ---
+a.stove = 站在炉灶旁，忙着什么
+a.looks_at_you = 站着看着你
+a.follows = 跟着你在房子里走动
+a.tv = 手里拿着手柄坐在你旁边
+a.cards = 坐在矮桌对面
+a.wardrobe = 站在你面前，关着的衣柜旁
+a.no_talk = 你现在不能和她说话。
+
+# --- b ---
+b.open = 你站在卫生间镜子前。
+b.hands = 有一瞬间，镜中的倒影里，一双穿红袖子的手搭在你的肩上。
+b.toilet_salon = 卫生间的门现在通向客厅，而不是卧室。
+b.kitchen_door_shut = 厨房门自己关上了。
+b.turns = {0}米塔在炉灶旁停下，转过身面向你。
+b.salon_back = 客厅又出现了。文字熄灭了。
+b.approaches = 米塔走了过来。
+b.front_open = 你打开门：门外是一片黑色虚空，一个发光的“ERROR”标志在其中旋转。
+b.tv_sit = 你拿着手柄，坐在茶几旁的地板上。
+b.tv_mita = 米塔用遥控器打开电视，拿起另一个手柄，在你旁边坐下。
+b.tv_off = 米塔用遥控器关掉电视。你们俩都放下了手柄。
+b.cards_sit = 你在放着纸牌的矮桌旁坐下。
+b.cards_down = 你放下纸牌。
+b.mita_turns_wardrobe = 米塔把头转向衣柜。
+b.shadow = 一道阴影从额头到鼻子遮住了米塔的脸。
+b.wardrobe_slam = 米塔突然出现在你紧身旁，猛地把衣柜关上。
+b.glasses_off = 米塔摘下眼镜。
+b.raise_hand = 米塔的眼睛藏在阴影里，她咧嘴一笑，抬起一只手准备打响指。
+b.dark = 你周围的一切都消失了。只剩下黑暗。
+
+# --- w ---
+w.hold = 你握着衣柜把手。游戏要求按 Q。
+w.state0 = 衣柜关着。
+w.state1 = 衣柜开了一条小缝。
+w.state2 = 衣柜开了一半。
+w.state3 = 衣柜快完全打开了。
+w.state4 = 衣柜开着。
+w.moving = 衣柜门一点一点地打开。
+w.choice = 游戏正在等待：请用游戏按键选择。
+w.locked = 挂着挂锁。
+
+# --- text ---
+text.board = 衣柜旁的板子
+
+# --- w ---
+w.board_row = {0}：{1}
+w.board_tick = 勾选标记
+w.board_cross = 叉号
+w.board_empty = 空方框
+w.board_lock = 板子上挂着一把挂锁。
+
+# --- b ---
+b.black_end = 屏幕暗了下来。
+
+# --- hint ---
+hint.locked = ，挂着挂锁
+hint.shakes = ，文字在抖动
+
+# --- card ---
+card.0 = 巫师猫
+card.1 = 两只猫和一个绿球
+card.2 = 盾牌后面的两只猫
+card.3 = 拿剑的猫
+card.4 = 带着泡泡的猫
+card.5 = 系领带的猫
+
+# --- cardd ---
+cardd.0 = 一只戴着有星星的尖帽子的猫放出粉色螺旋。
+cardd.1 = 一只橘猫和一只丁香紫猫，下方有一个绿球。
+cardd.2 = 两只猫从一面灰色大盾牌后面探出头来。
+cardd.3 = 一只拿着剑和小圆盾的橘猫。
+cardd.4 = 一只粉猫和一个大泡泡。
+cardd.5 = 一只系着领带的蓝猫，拿着一本书，坐在云朵上。
+
+# --- fishka ---
+fishka.0 = 伤害
+fishka.1 = 防御
+fishka.2 = 红心
+
+# --- c ---
+c.num = {0} {1}
+c.card = {0}：{1}
+c.pos = 左起第{0}个
+c.pos.1 = 一
+c.pos.2 = 二
+c.pos.3 = 三
+c.pos.4 = 四
+c.pos.5 = 五
+c.pos.6 = 六
+c.pos.7 = 七
+c.pos.8 = 八
+c.count_forms = 张牌|张牌
+c.dealt = 你手里有{0}。
+c.mita_puts = 米塔打出：{0}。
+c.your_turn = 轮到你了。筹码：{0}。
+c.mita_turn = 轮到米塔了。
+c.shown = {0}。已选中：{1}；{2}。
+c.selected = {0}；{1}。
+c.hidden = 纸牌已隐藏。
+c.hidden_w = 纸牌已隐藏。按 W 显示。
+c.you_put = 你打出：{0}。
+c.score = 得分：你{0}，米塔{1}。
+c.hints = 游戏显示：{0}。
+c.f1_table = 筹码：{0}。
+c.f1_mita_card = 桌上米塔的牌：{0}。
+c.f1_your_card = 桌上你的牌：{0}。
+c.f1_mita_hand = 米塔手里拿着{0}，只能看到牌背。
+c.f1_deck = 桌上有一副纸牌和一个筹码。
+c.f3_hand = 手牌从左到右：{0}。
+c.f3_mark = {0}，已选中
+c.f3_state = 你正坐在矮桌旁；游戏让你留在那里。
+c.f4 = 得分：你{0}，米塔{1}。{2}
+c.no_card = 没有选中任何牌。
+c.hold = 你在用游戏按键打牌。用 A 和 D 或左右方向键选牌，按空格或 E 出牌。
+c.controls = 桌边操作：W 或上方向键显示手牌，S 或下方向键隐藏手牌，{0}，空格或 E 打出选中的牌。查询：F1 桌面，F2 选中的牌，F3 整手牌，F4 得分，End 选中牌的图案。
+c.questions = 查询：F1 桌面，F2 选中的牌，F3 手牌，F4 得分，End 牌的图案；连按两次 F1：操作说明。
+c.ad_unknown = A 和 D 或左右方向键切换选中的牌
+c.ad_known = A 或左方向键向{0}移动选择，D 或右方向键向{1}移动
+c.dir_left = 左
+c.dir_right = 右
+c.no_effect_mita = 轮到米塔了。
+c.end_picture = {0}：{1}
+c.order_left = 向左
+c.order_right = 向右
+
+# --- tv ---
+tv.menu = 电视屏幕上显示游戏菜单：{0}，第{1}项，共{2}项。
+tv.menu_keys = 游戏显示：A 和 D 选择游戏，E：{0}。
+tv.menu_keys_q = " Q：{0}。"
+tv.case = {0}，第{1}项，共{2}项。
+tv.loading = 游戏加载画面。
+tv.fight_end = 格斗结束了。获胜回合：你{0}，米塔{1}。
+tv.penguin_end = 游戏结束了。获胜地图：你{0}，米塔{1}{2}。
+tv.draws = ，平局{0}次
+tv.hold = 你在用游戏按键玩电视上的游戏。F1 到 F4 播报状态，快速再按一次 F1 播报操作和声音。
+tv.f1_menu = 电视上的游戏菜单：{0}，第{1}项，共{2}项。
+tv.f3_menu = 游戏：{0}。
+tv.f4_menu = 菜单中：{0}。
+tv.game_forms = 款游戏|款游戏
+tv.controls_menu = 在游戏菜单中：A 和 D 选择游戏，E：开始；游戏显示该键时，Q 退出。
+tv.volume = 左 Alt+减号或左 Alt+等号：模组声音变小或变大。
+tv.wait = 电视正在开机。
+tv.game_wait = 屏幕上的游戏还没开始。
+
+# --- f ---
+f.intro = 格斗。A 向左，D 向右，W 跳跃，S 下蹲，E 踢腿。连按两次 F1：声音说明。
+f.legend = {0}：从侧面观看的格斗，你在左边，米塔在右边。A 或左方向键：向左，D 或右方向键：向右。W 或上方向键：跳跃，S 或下方向键：按住下蹲，E 或空格：踢腿。模组的声音代表米塔，从她那一侧传来：站着时音高，蹲下时音低，跳跃时更高。她离得越近，滴答声越快；变成持续音说明你的踢腿能碰到她。啪的一声：她的踢腿，从上方来时更亮，从下方来时更暗。两个升调：你打中了她。咚的一声：她打中了你。嘶嘶声：紧挨着你有一堵墙。一回合中模组保持安静；按 F1 播报米塔的位置。
+f.sounds = 音调代表米塔，从她那一侧传来：站着时音高，蹲下时音低，跳跃时更高；离得远时是滴答声，能够到她时变成持续音。啪的一声：她的踢腿。两个升调：你打中了她。咚的一声：她打中了你。嘶嘶声：墙。
+f.no_sound = 模组的声音在这个游戏里不起作用；F1 到 F4 播报状态。
+f.ko_you = 你赢下这一回合：你{0}，米塔{1}。
+f.ko_mita = 米塔赢下这一回合：你{0}，米塔{1}。
+f.mita = {0}{1}，{2}，{3}。
+f.dir_right = 向右
+f.dir_left = 向左
+f.pose_stand = 站着
+f.pose_sit = 蹲着
+f.pose_air = 在空中
+f.in_range = 在范围内
+f.out_range = 在范围外
+f.break = 回合间休息。
+f.you = {0}；墙在{1}，{2}。
+f.you_stand = 你站着
+f.you_sit = 你蹲着
+f.you_air = 你在空中
+f.wall_right = 右边
+f.wall_left = 左边
+f.state = 生命值：你{0}，米塔{1}。获胜回合：你{2}，米塔{3}。
+f.goal = 格斗：先赢四回合者获胜。
+f.rounds = 获胜回合：你{0}，米塔{1}。
+
+# --- p ---
+p.intro = 溜冰场。W、S、A 和 D 推动企鹅。连按两次 F1：声音说明。
+p.legend = {0}：从上方俯视的溜冰场，你的企鹅在左边，米塔的企鹅在右边，到处都是雪球。W、S、A 和 D 或方向键推动企鹅在屏幕上向上、向下、向左、向右移动；企鹅会滑行，所以要用相反方向的按键刹车。模组的声音会引导你找到最近的一个雪球：声音从它那一侧传来，你离得越近，声音越快。每次脉冲有两个音调：第一个始终不变，雪球在屏幕上越高，第二个音调越高；越低，音调越低。Page Up 和 Page Down 选择另一个雪球，Home 回到最近的那个。{1}轻柔的颤音是米塔的企鹅，靠近时会更响。两个明亮音调：你收集到了雪球；一个低音：米塔收集到了。嗡嗡声：你快要撞墙了。一局中模组保持安静；F1 播报雪球的位置，F2 播报米塔的位置，连按两次 F3 播报所有雪球的位置。
+p.legend_corner = " 双重脉冲：绕过障碍物时转弯。"
+p.sounds = 脉冲：代表雪球，从它那一侧传来，离得越近越快；第二个音调越高：雪球在屏幕上越高，越低：雪球越低。颤音：米塔的企鹅。两个明亮音调：你收集到了；一个低音：米塔收集到了。嗡嗡声：墙。
+p.ball_forms = 个雪球|个雪球
+p.map_start = 第{0}张地图，共2张，冰面上有{1}。
+p.map_end = 地图结束：你{0}，米塔{1}。
+p.target = 雪球位于{0}；冰面上还剩{1}个。
+p.target_none = 冰面上没有雪球了。
+p.no_target = 声音还没有指向任何雪球。
+p.pick = 按距离排序的第{0}个雪球，共{1}个：{2}。
+p.auto = 声音再次引导你找到最近的雪球。
+p.mita = 米塔的企鹅{0}{1}。
+p.mita_moves = ，正在移动{0}
+p.mita_still = ，几乎不动
+p.overview = 你周围的雪球：右上{0}个，右下{1}个，左上{2}个，左下{3}个。
+p.state = 雪球：你{0}，米塔{1}；冰面上还剩{2}个。
+p.goal = 第{0}张地图，共2张：收集雪球多的人获胜。
+p.maps = 获胜地图：你{0}，米塔{1}。
+p.break = 地图间休息。
+p.here = 就在你旁边
+p.and = " 和 "
+p.dir_right = 向右
+p.dir_left = 向左
+p.dir_up = 向上
+p.dir_down = 向下
+
+# --- untr ---
+untr.Continue = 继续
+untr.Play = 开始
+untr.Select a game = 选择游戏
+untr.Finish playing = 结束游戏
+untr.Right = 右
+untr.Left = 左
+untr.Down = 下
+untr.Milk scandal = 牛奶风波
+untr.Penguin snowballs = 企鹅雪球
+untr.New clothes are available = 有新服装了！
+untr.What are we gonna play? = 我们玩什么呢？
+untr.In this game, you just have to be a penguin. = 这个游戏里，你只需要当一只企鹅。
+untr.And glide. = 然后滑行。
+untr.Ok, we're done with this game = 好了，这个游戏我们玩完了
+untr.In this game, we're gonna fight! = 这个游戏里，我们要打一架！
+untr.To see who's more sour = 看看谁更酸
+untr.What a game! = 真是个好游戏！
+untr.We've had enough milk, let's do something else. = 牛奶喝够了，我们玩点别的吧。
+untr.So, shall we play another game? = 那，我们再玩一个游戏吗？
+untr.Or are we done here? = 还是就玩到这儿？
+untr.It's as simple as that. = 就是这么简单。
+untr.Collect snowballs. = 收集雪球。
+untr.Obviously, the one with the most snowballs wins! = 当然，雪球多的人获胜！
+untr.Come on, let's play two games. = 来吧，我们玩两局。
+untr.Wow, where are you going with that much? = 哇，你拿那么多要去哪儿？
+untr.You're a born to be a penguin! = 你天生就是当企鹅的料！
+untr.Why don't we really let you out on the ice? = 不如真的放你到冰上去吧？
+untr.Oops! I have more snowballs. = 哎呀！我的雪球更多。
+untr.Pf, you're too slow. = 哼，你太慢了。
+untr.Didn't you unload the weight from the last game? = 上一局的重量你没卸掉吗？
+untr.Ha, 1:1! = 哈，1 比 1！
+untr.Ugh, it's rare for something like this to happen! = 呃，这种事可不多见！

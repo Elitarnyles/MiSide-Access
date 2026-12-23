@@ -1,0 +1,222 @@
+# MiSide Access: built-in English texts, table "furn.location4" (Scenes\Location4\Location4Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- kuchnia ---
+kuchnia.lodowka.desc_full = 薄荷绿色，有两扇门，靠着左侧的墙，位于厨房最里面、台面尽头旁边；上方吊着柜子。上门有磁铁字母和一张用红色磁铁吸着的纸。
+kuchnia.okno_zlew.desc_full = 装有拉起的木百叶，位于水槽上方。
+
+# --- lazienka ---
+lazienka.umywalka.name = 带镜子的洗手池
+lazienka.umywalka.short = 带镜子的洗手池
+lazienka.umywalka.desc = 放在柜子上，靠着入口左侧的墙。上方有一面镜子和一盏小灯，台面边沿上有一个插着牙刷的马克杯。
+lazienka.szafka.short = 洗手池旁的柜子
+lazienka.szafka.desc = 高大的置物架，大约与视线同高，位于洗手池和门之间。底层是开放式的架子，放着一个塑料盆；上层是带门的柜子，顶上有一盆植物。
+lazienka.kosz.name = 脏衣篓
+lazienka.kosz.short = 脏衣篓
+lazienka.kosz.desc = 圆形，在门边、入口左侧。上面放着一些衣物。
+lazienka.prysznic.name = 淋浴间
+lazienka.prysznic.short = 淋浴间
+lazienka.prysznic.desc = 在入口对面的角落左侧，有玻璃隔断。
+lazienka.sedes.name = 马桶
+lazienka.sedes.short = 马桶
+lazienka.sedes.desc = 带水箱，在入口对面的角落右侧。旁边有一把刷子，墙上有纸，上方高处有一个放着植物的小架子。
+lazienka.pralka.name = 洗衣机
+lazienka.pralka.short = 洗衣机
+lazienka.pralka.desc = 带圆形视窗，就在入口右侧。
+lazienka.regal.name = 洗衣机上方的置物架
+lazienka.regal.short = 洗衣机上方的置物架
+lazienka.regal.desc = 又窄又高，在门所在一侧的墙上，位于洗衣机上方。上面有一个盆、一条毛巾和化妆品。
+lazienka.niska_szafka.name = 带置物架的矮柜
+lazienka.niska_szafka.short = 矮柜
+lazienka.niska_szafka.desc = 靠着右侧的墙，在洗衣机和马桶之间。架子上有一条毛巾、一个盒子和化妆品，上方有一幅小画。
+lazienka.suszarka.name = 毛巾架
+lazienka.suszarka.short = 毛巾架
+lazienka.suszarka.desc = 管状，挂着一条白毛巾，在入口对面的墙上，下方有一个矮架子。
+lazienka.kratka.name = 通风口
+lazienka.kratka.short = 通风口
+lazienka.kratka.desc = 很大，位于右侧墙面较低处，由四颗螺丝固定。
+
+# --- sypialnia ---
+sypialnia.lozko.name = 床
+sypialnia.lozko.short = 床
+sypialnia.lozko.desc = 大号双人床，有枕头，床头板在窗户下面。
+sypialnia.lawka.name = 床尾的长凳
+sypialnia.lawka.short = 长凳
+sypialnia.lawka.desc = 矮而柔软，带一个靠垫。旁边的地板上摆着鞋。
+sypialnia.szafka_nocna.name = 床头柜
+sypialnia.szafka_nocna.short = 床头柜
+sypialnia.szafka_nocna.desc = 在床头板旁边，靠衣柜一侧。上面有一盏台灯和一个闹钟。
+sypialnia.lustro.name = 落地镜
+sypialnia.lustro.short = 落地镜
+sypialnia.lustro.desc = 高，靠着窗户所在的墙，在床头柜和衣柜之间。镜子里什么也照不出来。
+sypialnia.szafa.name = 衣柜
+sypialnia.szafa.short = 衣柜
+sypialnia.szafa.desc = 高，有两扇门，靠着入口右侧的墙，在靠窗的角落里。侧面挂着一套校服。
+sypialnia.kosz.name = 衣柜旁的篮子
+sypialnia.kosz.short = 篮子
+sypialnia.kosz.desc = 高高的，放在地板上，在衣柜和梳妆台之间。
+sypialnia.toaletka.name = 带镜子的梳妆台
+sypialnia.toaletka.short = 梳妆台
+sypialnia.toaletka.desc = 靠着入口右侧的墙，在篮子和扶手椅之间。上面有化妆品、一盏灯和一个插着花的小花瓶。
+sypialnia.taboret.name = 梳妆台旁的凳子
+sypialnia.taboret.short = 凳子
+sypialnia.taboret.desc = 圆形的，在梳妆台前面。
+sypialnia.biurko.name = 带电脑的书桌
+sypialnia.biurko.short = 书桌
+sypialnia.biurko.desc = 靠着窗户所在的墙，在入口左侧的角落。有显示器、键盘、鼠标、耳机和一盏灯。旁边有一个垃圾桶，上方有置物架。
+sypialnia.krzeslo.name = 书桌椅
+sypialnia.krzeslo.short = 书桌椅
+sypialnia.krzeslo.desc = 带靠背，在书桌前面。
+sypialnia.szafka_waska.name = 靠厨房墙的窄柜
+sypialnia.szafka_waska.short = 窄柜
+sypialnia.szafka_waska.desc = 靠着入口左侧的墙，大约在房间中段。旁边的地板上放着一些箱子，更靠近门；上方挂着一幅小画。
+sypialnia.stolik.name = 带灯的小圆桌
+sypialnia.stolik.short = 小圆桌
+sypialnia.stolik.desc = 靠着门所在的墙，在放着包的小推车和长斗柜之间。
+sypialnia.szafka_rog.name = 扶手椅旁的转角柜
+sypialnia.szafka_rog.short = 转角柜
+sypialnia.szafka_rog.desc = 矮，在入口右侧的角落，在扶手椅旁边。上面放着一盆盆栽。
+sypialnia.szafka_torby.name = 放着包的推车
+sypialnia.szafka_torby.short = 放着包的推车
+sypialnia.szafka_torby.desc = 白色，带轮子，有三层置物架，靠着门所在的墙，在转角柜旁边。上面放着一个手提包和一个书包。
+sypialnia.okno.name = 床上方的窗户
+sypialnia.okno.short = 窗户
+sypialnia.okno.desc = 带窗帘，在床头板上方。窗台上有一个泰迪熊、一盆盆栽和一台小风扇。
+
+# --- salon ---
+salon.kanapa.name = 大沙发
+salon.kanapa.short = 大沙发
+salon.kanapa.desc = 浅色，带靠垫，在客厅中央，面向电视。
+salon.kanapa_kuchnia.name = 靠厨房墙的沙发
+salon.kanapa_kuchnia.short = 靠厨房墙的沙发
+salon.kanapa_kuchnia.desc = 绿色，带条纹靠垫，在卧室门和厨房门之间。
+salon.fotel.name = 扶手椅
+salon.fotel.short = 扶手椅
+salon.fotel.desc = 大，在角落里，靠近卫生间的门。
+salon.lampa.name = 落地灯
+salon.lampa.short = 落地灯
+salon.lampa.desc = 高，在扶手椅和卫生间的门之间。
+salon.stolik.name = 茶几
+salon.stolik.short = 茶几
+salon.stolik.desc = 矮，在沙发和电视之间。上面放着两个游戏手柄、一个遥控器和几本书。
+salon.telewizor.name = 柜子上的电视机
+salon.telewizor.short = 电视机
+salon.telewizor.desc = 一台大电视放在靠窗那面墙的矮柜上，位于两扇窗户之间。柜子里有一台游戏机，电视上方有一个放着音箱的搁板，再高处有一个时钟。
+salon.okno_lazienka.name = 卫生间一侧的窗户
+salon.okno_lazienka.short = 卫生间一侧的窗户
+salon.okno_lazienka.desc = 带窗帘，面向电视时在电视右侧。
+salon.okno_kuchnia.name = 厨房一侧的窗户
+salon.okno_kuchnia.short = 厨房一侧的窗户
+salon.okno_kuchnia.desc = 带窗帘，面向电视时在电视左侧。
+salon.pufa.name = 窗下的脚凳
+salon.pufa.short = 脚凳
+salon.pufa.desc = 柔软，在厨房一侧的窗户下面。
+salon.regal.name = 书柜
+salon.regal.short = 书柜
+salon.regal.desc = 高，在卫生间一侧窗户下方的角落里，塞满了书和活页夹。
+salon.stolek.name = 书柜旁的矮凳
+salon.stolek.short = 矮凳
+salon.stolek.desc = 在书柜旁边。上面有一个藤编盒子和一盆盆栽。
+salon.komoda.name = 靠卫生间墙的斗柜
+salon.komoda.short = 斗柜
+salon.komoda.desc = 在书柜和卫生间的门之间。上方有一个放着植物的架子，旁边有几幅小画。
+salon.roslina_okno.name = 窗下放着花瓶的小桌
+salon.roslina_okno.short = 放着花瓶的小桌
+salon.roslina_okno.desc = 小，圆形，在卫生间一侧的窗户下面。花瓶里插着几根枝条。
+salon.roslina_pufa.name = 脚凳旁的高株植物
+salon.roslina_pufa.short = 高株植物
+salon.roslina_pufa.desc = 种在花盆里，在厨房一侧的窗户下面，紧挨着脚凳，更靠近卧室门。
+salon.szafka_kanapa.name = 沙发旁带灯的柜子
+salon.szafka_kanapa.short = 沙发旁的柜子
+salon.szafka_kanapa.desc = 矮，在大沙发一端旁边，靠卫生间一侧。
+salon.szafka_fotel.name = 扶手椅旁带盆栽的柜子
+salon.szafka_fotel.short = 扶手椅旁的柜子
+salon.szafka_fotel.desc = 矮，上面放着盆栽，靠着扶手椅和玄关之间的墙。
+salon.szafka_mala.name = 厨房门旁带灯的小柜子
+salon.szafka_mala.short = 带灯的小柜子
+salon.szafka_mala.desc = 上面有一盏灯和几本书，紧挨着厨房门，在窗户一侧。
+salon.szafka_dluga.name = 厨房门旁带盆栽的长柜
+salon.szafka_dluga.short = 带盆栽的长柜
+salon.szafka_dluga.desc = 矮，靠着玄关一侧的墙，在通往玄关的过道和厨房门旁的角落之间。上面放着一盆盆栽和一幅带框的画，上方高处有一台空调。
+
+# --- kuchnia ---
+kuchnia.regalik.name = 阶梯式架子
+kuchnia.regalik.short = 阶梯式架子
+kuchnia.regalik.desc = 矮，呈阶梯状，放着书，靠着入口左侧的墙，在放着泰迪熊的箱子和窗下的凳子之间。
+
+# --- salon ---
+salon.szafa.name = 玄关里的衣柜
+salon.szafa.short = 玄关里的衣柜
+salon.szafa.desc = 高，嵌入式，在鞋柜对面。
+salon.szafka_buty.name = 鞋柜
+salon.szafka_buty.short = 鞋柜
+salon.szafka_buty.desc = 在玄关里。柜子上和旁边有鞋、盒子、一盏灯和一盆盆栽。
+salon.wieszak.name = 挂着衣服的衣帽架
+salon.wieszak.short = 挂着衣服的衣帽架
+salon.wieszak.desc = 在正门旁的墙上，上面挂着衣服。下面有一个伞架。
+salon.skrzynka.short = 配电箱
+salon.skrzynka.desc = 带翻盖，在正门旁的墙上，大约在胸口高度。
+
+# --- kuchnia ---
+kuchnia.kuchenka.name = 炉灶
+kuchnia.kuchenka.short = 炉灶
+kuchnia.kuchenka.desc = 带烤箱，在厨房最里面靠右的角落，上方有抽油烟机。炉头上放着一个水壶。
+kuchnia.blat.name = 带柜子的厨房台面
+kuchnia.blat.short = 带柜子的台面
+kuchnia.blat.desc = 长，靠着入口对面的墙，从炉灶延伸到冰箱。靠炉灶那一段的上方有吊柜。台面上有一块砧板和一个小花瓶。
+kuchnia.zlew.name = 窗下的水槽
+kuchnia.zlew.short = 水槽
+kuchnia.zlew.desc = 嵌在台面里，位于窗户下方，带水龙头。
+kuchnia.wyspa.name = 厨房岛台
+kuchnia.wyspa.short = 厨房岛台
+kuchnia.wyspa.desc = 带柜子的独立台面，在窗下台面和餐桌之间。上面有一盘苹果，靠炉灶一侧的末端有一个垃圾桶。
+kuchnia.lodowka.short = 冰箱
+kuchnia.koszyki.name = 放着蔬菜篮的小置物架
+kuchnia.koszyki.short = 放着篮子的小置物架
+kuchnia.koszyki.desc = 矮，在冰箱旁边，位于窗户下方。旁边有一个木箱。
+kuchnia.taboret_okno.name = 冰箱旁窗下的凳子
+kuchnia.taboret_okno.short = 凳子
+kuchnia.taboret_okno.desc = 在窗户下方，离冰箱不远。
+kuchnia.stol.name = 带四把椅子的桌子
+kuchnia.stol.short = 带椅子的桌子
+kuchnia.stol.desc = 一张铺着粉色桌布、放着盐瓶的厨房餐桌，在厨房靠前部分的中间。周围有四把椅子，两条长边各两把。
+kuchnia.szafka_okno.name = 桌旁窗下的柜子
+kuchnia.szafka_okno.short = 窗下的柜子
+kuchnia.szafka_okno.desc = 矮，在窗户下方，上面有一个插着玫瑰的花瓶。旁边有一个装着泰迪熊的箱子和一盆大盆栽。
+kuchnia.telewizor.name = 柜子上的小电视
+kuchnia.telewizor.short = 小电视
+kuchnia.telewizor.desc = 放在铺着蕾丝桌垫的柜子上，靠着门所在的墙，在入口左侧。旁边有一盆盆栽，上方有一个放着书的架子。
+kuchnia.szafka_lampka.name = 靠右墙带灯的柜子
+kuchnia.szafka_lampka.short = 放着台灯的柜子
+kuchnia.szafka_lampka.desc = 靠着入口右侧的墙，在放着盆栽的凳子后面。旁边有一个箱子。
+kuchnia.taboret_doniczka.name = 放着盆栽的凳子
+kuchnia.taboret_doniczka.short = 放着盆栽的凳子
+kuchnia.taboret_doniczka.desc = 靠着入口右侧的墙，离门不远。上面放着一盆盆栽。
+kuchnia.okno_zlew.name = 水槽上方的窗户
+kuchnia.okno_zlew.short = 水槽上方的窗户
+kuchnia.okno_lodowka.name = 冰箱旁的窗户
+kuchnia.okno_lodowka.short = 冰箱旁的窗户
+kuchnia.okno_lodowka.desc = 带窗帘，在入口左侧的墙上，离冰箱不远。
+kuchnia.okno_stol.name = 桌旁的窗户
+kuchnia.okno_stol.short = 桌旁的窗户
+kuchnia.okno_stol.desc = 带窗帘，在入口左侧的墙上，位于放着玫瑰的柜子上方。旁边墙上有一个放着书和时钟的小架子。
+
+# --- sypialnia ---
+sypialnia.dluga_szafka.name = 长斗柜
+sypialnia.dluga_szafka.short = 长斗柜
+sypialnia.dluga_szafka.desc = 靠着门所在的墙，在床的对面。上面有一个插着玫瑰的花瓶，上方有一个放着录音机和书的架子，更高处有一个时钟。
+sypialnia.stolik_karty.name = 放着纸牌的矮桌
+sypialnia.stolik_karty.short = 矮桌
+sypialnia.stolik_karty.desc = 方形，在地毯上，在长斗柜和床尾的长凳之间。上面放着纸牌和一个筹码。
+sypialnia.fotel.name = 带靠垫的扶手椅
+sypialnia.fotel.short = 扶手椅
+sypialnia.fotel.desc = 大，靠着入口右侧的墙，在转角柜和梳妆台之间。上面放着一个靠垫。
+sypialnia.polka.name = 门旁的墙上搁架
+sypialnia.polka.short = 门旁的搁板
+sypialnia.polka.desc = 在入口左侧的墙上，刚进门不远，大约与视线同高。上面放着箱子和书，上方有一幅小画。

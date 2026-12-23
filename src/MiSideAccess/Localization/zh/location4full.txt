@@ -1,0 +1,92 @@
+# MiSide Access: built-in English texts, table "location4full" (Scenes\Location4\Location4Strings.cs (Full)).
+# Full-game variants; a key here wins over the same key in location4.
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.fragment = 迷你房子|迷你房子|迷你房子
+
+# --- b ---
+b.stay_jump = 米塔惊讶地跳了起来。
+b.stay_hand = 米塔牵起你的手。
+b.stay_blush = 米塔脸红了。
+b.stay_click = 米塔打了两个响指；她手中闪过火花。
+b.stay_change = 画面像电视换台一样发出嘶嘶声，并闪过粉色。房间消失了：从上方能看到星空中的一座迷你房子，里面是你和米塔两个小小的身影，在卧室的衣柜旁。音乐变了。
+
+# --- fr ---
+fr.b_tv = 客厅里，米塔坐在沙发上，面前的电视开着。
+fr.b_sit = 你在米塔身旁的沙发上坐下，面对着电视。
+fr.b_phone = 镜头越拉越远；房子原来是手机屏幕上的一幅画面。音乐渐渐消失。
+fr.b_phone_away = 手机屏幕暗了下来，房子消失了；手机转了个方向，飘远、缩小，直到不见。
+fr.b_star = 黑色屏幕中央闪过一颗小星星。
+fr.b_finish_tail = 马上返回菜单。
+fr.finish = 黑色屏幕上弹出一个窗口，“{0}”：{1}
+fr.intro = 按 Shift+Home 会让你的小身影走向沙发旁的粉色标记。也可以用方向键或 W、S、A、D 按屏幕方向操控；Page Up 和 Page Down 浏览列表，F1 播报你的位置。
+fr.room_bedroom = 在卧室里
+fr.room_kitchen = 在厨房里
+fr.room_living = 在客厅里
+fr.room_bath = 在卫生间里
+fr.right = {0}向右
+fr.left = {0}向左
+fr.up = {0}向上
+fr.down = {0}向下
+fr.here = 就在你旁边
+fr.item = {0}：{1}，{2}。
+fr.t_marker = 沙发旁的粉色标记
+fr.d_marker = 客厅里，沙发旁的地板上有一个闪烁的粉色标记。你走到那里时，游戏会让你自己坐下。
+fr.t_mita = 米塔
+fr.d_mita_walks = 米塔正走向客厅。
+fr.d_mita_sits = 米塔正坐在电视前的沙发上。
+fr.t_tv = 电视机
+fr.d_tv = 客厅里的电视，开着。
+fr.hold_walk = 你用方向键或 W、S、A、D 操控小身影；按 Shift+Home 让它走向标记。
+fr.hold_scene = 现在不需要按任何键；游戏会自己返回菜单。
+fr.controls = 方向键或 W、S、A、D：小身影在屏幕上朝对应方向行走。Shift+Home：走向标记，再按一次停止。Page Up 和 Page Down：目标列表，Home：选中的目标，End：目标描述。F1 或 B：你的位置；F2：选中的目标；F3：整个画面；F4：游戏在等待什么。
+fr.f1 = 你在房子里，{0}。标记：{1}。
+fr.no_marker = 看不见
+fr.view = 从上方俯视迷你房子：左上角是带衣柜的卧室，下面是厨房，中间是带沙发和电视的客厅，右边是卫生间。
+fr.you = 你：{0}。
+fr.mita_walks_at = 米塔正在走：{0}。
+fr.mita_sits_at = 米塔正坐在沙发上：{0}。
+fr.marker_at = 沙发旁的粉色标记：{0}。
+fr.tv_on = 电视开着。
+fr.f4 = 游戏在等你走到沙发旁闪烁的粉色标记处，米塔会在那里坐下。
+fr.scene_sit = 你正坐在米塔身旁的沙发上，面对着电视。
+fr.scene_phone = 房子在手机屏幕上；不需要按任何按键。
+fr.where = 你在房子里，{0}。
+fr.stop = 你停下了。
+fr.go = 正在走向标记。
+fr.stuck = 走不过去；请用方向键。
+fr.no_path = 现在不能自动行走。
+fr.wall = 墙。
+fr.after_walk = 标记：{0}。
+
+# --- p ---
+p.intro = 溜冰场。自动领航会替你玩：它像 W、S、A、D 一样推动企鹅。按 Shift+Home 停止或恢复自动领航。连按两次 F1：声音说明。
+p.intro_manual = 溜冰场。W、S、A 和 D 推动企鹅；按 Shift+Home 开启自动领航。连按两次 F1：声音说明。
+p.auto_on = 自动领航正在玩：它会自己推动企鹅。按 Shift+Home 停止。
+p.auto_off = 自动领航已停止：你用 W、S、A 和 D 推动企鹅。按 Shift+Home 再次开启。
+p.auto_map1 = 自动领航会替你玩这张地图。
+p.auto_map = 自动领航也会玩这张地图。
+
+# --- tv ---
+tv.penguin_cloth_retry = 要获得收集用服装，需要在一次游戏过程中赢下两张地图，而电视不会让你重玩这个游戏。想再试一次，请从头读取这一章：读取游戏，第3项。
+
+# --- nr ---
+nr.penguins = 注意：电视上还有一场能赢取收集用服装的雪球游戏在等你。矮桌上的纸牌会结束自由活动时间，并在本章余下时间里让电视手柄不能用；请先玩那场游戏。
+
+# --- f ---
+f.intro = 格斗。A 向左，D 向右，W 跳跃，S 下蹲，E 踢腿；按 Shift+Home 开启自动领航。连按两次 F1：声音说明。
+f.intro_auto = 格斗。自动领航会替你战斗。按 Shift+Home 停止或恢复自动领航。连按两次 F1：声音说明。
+f.auto_on = 自动领航正在战斗。按 Shift+Home 停止。
+f.auto_off = 自动领航已停止：现在由你战斗。按 Shift+Home 再次开启。
+f.auto_round = 第{0}回合，自动领航正在战斗。
+f.auto_key = 按 Shift+Home 开启替你战斗的自动领航。
+f.auto_key_stop = 自动领航正在战斗；按 Shift+Home 或任意格斗按键可停止。
+f.legend = {0}：从侧面观看的格斗，你在左边，米塔在右边。A 或左方向键：向左，D 或右方向键：向右。W 或上方向键：跳跃，S 或下方向键：按住下蹲，E 或空格：踢腿。模组的声音代表米塔，从她那一侧传来：站着时音高，蹲下时音低，跳跃时更高。她离得越近，滴答声越快；变成持续音说明你的踢腿能碰到她。啪的一声：她的踢腿，从上方来时更亮，从下方来时更暗。两个升调：你打中了她。咚的一声：她打中了你。嘶嘶声：紧挨着你有一堵墙。一回合中模组保持安静；按 F1 播报米塔的位置。
+
+# --- fr ---
+fr.and = " 和 "

@@ -1,0 +1,211 @@
+# MiSide Access: built-in English texts, table "location10" (Scenes\Location10\Location10Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+room.salon1 = 客厅
+room.salon1.gen = 客厅
+room.salon1.ins = 客厅
+room.sypialnia2 = 昏暗的卧室
+room.sypialnia2.gen = 昏暗的卧室
+room.sypialnia2.ins = 昏暗的卧室
+room.salon2 = 昏暗的客厅
+room.salon2.gen = 昏暗的客厅
+room.salon2.ins = 昏暗的客厅
+room.korytarz = 带台阶的走廊
+room.korytarz.gen = 带台阶的走廊
+room.korytarz.ins = 带台阶的走廊
+room.automat = 街机厅
+room.automat.gen = 街机厅
+room.automat.ins = 街机厅
+room.sypialnia4 = 卧室
+room.sypialnia4.gen = 卧室
+room.sypialnia4.ins = 卧室
+
+t.mita = 短发米塔
+
+d.mita = 一位米塔，但不是你认识的那位：深色短发垂到脖子，戴着红色发箍。穿着很像：红色毛衣、蓝色百褶裙、红色长袜。
+
+a.mita_stands = 站着
+a.mita_cabinet = 坐在柜子上
+a.mita_sits = 坐在梯子上
+a.no_talk = 你现在不能和她说话。
+
+oi.automat = 街机
+
+d.automat = 靠墙放着的大街机：屏幕装在粉色霓虹边框里，下方有按钮，右侧有一个红色小拉杆。
+
+oi.cartridge = 卡带
+oi.flash = U 盘
+
+nr.arcade = 提示：还留在第一个客厅里，门边角落书柜的高处：{0}。去玩街机之前先回去拿：你赢了之后，那个客厅就会消失。
+nr.exit4 = 提示：就在这儿，右边带镜子的那张小桌子旁：{0}。一旦穿过出口门，就回不了卧室了。
+
+oi.board = 板子上的画
+
+t.board = 黑板
+
+d.board = 墙上的黑板，上面有粉笔字。
+
+t.figures = 黑暗中的身影
+
+d.figures_mitas = 黑暗里站着许多像米塔的身影；你一靠近，它们就深深低下头，把双手叠在下巴下面。
+d.figures_dolls = 黑暗里站着脖子骨骼外露的光头假人，遍布整个客厅。
+
+t.chair_figure = 椅子上的假人
+
+d.chair_figure = 一个关节外露的光头假人坐在衣柜前的椅子上；它头向后仰，双手叠放在膝盖上。
+
+t.standing_figure = 站着的假人
+
+d.standing_figure = 床旁站着一个假人，之前另一个假人坐过的地方。
+
+door.back = 你身后的门
+
+d.door_back = 你进来的那扇门；关着。
+
+door.side = 墙上的门
+
+d.door_side = 客厅墙上的门；关着。
+
+door.ajar = 虚掩的门
+
+d.door_ajar = 客厅尽头的门虚掩着；有什么东西不让你过去。
+
+door.locked_side = 门关着。
+door.locked_corridor = 通往楼梯的门关着。
+
+item.flashlight = 手电筒
+
+b.nosave = 这个场景不会存档。如果你在结束前退出，继续会把你带回上一个场景，也就是有工厂的那个场景的开头；最好一口气玩完。
+
+pause.nosave = 这个场景不会存档：退出后，继续会把你带回上一个场景的开头
+
+b.start = 一个和你熟悉的房子里的客厅很像的客厅，只是安静，而且半暗；只有风扇旁的吸顶灯亮着。
+b.flashlight = 你手里拿着手电筒。
+b.flashlight_off = 你收起了手电筒。
+b.dark_bedroom = 一间昏暗的卧室，冷得你呼出的气都变成白雾。黑暗里站着许多像米塔的身影。
+b.mitas_hide = 在手电筒的光柱里，一个像米塔的身影深深低下头，把双手叠在下巴下面。
+b.dark_salon = 昏暗的客厅。这里也站着像米塔的身影。房间尽头，一扇门虚掩着。
+b.mita_jump = 短发米塔直接跳到了你面前。
+b.dolls = 黑暗的客厅里现在站着脖子骨骼外露的光头假人。
+b.corridor = 门后是一条狭窄的走廊；陡峭的台阶向上延伸。
+b.automat_room = 楼上的一个小房间。正前方是一台粉色霓虹的街机，旁边堆着箱子；左边是黑板，右边是梯子。
+b.look_done = 你转过身。
+b.bedroom4 = 一间亮着灯的卧室。门在你身后砰地关上。稍微偏左的椅子上坐着一个光头假人。
+b.attack = 假人从椅子上扑向你，把你的手臂抓得鲜血淋漓。你用双手把它推回椅子上。
+b.attack_after = 椅子上的假人不见了。另一个假人站在了它的位置。
+
+arc.enter = 街机里有一个游戏。你拉了一下侧面的红色小拉杆；屏幕亮起，游戏开始加载。
+arc.exit = 街机屏幕暗了下来。你把手从按钮上移开。
+
+mm.enter = 街机屏幕上的游戏用鼠标玩；模组会给你一个物品列表。Page Up 和 Page Down 选择物品，Home 朗读名称，End 描述物品，回车使用物品。当游戏等待点击时，回车推进文本。F1：视野里有什么，F4：灯光。按右 Ctrl 静音语音。Esc 打开这个游戏的菜单；从那里离开会清除进度和教程。
+mm.hold = 你正在玩街机：Page Up 和 Page Down 选择物品，回车使用，F1 说出视野里有什么。
+mm.controls = Page Up 和 Page Down：物品；Home：名称；End：描述；回车：使用，或阅读下一段文本。F1：视野里有什么，F4：灯光。按右 Ctrl 静音语音。Esc：这个游戏的菜单，其中的退出会清除进度。
+mm.none = 现在这里什么都用不了。
+mm.not_now = {0}：现在用不了。
+mm.item = {0}，第 {1} 项，共 {2} 项
+mm.menu_open = 这个游戏的菜单已打开：W 和 S 或方向键选择，E 确认，Esc 关闭。
+mm.next = 下一步。
+mm.busy = 正在等待上一个动作完成。
+mm.exit_note = 注意：这个游戏的进度和教程将会丢失
+mm.monitor = 显示器：{0}
+mm.speak = {0}
+mm.click_more = 回车：下一步。
+mm.pulse = 闪烁中：{0}。
+mm.lamp_up = 一盏绿灯亮起。绿灯：4 盏中有 {0} 盏亮着。
+mm.lamp_down = 一盏绿灯熄灭，一盏红灯闪烁。绿灯：4 盏中有 {0} 盏亮着。
+mm.lamps = 绿灯：4 盏中有 {0} 盏亮着。
+mm.tutorial = 教程已开启。
+mm.arrive = 窗户后面出现了一个原型。
+mm.red = 原型的眼睛发出红光。
+mm.stands = 原型站在窗户后面。
+mm.view_empty = 窗户后面什么也没有。
+mm.view_proto = 窗户后面站着一个原型：金棕色的假人，关节深色，眼睛圆而黑。
+mm.view_mita = 窗户后面站着米塔。
+mm.view_red = 窗户后面站着一个红眼睛的原型。
+mm.view_monitor = 显示器：{0}
+mm.view_monitor_empty = 显示器上没有文字。
+mm.view_tape_desk = 桌上放着一张数据胶片。
+mm.view_tape_on = 胶片放在定位板上。
+mm.view_box = 地板上放着一箱衣服。
+mm.no_reaction = 没有明显反应。
+
+el.monitor = 显示器
+
+eld.monitor = 左边的显示器。回车放大或缩小。
+
+el.window = 窗户
+
+eld.window = 正前方的窗户，后面是原型的位置。回车放大或缩小。
+
+el.scanner = 扫描仪
+
+eld.scanner = 中间、窗户下方低处的扫描仪按钮。
+
+el.tape = 数据胶片
+
+eld.tape = 桌上透明胶片，上面有点和线的图案。回车把它放到定位板上。
+
+el.pattern = 定位板
+
+eld.pattern = 桌上带点和线的定位板；胶片放在它上面。
+
+el.emo1 = 带爱心笑脸的按钮
+
+eld.emo1 = 左侧按钮列，顶部：爱心笑脸。
+
+el.emo2 = 带哭脸的按钮
+
+eld.emo2 = 左列，中间：带泪滴的哭脸。
+
+el.emo3 = 带脸红表情的按钮
+
+eld.emo3 = 左列，底部：脸红的笑脸。
+
+el.act1 = 带向上箭头的按钮
+
+eld.act1 = 右侧按钮列，顶部：向上箭头。
+
+el.act2 = 带弯曲箭头的按钮
+
+eld.act2 = 右列，中间：弯曲箭头。
+
+el.act3 = 带向下箭头的按钮
+
+eld.act3 = 右列，底部：向下箭头。
+
+el.lever_up = 拉杆向上
+
+eld.lever_up = 最右边的拉杆。回车把它向上推。
+
+el.lever_down = 拉杆向下
+
+eld.lever_down = 最右边的拉杆。回车把它向下拉。
+
+el.box = 一箱衣服
+
+eld.box = 从舱口掉下来的一箱衣服。回车把它递给窗户后面的身影。
+
+r.zoom_in = 视野放大。
+r.zoom_out = 视野退回。
+r.scan = 窗户后面一盏红灯闪烁；原型被扫描了。
+r.scan_empty = 扫描仪闪烁。
+r.love = 原型上方出现红色爱心。
+r.sad = 原型头旁出现一滴蓝色眼泪。
+r.shy = 原型脸颊上泛起粉红色红晕。
+r.handsup = 原型举起双手。
+r.rotate = 原型原地转了一整圈。
+r.sit = 原型坐了下来。
+r.tape_match = 定位板上的胶片：所有点和线都吻合。
+r.tape_diff = 定位板上的胶片：五个点吻合，一个不吻合。
+r.tape_back = 胶片回到桌上。
+r.lever_up = 压机压在原型身上。
+r.box_falls = 一箱衣服从舱口掉下来。
+r.dressed = 压机升起；米塔现在站在窗户后面，穿着白色内衣，赤着脚。
+r.lever_down = 一扇活板门打开；原型掉了下去。
+r.lever_fail = 拉杆纹丝不动。
+r.box_ok = 你把箱子递了过去。窗户后面的身影接过箱子，离开了。
+r.box_fail = 箱子掉到了地板上。

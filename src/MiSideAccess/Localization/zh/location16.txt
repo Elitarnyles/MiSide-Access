@@ -1,0 +1,20 @@
+# MiSide Access: built-in English texts, table "location16" (Scenes\Location16\Location16Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+room.pokoj = 房间|房间|房间
+b.enter = 你醒过来，头靠在书桌上，在自己的房间里。你环顾四周；架子上的时钟显示晚上六点二十。
+s.phone = 你从书桌上拿起手机。屏幕底部的图标中，有这款游戏的图标，上面是米塔的脸。
+b.delete = 你用一根手指按住游戏图标，再按下垃圾桶。图标旋转、缩小，然后消失了。
+b.drop = 你把手机屏幕朝下放在书桌上。
+b.slow = 一切都慢了下来，仿佛时间正在停止。
+b.last = 画面定格。游戏结束，把你带回了菜单。
+f1.wake = 你的房间。你正在醒来；游戏正在移动你。
+f1.wait = 你的房间，晚上六点二十。你拿着手机；游戏正在等待按 E：{0}。
+f1.wait_plain = 你的房间，晚上六点二十。你拿着手机；游戏正在等待按 E。
+f1.delete = 你的房间。你正在从手机上删除游戏；游戏正在移动你。
+f1.slow = 你的房间。一切都慢了下来；片刻之后游戏就会回到菜单。
+pause.note = 这个场景不会保存任何进度。

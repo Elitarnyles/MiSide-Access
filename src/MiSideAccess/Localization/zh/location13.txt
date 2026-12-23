@@ -1,0 +1,178 @@
+# MiSide Access: built-in English texts, table "location13" (Scenes\Location13\Location13Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.pokoj = 核心房间|核心房间|核心房间
+room.korytarz = 走廊|走廊|走廊
+
+# --- oi ---
+oi.talk = 和米塔交谈
+oi.pc = 游戏机
+
+# --- d ---
+d.pc = 入口正前方平台上有一台游戏机：深色显示器中间有一块带绿色边框的屏幕。按回车使用。
+
+# --- oi ---
+oi.sofa = 沙发
+
+# --- d ---
+d.sofa = 角落里、镜子旁边有一张矮沙发，上面放着两个条纹靠垫。按回车坐下。
+
+# --- oi ---
+oi.cartridge = 卡带（可选）
+
+# --- d ---
+d.cartridge = 可选：一张收集用卡带，和前面的场景一样。
+
+# --- oi ---
+oi.door16 = 门
+
+# --- d ---
+d.door16 = 就是米塔离开时走的那扇门，现在虚掩着；从门缝里能看到一间昏暗的房间，里面有一张小桌子。按回车打开。
+
+# --- t ---
+t.drawing = 显示器旁的画
+
+# --- d ---
+d.drawing = 一幅白色线条的手绘画，平放在核心右侧倒下的显示器旁，和平台一样高。画上是十四个圆圈由线条相连的布局，和游戏机的登录界面一样。其中三个圆圈被涂满：最左上方的一个、中间下方的一个，以及中间右侧的分叉。
+d.mita = 她看起来和前面场景里的米塔一样：深色长发，戴红色发夹，穿红毛衣、蓝裙子和顶端有条纹的红色长袜。
+
+# --- a ---
+a.mita_wall = 站在入口的另一侧，手放在红色线条上
+a.no_talk = 你现在不能和她说话。
+
+# --- d ---
+d.talk_icon = 她头顶上方悬浮着一个交谈图标：按回车打开提问选项。
+
+# --- b ---
+b.enter = 门口站着米塔；她抓住你的手，把你拉了进去。
+b.hit_door = 有什么东西撞上了关着的门。
+b.ring = 戒指亮起光芒；上面的文字从 {0} 变成了 {1}。
+b.ring_plain = 戒指亮了起来。
+
+# --- s ---
+s.room = 一个小房间：有沙发、衣柜和镜子。门对面是一个宽阔的入口，横着颤抖的红线；入口旁边站着米塔。
+
+# --- b ---
+b.entry = 一个昏暗的大厅，到处都是机器，笼罩在红光中。天花板下方有一个圆形舱室，一条光着的腿从里面垂下来。
+b.core = {0}天花板下方的舱室里，一个人影升了起来。
+b.core_seen = {0}天花板下方的舱室里坐着一个像裸体人偶一样的身影，用一只发光的眼睛看着你。
+b.drawing = {0}倒下的显示器旁边放着一幅白色线条的画。
+b.mita_exit = 米塔走出去，关上了门。
+b.sit = 你在沙发上坐下。
+b.sleep = 画面变黑，你睡着了。
+b.wake = 你在沙发上醒来。
+b.door_ajar = {0}门虚掩着。
+
+# --- s ---
+s.small_figure = 米塔面前出现一个小小的身影，绕着圈跑。
+s.zoom = 画面拉近到核心中那个人影的头部。
+
+# --- c ---
+c.intro = 你在游戏机前。用游戏按键操作：方向键移动，E 或空格确认，在字符输入框之外回车也可以。F1 朗读整个屏幕。你不能随时离开。在十秒内连按两次 Shift+Enter：自动领航会完成游戏在这里要求的内容；按 Shift+Home 停止或恢复自动领航。
+c.hold = 游戏机：方向键，E 或空格；在字符输入框之外回车也可以。F1 朗读整个屏幕。
+c.back = 这里按退格没有作用；退格只在字符输入框里删除字符。
+c.input_keys = 字符输入框：按数字行上的数字直接输入，退格删除，回车确认整个输入框。左右方向键选择屏幕上的按钮，按 E 或空格按下按钮。
+c.no_sphere = 那里没有圆圈。
+c.list_end = 列表末尾。
+c.no_change = 没有变化。
+c.screen = 屏幕：{0}
+c.entry = 登录界面：十四个圆圈由线条相连。光标停在：{0}。
+c.graph = 从中心圆圈伸出四条线。向左连到中心左侧的圆圈，从那里又分出两条线：向上连到左上方，再连到最左上方；向下连到左下方，再连到最左下方。向上连到中心上方的圆圈，再连到顶部的一个。向下连到中心下方的圆圈，再连到底部的一个。向右连到分叉，从分叉伸出两条线，分别连到中间右侧和右上方；右上方连到最右侧，最右侧又连到中间右侧。
+c.sphere = {0}，{1}。
+c.lit = 已点亮
+c.unlit = 未点亮
+c.nb = {0}：{1}
+c.nb_right = 右
+c.nb_left = 左
+c.nb_up = 上
+c.nb_down = 下
+c.lit_count = 已点亮的圆圈：{0}。
+c.lit_list = 已点亮：{0}。
+c.fail = 登录错误。游戏会让你离开游戏机。
+c.folders = 文件夹。已选中：{0}。物品：{1}。
+c.folder_item = {0}。
+c.input = 字符输入框：{0}。按钮：{1}。
+c.input_wait = 字符输入框正在等待；游戏还不让你输入。
+c.typed = 已输入：{0}。
+c.btn_digit = 数字 {0}
+c.btn_back = 删除
+c.btn_enter = 确认
+c.empty = 空
+c.comma = 逗号
+c.game = 游戏机上的街机游戏（可选）：左右方向键移动，E 或空格射击。按住 Q 返回文件夹。
+c.game_exit = 你回到了文件夹。
+c.game_exit_stopped = 你回到了文件夹。游戏机自动领航正在等待；连按两次 Shift+Enter 让它继续。
+c.game_exit_auto = 你回到了文件夹；游戏机自动领航继续运行。
+c.game_exit_paused = 你回到了文件夹。游戏机自动领航已停止；按 Shift+Home 恢复。
+c.auto_ask = 游戏机自动领航：在十秒内再按一次 Shift+Enter。
+c.auto_go = 自动领航会在游戏机上完成操作。按 Shift+Home 停止。
+c.auto_game = 你离开街机游戏后，游戏机自动领航就会启动：按住 Q。
+
+# --- ql ---
+ql.intro_auto = 游戏机上的街机游戏（可选）。自动领航会替你玩：移动并射击，直到打完所有波次。按 Shift+Home 停止或恢复自动领航。按住 Q 返回文件夹。
+ql.intro_manual = 游戏机上的街机游戏（可选）：左右方向键移动，E 或空格射击。按 Shift+Home 启动自动领航。按住 Q 返回文件夹。
+ql.auto_on = 自动领航正在玩：它移动并射击。按 Shift+Home 停止。
+ql.auto_off = 自动领航已停止：左右方向键移动，E 或空格射击。按 Shift+Home 再次启动。
+ql.lose = 你输了。游戏从第一波重新开始。
+ql.lose_auto = 你输了。自动领航从第一波重新开始。
+ql.win = 你赢了：所有波次已清完。按住 Q 返回文件夹。
+
+# --- c ---
+c.auto_never = 游戏机自动领航已在设置 PuzzleAutoSolve 中关闭。
+c.auto_done_lever = 自动领航已在确认界面完成操作。现在使用游戏机右侧的拉杆；过一会儿游戏会让你离开游戏机。
+c.flash_note = 收集用：这台游戏机里有一个 U 盘，在文件夹 {0} 里。趁现在还没有选择版本，把它拿走：一旦输入了编号，游戏机就会永久关闭。按 F1 重听。
+c.auto_flash_stop = 自动领航在版本被选中之前停了下来，因为这台游戏机里有一个收集用 U 盘，在文件夹 {0} 里。连按两次 Shift+Enter：自动领航会替你拿走它并继续。你也可以自己操作：用方向键移到那个文件夹，按回车，再用方向键移到 U 盘物品上，按回车。按 F1 重听。
+c.auto_flash_take = 自动领航拿走收集用 U 盘，然后继续。
+c.auto_flash_taken = U 盘已拿走并保存到收集品中。自动领航继续。
+c.auto_flash_fail = 自动领航没能拿走 U 盘，为了不丢失它而停下等待。请自己用方向键和回车拿走，或者连按两次 Shift+Enter 让自动领航再试一次。
+c.auto_flash_gone = U 盘物品已经不在游戏机里，游戏也没有把它保存到收集品中。自动领航正在等待；连按两次 Shift+Enter 会让它在没有 U 盘的情况下继续。
+c.auto_flash_input = 自动领航停在版本输入框前，因为游戏机里还有一个收集用 U 盘，而从这个输入框自动领航无法返回去拿。一旦输入了版本和编号，游戏机就会永久关闭，U 盘也会丢失。连按两次 Shift+Enter：自动领航仍然会输入。
+c.flash_folder_unknown = 带额外功能的那个
+c.auto_arcade_stop = 自动领航停在文件夹列表处，因为这台游戏机上的街机游戏还没有给你成就。游戏在文件夹 {0} 里：用方向键移到那个文件夹，按回车，再用方向键移到游戏上，按回车。{1} 在游戏里按住 Q 返回文件夹。连按两次 Shift+Enter：自动领航会跳过游戏继续。按 F1 重听。
+c.auto_arcade_here = 自动领航正在等待，因为这台游戏机上的街机游戏还没有给你成就。游戏就在这个列表里：用方向键移到它上面，按回车。{0} 在游戏里按住 Q 返回文件夹。连按两次 Shift+Enter：自动领航会跳过游戏继续。按 F1 重听。
+c.arcade_auto_on = 游戏里自动领航会替你玩到最后。
+c.arcade_auto_off = 游戏里按 Shift+Home 启动自动领航。
+c.auto_paused = 游戏机自动领航已停止；现在由你操作游戏机。按 Shift+Home 恢复。
+c.auto_resumed = 游戏机自动领航继续运行。按 Shift+Home 停止。
+c.auto_not_running = 游戏机自动领航现在没有运行。在十秒内连按两次 Shift+Enter 即可启动。
+c.log = 列表旁边滚动显示技术条目。按 F1 朗读最后两条。
+c.log_last = 列表旁边的最后几条：{0}。
+
+# --- circles of the login screen ---
+s1 = 中心
+s2 = 中心左侧
+s3 = 左上方
+s4 = 最左上方
+s5 = 左下方
+s6 = 最左下方
+s7 = 中心上方
+s8 = 顶部
+s9 = 中心下方
+s10 = 底部
+s11 = 中间右侧的分叉
+s12 = 中间右侧
+s13 = 右上方
+s14 = 最右侧
+
+# --- way ---
+way.arrived_mita = 你在米塔旁边。按 Shift+Enter 或对着她按回车，可以打开提问选项。
+way.arrived_zone = 你到了。
+way.arrived_pc = 你在游戏机前。按 Shift+Enter 或回车使用它。
+way.arrived_sofa = 你在沙发旁。按 Shift+Enter 或回车坐下。
+way.arrived_door = 你在门前。按 Shift+Enter 或回车打开它。
+way.wait_game = 游戏正在自动播完这一幕；你得等一下。
+way.wait_talk = 对话正在进行；你得等一下。
+
+# --- pause ---
+pause.note = 这个场景不保存进度：“继续”会回到上一个场景的开头，也就是房子的厨房。
+
+# --- t ---
+t.mita = 米塔
+
+# --- c ---
+c.sphere_n = "圆圈 "

@@ -1,0 +1,125 @@
+# MiSide Access: built-in English texts, table "settings" (Localization\SettingsStrings.cs).
+# Descriptions of the entries in MelonPreferences.cfg. {0} is the name of the key KeyItemRead, {1} of the key KeyUse.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+
+# --- General and diagnostics ---
+Enabled = 模组的语音朗读。false：模组不出声，但仍会写入日志。
+Language = 模组的语言。auto：与游戏内语言相同。pl 或 en：始终使用该语言。其他代码：使用文件夹 UserData/MiSideAccess/lang 中的语言包。
+AllowSapi = true：没有运行读屏软件时，模组使用 Windows 语音朗读。
+VerboseLogging = 详细日志。对提交错误报告很有帮助。
+LogKeys = 把按下的按键写入日志。对提交错误报告很有帮助。
+LogDir = 模组日志的文件夹。留空：UserData/MiSideAccess/logs。
+
+# --- Speech ---
+SpeechCharsPerSecond = 读屏软件的语速，单位为字符每秒。当模组重复你已经听过的内容时调高；有内容听不清时调低。
+SpeakHints = 关于按键的简短提示，在启动时和新界面出现时播报。
+SpeakRoles = 播报菜单项的类型，例如滑块。
+SpeakPositionInList = 播报在列表中的位置，例如第 5 项，共 10 项。
+SpeakerNameEveryLine = true：每句台词前都播报角色名。false：仅在说话者变化时播报。
+SpeakDialogueReady = 当一句台词播完且游戏等待按空格时播报提示。
+ReplaceEmoticons = 把游戏文本中的表情符号读成词语。
+SpeakSceneBeats = 简短描述能看到但听不到的内容。
+SpeakWorldTextAuto = true：模组自动朗读游戏世界中的文字。false：仅在你描述目标时朗读。
+SameTextsOnce = 重复的文本只朗读一次，并说明重复次数。
+DescribeFaces = 当附近角色的表情发生变化时播报。
+ReadOverheadTexts = 朗读游戏世界中短暂出现的文字。
+BackgroundChatter = 背景中的对话。background：仅在没播报其他内容时朗读。history：不朗读，只保留在历史记录中。thread：像主对话一样朗读。
+LoadingWarningEveryTime = true：每次加载时都播报加载界面的警告。false：每次启动游戏时只播报一次。
+TranslateUntranslated = 当波兰语游戏中出现英文文本时，模组补充波兰语翻译。仅对波兰语有效。
+ReadUntranslatedOriginal = 当波兰语游戏只显示问号而不是台词时，模组补充英文原文。
+
+# --- Character voices ---
+VoiceLineMode = 带配音录制的台词。auto：模组只播报名字，当配音语言与文本语言不同时才朗读整句。read：总是朗读整句。speaker：总是只播报名字。
+VoicedSpeakerName = 带配音台词前的名字。every：总是播报。change：说话者变化时播报。never：不播报名字。
+
+# --- Menu and phone ---
+WarnNewGameOverwrites = 开始新游戏会覆盖存档时播报提醒。
+ConfirmNewGame = 已有存档时，开始新游戏需要再按一次确认。
+PauseArrows = 在暂停菜单中可以使用方向键和回车。
+ParkMouseCursor = 把鼠标光标移到按钮之外，避免它改变当前选项。
+PhoneArrowsAsList = 在手机上，上下方向键可在项目之间移动。
+MinigameExitDoubleBackspace = 在手机上退出小游戏需要再按一次。
+
+# --- Walking ---
+DoorNamesFromStart = true：从一开始，门就以门后房间的名字命名。false：只有走过之后才显示房间名。
+SpeakAheadAfterTurn = 转弯后，播报正前方是什么。
+FollowMovingCharacter = true：当你走向正在移动的角色时，模组会继续跟随。false：走到角色旁边就停下。
+SightRule = 在视野受限的地方，只播报真正能看到的内容。
+RemoteUseFacesTarget = 远程使用某物时，先让视角转向它。
+ConfirmRemoteUse = 远程使用某物需要再按一次确认。
+ConfirmEmergencyKeys = 直接移动到目标需要再按一次确认。
+AllowNudges = 当你卡住时，模组可以把你的位置向空位挪动一步。
+ConfirmWarnedUse = 游戏在屏幕上警告的操作需要再按一次确认。
+GameWayTarget = 在迷宫等类似地点，列表会包含“前进路线”这个目标。
+TeleportWhereLimited = 在迷宫等类似地点也可以直接移动到目标。
+CollectiblesOnList = 二周目时帮助收集全部物品，会显示隐藏物品的位置。
+
+# --- Mod sounds ---
+SoundVolume = 模组音效的音量，范围 0 到 100。
+SpatialSounds = 在没有引导时行走，音效会提示方向。搭配耳机效果最佳。
+SpatialPathTurns = true：音效按转弯逐段引导你。false：直接指向目标方向。
+SpatialThroughWalls = 隔着墙也能听到移动目标的声音。
+SpatialAlertCue = 当游戏出现重要提示但没有声音时，播放两声下降音调。
+SpatialNoticeCue = 当游戏突然改变整个画面却没有声音时，播放提示音。
+SoundAttackCue = 反应游戏中的危险信号音。
+SoundHitCue = 反应游戏中的命中信号音。
+SoundWallCue = 反应游戏中的墙壁信号音。
+SoundPathCorners = 在反应游戏中，音效会引导你绕过障碍。false：直接指向目标。
+
+# --- Autopilots ---
+SequenceAutoGuide = 自动领航会控制你的角色进行潜行、驱赶和逃脱。按 Shift+{0} 停止或继续。
+EscapeReleaseGrab = 使用自动领航逃脱时，如果有人抓住你，模组会自动按下游戏对应的按键。
+RunAutoGuide = 自动领航会跑障碍赛道。按 Shift+{0} 停止或继续。
+ArenaAutoPlay = 自动领航会使用拉杆完成竞技场。按 Shift+{0} 停止或继续。
+TurretAutoAim = 自动领航会负责瞄准炮台。按 Shift+{0} 停止或继续。
+ShooterAutoPlay = 自动领航会游玩游戏中的短篇射击环节。按 Shift+{0} 停止或继续。
+LeverAutoPull = 在有倒计时的拉杆处，模组会在合适的时机自动按下按键。
+KettleAuto = 模组会自动完成两个需要平滑移动鼠标的操作。
+PuzzleAutoSolve = 无限时谜题的自动领航。on demand：按两次 Shift+{1}。always：自动解开。never：关闭。
+LinesAutoSolve = 线条谜题的自动领航：按需、总是或关闭。工作方式与 PuzzleAutoSolve 相同。
+HammerAutoPlay = 按键反应游戏的自动领航：按需、总是或关闭。工作方式与 PuzzleAutoSolve 相同。
+DanceAutoPlay = 节奏游戏的自动领航：按需、总是或关闭。工作方式与 PuzzleAutoSolve 相同。
+PenguinsAutoPlay = true：自动领航从开始就游玩企鹅游戏。false：按 Shift+{0} 开启。
+FightAutoPlay = true：在电视前的格斗游戏中，自动领航从开始就自动战斗。false：按 Shift+{0} 开启。
+SnakeAutoPlay = true：自动领航从开始就游玩贪吃蛇。false：按 Shift+{0} 开启。
+QuadLinerAutoPlay = true：自动领航从开始就游玩电脑上的动作游戏。false：按 Shift+{0} 开启。
+TetrisAutoPlay = true：自动领航从开始就游玩掌机。false：按 Shift+{0} 开启。
+RaceAutoPlay = true：自动领航从开始就驾驶街机赛车游戏。false：按 Shift+{0} 开启。
+ArcadeShooterAutoPlay = true：自动领航从开始就游玩街机射击。false：按 Shift+{0} 开启。
+ArcadeShooterAutoRetry = 自动领航游玩街机射击时，被击中后会重新开始，最多八次。
+
+# --- Mini-games you play yourself ---
+TurnRelevantFirst = 在回合制游戏中，先播报当前关键的数字。
+LinesCrossHint = 在线条谜题中，播报前往某点的直线路径是否畅通。
+DanceCueLead = 节奏游戏中提示音提前多少毫秒播放，范围 100 到 1500。
+NovelEnterNext = 在阅读游戏中，按回车可以前往下一句。false：只能用空格。
+ArcadeCtrlClick = true：在鼠标小游戏中，左 Ctrl 相当于点击（与游戏内一致）。false：可以用它让读屏软件静音。
+
+# --- Keys ---
+KeyHelp = 当前场景中可用的按键。本文件中的按键名称例如 PageUp、Comma、LeftBracket。值留空可关闭该按键。
+KeyInfo1 = 第一个问题：你在哪里。
+KeyInfo2 = 第二个问题：当前选中或面前是什么。
+KeyInfo3 = 第三个问题：整个屏幕，或你携带的物品。
+KeyInfo4 = 第四个问题：目标。
+KeyItemPrev = 上一个物品或目标。
+KeyItemNext = 下一个物品或目标。
+KeyItemRead = 重听当前物品或目标。配合 Shift：走向目标。
+KeyItemDescribe = 描述当前物品或目标。配合 Shift：查看目标。
+KeyUse = 使用。配合 Shift：穿过门。
+KeyRemoteUse = 远程使用。
+KeyWhere = 你所在的房间或地点。
+KeyTurnLeft = 向左转。
+KeyTurnRight = 向右转。
+KeyTurnBack = 转身。配合 Shift：环顾四周。
+KeyCrouch = 蹲下或站起。
+KeyBack = 返回上一个界面。
+KeyResetDefault = 恢复滑块的默认值。
+KeyHistoryBack = 历史记录中较早的一句。配合 Shift：最早的一句。
+KeyHistoryForward = 历史记录中较晚的一句。配合 Shift：最新的一句。
+KeySilence = 在菜单中让模组静音。右 Ctrl 始终有此功能。
+KeyToggleSpeech = 配合左 Alt：关闭或开启模组的语音朗读。
+KeySoundDown = 配合左 Alt：减小模组音效音量。
+KeySoundUp = 配合左 Alt：增大模组音效音量。
+KeyDump = 保存游戏状态，用于提交错误报告。
+KeySelfTest = 模组的自检。

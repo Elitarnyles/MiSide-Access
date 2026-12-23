@@ -1,0 +1,32 @@
+# MiSide Access: built-in English texts, table "furn.location3" (Scenes\Location3\Location3Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- salon ---
+salon.szafka_dluga.desc = 矮柜，靠厨房墙，在厨房门和玄关之间。上面有一盆盆栽和一幅带框的小画。
+
+# --- lazienka ---
+lazienka.kaczka.name = 橡皮鸭
+lazienka.kaczka.short = 橡皮鸭
+lazienka.kaczka.desc = 小小的，位置很低，在洗手池旁柜子的最下层搁板上，紧挨着塑料盆。
+lazienka.kaczki.name = 淋浴间里的橡皮鸭
+lazienka.kaczki.short = 橡皮鸭
+lazienka.kaczki.desc = 淋浴间地板上几只小的，还有一只大一点的。
+
+# --- kuchnia ---
+kuchnia.kaczka.name = 墙上橱柜上的橡皮鸭
+kuchnia.kaczka.short = 橡皮鸭
+kuchnia.kaczka.desc = 位置很高，在炉灶旁台面上方的墙上橱柜上。
+
+# --- sypialnia ---
+sypialnia.stol.name = 放机器的桌子
+sypialnia.stol.short = 放机器的桌子
+sypialnia.stol.desc = 长条形金属桌，靠床对面的墙，上面是一台红色机器：扫描仪、小屏幕、电池插槽和线缆。
+sypialnia.platforma.name = 桌旁的圆形平台
+sypialnia.platforma.short = 圆形平台
+sypialnia.platforma.desc = 粉色，扁平而呈圆形，在地板上，紧挨着放机器的桌子，用粗线缆与它连在一起。你可以踩上去。

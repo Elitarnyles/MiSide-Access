@@ -1,0 +1,25 @@
+# MiSide Access: built-in English texts, table "furn.location13" (Scenes\Location13\Location13Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to Polish (one LANG-MISSING log line per key).
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- pokoj15 ---
+pokoj15.szafa.name = 衣柜
+pokoj15.szafa.short = 衣柜
+pokoj15.szafa.desc = 高大的双门衣柜，从房间里看向门时，在门的左边。
+pokoj15.roslina.name = 角落里的高株植物
+pokoj15.roslina.short = 高株植物
+pokoj15.roslina.desc = 种在盆里，在衣柜和门之间。
+pokoj15.lustro.name = 落地镜
+pokoj15.lustro.short = 落地镜
+pokoj15.lustro.desc = 高落地镜，靠在门和沙发之间的墙上。
+pokoj15.kanistry.name = 油桶
+pokoj15.kanistry.short = 油桶
+pokoj15.kanistry.desc = 两个蓝色的油桶，上面放着一个红色工具箱；在沙发和核心入口之间。
+pokoj15.kosz.name = 衣柜旁的篮子
+pokoj15.kosz.short = 篮子
+pokoj15.kosz.desc = 高高的篮子，在地板上，在衣柜和核心入口之间。
