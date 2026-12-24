@@ -1,0 +1,70 @@
+# MiSide Access: Simplified Chinese language pack, table "furn.location8" (Scenes\Location8\Location8Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+korytarz.dywan.name = 长地毯
+korytarz.dywan.short = 地毯
+korytarz.dywan.desc = 沿走廊铺开的长地毯；门边有较短的。
+korytarz.zegar_stojacy.name = 落地钟
+korytarz.zegar_stojacy.short = 落地钟
+korytarz.zegar_stojacy.desc = 高高的白色时钟，带钟摆，顶部有一盆紫色花；在拐弯处。
+korytarz.szafka.name = 放着小饰品的柜子
+korytarz.szafka.short = 柜子
+korytarz.szafka.desc = 带抽屉的白色矮柜；上面有一盏小台灯、一台便携电视、一个闹钟、书、一个魔方和化妆品。
+korytarz.zegar_scienny.name = 墙上的时钟
+korytarz.zegar_scienny.short = 墙上的时钟
+korytarz.zegar_scienny.desc = 柜子上方墙上的圆形时钟，带钟摆。
+korytarz.taborety.name = 凳子
+korytarz.taborety.short = 凳子
+korytarz.taborety.desc = 靠墙的两个凳子。
+korytarz.stoliki.name = 放着玫瑰的小桌子
+korytarz.stoliki.short = 放着玫瑰的小桌子
+korytarz.stoliki.desc = 两张小桌子，上面有插在花瓶里的玫瑰。
+korytarz.zegar_cyfrowy.name = 电子钟
+korytarz.zegar_cyfrowy.short = 电子钟
+korytarz.zegar_cyfrowy.desc = 门边小桌子上的小电子钟。
+korytarz.rosliny.name = 植物
+korytarz.rosliny.short = 植物
+korytarz.rosliny.desc = 盆栽植物。
+korytarz.obrazy.name = 画
+korytarz.obrazy.short = 画
+korytarz.obrazy.desc = 墙上的画。
+korytarz.lampy.name = 壁灯和吊灯
+korytarz.lampy.short = 灯
+korytarz.lampy.desc = 墙上的壁灯和天花板下的吊灯。
+
+pokoj.dywan.name = 长地毯
+pokoj.dywan.short = 地毯
+pokoj.dywan.desc = 铺满整个房间的长地毯；门边有较短的。
+pokoj.zegar_stojacy.name = 落地钟
+pokoj.zegar_stojacy.short = 落地钟
+pokoj.zegar_stojacy.desc = 高高的白色时钟，带钟摆，顶部有一盆紫色花；在拐弯处。
+pokoj.szafka.name = 放着小饰品的柜子
+pokoj.szafka.short = 柜子
+pokoj.szafka.desc = 带抽屉的白色矮柜；上面有一盏小台灯、一台便携电视、书、一个魔方和化妆品。
+pokoj.zegar_scienny.name = 墙上的时钟
+pokoj.zegar_scienny.short = 墙上的时钟
+pokoj.zegar_scienny.desc = 柜子上方墙上的圆形时钟，带钟摆。
+pokoj.taborety.name = 凳子
+pokoj.taborety.short = 凳子
+pokoj.taborety.desc = 靠墙的两个凳子。
+pokoj.stoliki.name = 放着玫瑰的小桌子
+pokoj.stoliki.short = 放着玫瑰的小桌子
+pokoj.stoliki.desc = 两张小桌子，上面有插在花瓶里的玫瑰。
+pokoj.zegar_cyfrowy.name = 电子钟
+pokoj.zegar_cyfrowy.short = 电子钟
+pokoj.zegar_cyfrowy.desc = 门边小桌子上的小电子钟。
+pokoj.rosliny.name = 植物
+pokoj.rosliny.short = 植物
+pokoj.rosliny.desc = 盆栽植物。
+pokoj.obrazy.name = 画
+pokoj.obrazy.short = 画
+pokoj.obrazy.desc = 墙上的画。
+pokoj.lampy.name = 壁灯和吊灯
+pokoj.lampy.short = 灯
+pokoj.lampy.desc = 墙上的壁灯和天花板下的吊灯。

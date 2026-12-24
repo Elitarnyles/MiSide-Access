@@ -1,0 +1,170 @@
+# MiSide Access: Simplified Chinese language pack, table "hidden" (Localization\HiddenStrings.cs).
+# Texts about later parts of the full game; they are not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+
+# --- pause ---
+pause.list_full = 暂停列表：{0}。
+pause.list_short = 暂停列表未变化，已勾选 {0} 项，共 {1} 项。按 F3 朗读全部。
+pause.list_row = {0}：{1}
+pause.tick = 已勾选
+pause.cross = 未勾选
+pause.empty = 空框
+
+# --- guard ---
+guard.first = {0}。暂停列表：{1}。如果仍要使用，请在两秒内按 {2}。
+guard.again_enter = 再按一次回车
+guard.again_g = 再按一次 G
+guard.again_key = 再按一次同样的键
+guard.row_unknown = 游戏对此提出了警告
+
+# --- menu ---
+menu.new_top = 菜单顶部有新项目：{0}。
+
+# --- walk ---
+walk.following = 正在跟随：{0}，直到行走结束。
+walk.follow_lost = 你跟丢了：{0}，最后出现位置为 {1}。
+walk.f2_dark = 前方一片黑暗，什么都看不到。
+
+# --- dlg ---
+dlg.two_speakers = 说话者变化时，模组会播报是哪个角色。
+
+# --- rt ---
+rt.intro = 过一会儿，你将用游戏内的移动键自己行走。双音脉冲：游戏中的路径标记，第二声在前方时音调更高，在后方时更低。连按两次 F1 可了解其他声音。
+rt.first_marker = 脉冲声：路径标记，第二声在前方时音调更高。
+rt.first_arrival = 两声上升音调：你已经到达。
+rt.first_threat = 持续音：{0}，在你前方时声音明亮。
+rt.first_alarm = 两声下降音调表示游戏发现了你。
+rt.first_obstacle = 敲击声：障碍物。
+rt.threat_generic = 移动目标
+rt.legend = 双音脉冲：路径标记的方向，第二声在前方时音调更高，在后方时更低，距离越近速度越快。两声上升音调：到达。持续音：视野内的移动目标，在前方时明亮，在后方时沉闷，距离越近越响，转向面对你时声音发颤。两声下降音调：你已被发现。明亮提示音：游戏在没有文字的情况下显示了重要内容。敲击声：正前方的障碍物。通道会显示在目标列表中。
+rt.first_notice = 提示音表示游戏在没有文字的情况下显示了重要内容。
+rt.blocked = 现在你要用游戏内的移动键自己行走；模组只用声音提示方向，不再替你走。转弯、目标列表、Shift+End 和 F1 到 F4 仍然可用。
+rt.blocked_short = 现在由你自己行走。
+rt.crouch_held = 游戏让你保持蹲姿。
+rt.posture_crouch = 你蹲下了。
+rt.posture_stand = 你正站着。
+rt.nobody = 视野内没有人。
+rt.f1_marker = {0}：{1}，{2}。
+rt.f1_no_marker = {0}：游戏当前没有标记任何位置。
+rt.f1_threat = {0}：{1}，{2}，{3}。
+rt.facing = 面向你
+rt.turned = 背对着你
+rt.f1_passage = {0}：{1}，{2}。
+rt.f4_marker = {0} 标记了一个位置，{1}，{2}。
+rt.auto.intro = 过一会儿，模组会亲自引导你：前往游戏标记的藏身处，然后前往出口，这样就不会有人发现你。不要按任何键。按 Shift+Home 停止自动领航，再按一次可重新开启。
+rt.auto.to_hide = 正引导你前往藏身处。
+rt.auto.wait = 我们等待。
+rt.auto.next = 我们继续前进。
+rt.auto.exit = 我们正在离开。
+rt.auto.stopped = 自动领航已停止。现在由你自己行走；按 Shift+Home 可重新开启。
+rt.auto.started = 自动领航正在带路。
+rt.auto.searching = 自动领航正在寻找路线。
+rt.auto.status_off = 自动领航已关闭；按 Shift+Home 开启。
+rt.auto.status_start = 自动领航正在带路。
+rt.auto.status_hide = 自动领航正引导前往藏身处。
+rt.auto.status_wait = 自动领航正在藏身处等待。
+rt.auto.status_exit = 自动领航正引导前往出口。
+rt.blocked_auto = 现在由自动领航带路；行走、传送和远程使用不可用。按 Shift+Home 停止自动领航。
+rt.blocked_auto_short = 自动领航正在带路。
+
+# --- jn ---
+jn.explain = 走廊在这里分岔。在通道列表中，模组只显示从这里能看到的东西：岔路口、转弯、走廊开口和楼梯。行走会带你到其中一处并停下；其他目标只有在整条路都在视野内时才能前往。在岔路口或转弯处连按两次 F1 可播报各条路通向哪里。
+jn.opening = 走廊开口
+jn.d_opening = 走廊在这里通向更宽敞的地方；行走会停在开口内一米处。
+jn.junction = 岔路口
+jn.junction_ways = 岔路口，{0}
+jn.ways_few = {0} 条路
+jn.ways_many = {0} 条路
+jn.turn_left = 左转
+jn.turn_right = 右转
+jn.stairs_down = 下楼楼梯
+jn.stairs_up = 上楼楼梯
+jn.d_junction = 走廊在这里分成几条路。
+jn.d_turn = 走廊在这里转弯。
+jn.d_stairs_down = 楼梯向下；行走会停在底部。
+jn.d_stairs_up = 楼梯向上；行走会停在顶部。
+jn.exits = 从这里可前往：{0}。
+jn.way_corridor = 走廊 {0}
+jn.way_down = 下楼楼梯 {0}
+jn.way_up = 上楼楼梯 {0}
+
+# --- way ---
+way.name = 前进路线
+
+# --- jn ---
+jn.explain_way = “前进路线”目标会沿游戏期望你走的整条路线引导；GameWayTarget 设置可以隐藏它。
+
+# --- way ---
+way.desc = 游戏期望的路线；距此处 {0}。按 Shift+Home 带你前往。
+way.desc_wait = 游戏期望的路线；模组仍在计算中。
+way.going = 正沿前进路线行走，{0}。
+way.passing = 正沿前进路线行走。
+way.passing_door = 正沿前进路线行走并穿过门。
+way.through = 你穿过了通道。
+way.no_route = 从这里没有找到前进路线。
+way.zone_stall = 你站在游戏期望的位置，但游戏没有反应。试着用方向键再向前走一步，或者从列表中选择其他目标。
+
+# --- herd ---
+herd.start = 正在驱赶它们。
+herd.stopped = 自动领航已停止。现在由你自己驱赶；按 Shift+Home 可重新开启。
+herd.blocked = 现在由自动领航驱赶；按 Shift+Home 停止。
+herd.status_on = 自动领航正在驱赶它们。
+herd.status_off = 自动领航已停止；按 Shift+Home 开启。
+
+# --- esc ---
+esc.intro = 逃脱开始。我会替你跑；不要按任何键。按 Shift+Home 停止自动领航。
+esc.start = 正在奔跑。
+esc.door = 穿过通道。
+esc.release = 正在挣脱。
+esc.stopped = 自动领航已停止。现在由你自己奔跑；按 Shift+Home 继续。
+esc.resumed = 自动领航已继续。
+esc.searching = 自动领航正在寻找路线。
+esc.blocked = 现在由自动领航奔跑；按 Shift+Home 停止。
+esc.status_on = 逃脱自动领航正在带路。
+esc.status_start = 自动领航正回到起点并出发。
+esc.status_off = 逃脱自动领航已停止；按 Shift+Home 继续。
+esc.status_creature = {0}：{1}，{2}。
+
+# --- gaze ---
+gaze.stopped = 自动领航已停止。现在由你控制；按 Shift+Home 继续。
+gaze.resumed = 自动领航已继续。
+gaze.blocked = 现在由自动领航带路；按 Shift+Home 停止。
+gaze.status_on = 追逐自动领航正在带路。
+gaze.status_off = 追逐自动领航已停止；按 Shift+Home 继续。
+gaze.status_count = 追逐中的假人：{0}，站立：{1}。
+gaze.status_nearest = 视野中最近：{0}，{1}。
+gaze.status_danger = 危险：{0}。
+gaze.fig = {0}，{1}，{2}
+gaze.fig_moving = 行走中
+gaze.fig_standing = 站立中
+gaze.fig_unseen = ，视野外
+gaze.fig_name = 假人 {0}
+
+# --- hint ---
+hint.optional = "，可选"
+
+# --- rt ---
+rt.first_track = 短促的滴答声来自当前选中的目标，{0}，距离越近越快。第二声在前方时更高更明亮，在后方时更低更沉闷。选择其他目标时滴答声停止。
+rt.first_track_short = 滴答声标记当前选中的目标：{0}；第二声在前方时音调更高。
+rt.track_generic = 目标
+
+# --- arc ---
+arc.enter = 街机。你在屏幕前坐下；游戏正在加载。你使用游戏内的按键游玩，模组会朗读屏幕上的文字。按任意键开始游戏，包括模组按键。按 Esc 打开本游戏菜单，模组会朗读其中的项目；W 和 S 或方向键更改选项，E 选择。退出项会结束游戏。
+arc.hold = 你正在玩街机；模组的行走按键在这里不可用。按 Esc 打开本游戏菜单，其中有退出项。
+arc.controls = 使用游戏按键操作：方向键或 W、A、S、D。按 Esc 打开本游戏菜单；W 和 S 或方向键更改选项，E 选择。
+arc.exit = 你从街机上站了起来。
+arc.screen = 屏幕：{0}
+arc.f1 = 你正在玩街机。屏幕上的最后一段文字：{0}
+arc.f1_none = 你正在玩街机。按 Esc 打开本游戏菜单，其中有退出项。
+arc.menu = 游戏菜单：{0}。已选中：{1}。
+arc.menu_item = {0}，第 {1} 项，共 {2} 项
+arc.item_n = 项目 {0}
+arc.locked = {0}，已锁定
+
+# --- gate ---
+gate.minigame = 你正在玩街机游戏
+
+# --- thr ---
+thr.after_save = 这是版本 {0} 涵盖内容的终点。在菜单中选择“继续”会回到这里。从这里开始，模组会朗读菜单和暂停界面。

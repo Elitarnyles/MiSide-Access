@@ -36,7 +36,7 @@ internal static class Location12Strings
         ["oi.talk"] = "Rozmowa",
         ["door.corridor_locked"] = "Drzwi w głębi sypialni nie ustępują.",
 
-        ["enter.chain"] = "Drewniane drzwi zostają za twoimi plecami. Noc, ciemna część kuchni znajomego domu; w głębi nad blatem świeci lampa. Wiele rzeczy pokrywa fioletowo-czarna szachownica.",
+        ["enter.chain"] = "Drewniane drzwi są za twoimi plecami. Jest noc, jesteś w ciemnej części kuchni znajomego domu; w głębi nad blatem świeci lampa. Wiele rzeczy pokrywa fioletowo-czarna szachownica.",
         ["enter.menu"] = "Noc. Stoisz w ciemnej części kuchni znajomego domu, plecami do drewnianych drzwi; w głębi nad blatem świeci lampa. Wiele rzeczy pokrywa fioletowo-czarna szachownica.",
         ["enter.way"] = "Drzwi do salonu są w prawej ścianie, w głębi. Na liście jest Dalsza droga.",
 

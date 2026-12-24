@@ -1,0 +1,19 @@
+# MiSide Access: Simplified Chinese language pack, table "furn.location15" (Scenes\Location15\Location15Profile.cs (Location15ExtraFurniture)).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+dol17.monitory.name = 显示器墙
+dol17.monitory.short = 显示器墙
+dol17.monitory.desc = 摆满显示器的金属架子；中间有一台带键盘的大型电脑，前面有一个红色凳子。
+dol17.biurko.name = 板子
+dol17.biurko.short = 板子
+dol17.biurko.desc = 蓝色空白板，装在金属框里。它立在一个座位上，靠在楼梯旁的架子上。
+dol17.stol.name = 放着电池的桌子
+dol17.stol.short = 桌子
+dol17.stol.desc = 摆满设备：一个小显示器、一个键盘、一个带线圈的玻璃圆筒。桌子下面有闪着光的电池；粗线缆通向地板上的一个红色圆环。
+sypialnia.szafa.desc = 高大的双门衣柜，在窗边的角落里。侧面挂着一套校服，里面是通往地下室楼梯的通道。

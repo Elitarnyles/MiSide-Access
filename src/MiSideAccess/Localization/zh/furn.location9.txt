@@ -1,0 +1,33 @@
+# MiSide Access: Simplified Chinese language pack, table "furn.location9" (Scenes\Location9\Location9Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+pokoj.stol.name = 放着工厂模型的桌子
+pokoj.stol.short = 放着工厂模型的桌子
+pokoj.stol.desc = 大桌子，上面有一座微型工厂：熔炉、管道、压机和按钮，旁边有一个小小的粉色玩具屋房间，摆着微缩家具。桌子立在墙壁和地板上破开的一个洞里；桌后是一面带灯的光滑灰墙。桌子上方有一个放着小饰品的架子，下方有蓝色线缆。
+pokoj.kanapa.name = 转角沙发
+pokoj.kanapa.short = 沙发
+pokoj.kanapa.desc = 靠墙的转角沙发。
+pokoj.taboret_kaktus.name = 放着仙人掌的凳子
+pokoj.taboret_kaktus.short = 放着仙人掌的凳子
+pokoj.taboret_kaktus.desc = 高凳子；座位上一盆仙人掌。
+pokoj.taboret.name = 凳子
+pokoj.taboret.short = 凳子
+pokoj.taboret.desc = 高凳子。
+pokoj.rosliny.name = 大盆栽
+pokoj.rosliny.short = 植物
+pokoj.rosliny.desc = 两盆大植物，在房间的角落里。
+pokoj.szafka.name = 放着台灯的矮柜
+pokoj.szafka.short = 放着台灯的柜子
+pokoj.szafka.desc = 靠墙的矮柜；上面有一盏小台灯。
+pokoj.kij.name = 断掉的棒球棍
+pokoj.kij.short = 断掉的棒球棍
+pokoj.kij.desc = 地板上断成两截的棒球棍。
+pokoj.okna.name = 高处的窗户
+pokoj.okna.short = 窗户
+pokoj.okna.desc = 天花板下方高处的大格子窗；泛粉的光从窗户透进来。

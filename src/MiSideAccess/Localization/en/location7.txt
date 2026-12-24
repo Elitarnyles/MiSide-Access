@@ -49,7 +49,7 @@ a.person_exit = goes out the door
 d.person = A man in ordinary clothes; he limps on one leg.
 
 # --- a ---
-a.no_talk = You can't start talking to him with a key.
+a.no_talk = You can't start a conversation with him by pressing a key.
 
 # --- t ---
 t.tall = The tall figure

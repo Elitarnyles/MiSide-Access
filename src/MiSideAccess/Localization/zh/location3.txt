@@ -1,0 +1,176 @@
+# MiSide Access: Simplified Chinese language pack, table "location3" (Scenes\Location3\Location3Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.ciemnosc = 黑暗|黑暗|黑暗
+
+# --- where ---
+where.dark = 你在黑暗中。
+
+# --- f1 ---
+f1.dark = 四周一片黑暗，什么也看不见。
+
+# --- oi ---
+oi.Interactive Electro = 正门旁的配电箱
+oi.Interactive Television = 茶几上的遥控器
+oi.Interactive Books = 书柜
+oi.Interactive OldTV = 柜子上的小电视
+oi.Interactive HandlerExit = 正门把手
+oi.Interactive Mirror = 洗手池上方的镜子
+oi.Interactive Umbr = 伞架里的雨伞
+oi.Interactive Ring = 台面上的戒指
+oi.Interactive Smartphone = 茶几上的手机
+oi.Interactive Glasses = 卧室门旁斗柜上的眼镜
+oi.Interactive Scanner = 扫描仪
+oi.Interactive PC = 书桌上的电脑
+oi.Interactive PortativeMonitor = 机器屏幕
+oi.Interactive AddCloth = 衣柜侧面的校服
+oi.Interactive Anita = 架子上的小雕像
+oi.Kitchen CutBoard = 放着胡萝卜的砧板
+oi.Scissors Item = 剪刀
+oi.Bathroom Vents/VentsCap = 通风口
+oi.Kitchen Chair 4 = 桌子旁的椅子
+oi.InteractiveMita = 米塔
+
+# --- t ---
+t.mita = 米塔
+t.board = 放着胡萝卜的砧板
+t.cartridges = 通风口里贴着贴纸的卡带
+t.front_door = 正门
+t.wall_door = 桌子后面的门
+
+# --- d ---
+d.front_door = 它纹丝不动。
+d.wall_door = 在离炉灶最远的那面墙上，桌子后面。
+
+# --- t ---
+t.screen = 机器屏幕
+
+# --- item ---
+item.ItemScissors = 剪刀
+item.ItemPlateFork = 放着叉子的盘子
+item.ItemPlate = 放着叉子的盘子
+
+# --- text ---
+text.screen = 屏幕
+text.tv = 电视屏幕上的文字
+
+# --- untr ---
+untr.Continue = 继续
+untr.Cartridge = 卡带
+
+# --- d ---
+d.glows = 它发着光。
+d.caption = 把准星对准它，游戏会显示说明：{0}。
+d.question_icon = 她头顶上有一个问号。
+d.board_cooking = 它平放在台面上，旁边有一根胡萝卜、其他蔬菜和一把刀。
+d.cartridges = 贴纸上的名字：{0}。
+d.cartridges_none = 看不到贴纸。
+
+# --- a ---
+a.looks_at_you = 站着看着你
+a.talks = 和你说话
+a.points_device = 指着桌上的机器
+a.walks_to_desk = 走向书桌
+a.sits_pc = 坐在书桌前，面朝房间
+a.follows = 跟着你在房子里走动
+a.kitchen_door = 站在厨房门口
+a.cooking = 在炉灶旁做饭
+a.shows_carrot = 指着她旁边台面上放着胡萝卜的砧板
+a.at_table = 坐在摆好餐具的桌子旁
+a.eating = 在桌旁吃饭
+a.smiles = 停下吃饭，看着你微笑
+a.kneels = 跪在你身旁
+a.leads = 牵着你的手带你走
+a.mirror = 站在卫生间里你身旁
+a.no_talk = 你现在不能和她说话。
+
+# --- b ---
+b.open = 你又回到了卧室，外面阳光明亮。你站在放着机器的桌子旁的平台上。
+b.noise = 画面撕裂了几下。
+b.hello = 米塔把双手交叠在胸前。
+b.points_device = 米塔指着机器，{0}。
+b.goes_sit = 米塔走到书桌旁，在椅子上坐下，面朝房间。
+b.question_icon = 米塔头顶上飘着一个问号。
+b.yawn = 米塔打了个哈欠。
+b.yawn_sound = 传来打哈欠的声音，{0}。
+b.goes_sit_sound = 传来脚步声和挪动椅子的声音，{0}。
+b.steps_sound = 传来脚步声，{0}。
+b.enters_kitchen_sound = 传来脚步声和厨房门关上的声音，{0}。
+
+# --- a ---
+a.show_meet = 指着摆好餐具的桌子和她对面的椅子
+
+# --- b ---
+b.talk_story = 画面暗了一瞬。
+b.stands = {0}米塔在书桌旁站起身，朝你走来。
+b.tv1 = 电视屏幕上：一片黑暗，一束手电筒光和一只握着带血刀子的手。
+b.tv2 = 电视屏幕上，一圈白色小猫在旋转。
+b.tv3 = 电视屏幕上播放着果汁广告：一个纸盒在秀肌肉。
+b.photo = 米塔用手机给你们俩拍了张照；你在屏幕上看到了这张照片。
+b.mirror = 米塔打了个响指。{0}镜子里出现了一个倒影。
+b.glasses = 米塔戴上了眼镜。
+b.approaches = 米塔走了过来。
+b.kitchen_door_sound = 厨房门那边，{0}。
+b.enters_kitchen = 米塔走进厨房，随手关上了门。
+b.cooking_set = 台面上放着砧板和蔬菜，炉灶上放着一锅肉。
+b.to_stove = 米塔走到炉灶旁，{0}。
+b.shows_carrot = {0}米塔在炉灶旁，指着她旁边台面上放着胡萝卜的砧板。
+b.still_carrot = 米塔仍然指着放着胡萝卜的砧板。
+b.vent_falls = 靠近地板的通风口砰的一声掉了螺丝，从墙上歪开；游戏把你的视线转向它。
+b.vent_open = 你拆下了通风口。蟑螂从开口里跑了出来。里面有一堆粉色卡带，贴纸上写着名字：{0}。
+b.cartridge_hand = 你手里的卡带上贴着一张写着名字的贴纸：{0}。
+b.show_meet = 米塔指着摆好餐具的桌子和她对面的椅子。
+b.sauce = 米塔用剪刀剪开酱料包，把酱挤到自己的食物上。
+b.eat = 你开始吃饭。画面暗了一瞬，再亮起时，盘子已经空了。
+b.stand_plate = 你端着盘子和叉子站起来。音乐停了。
+b.drop_plate = 你把餐具放进水槽。画面中出现强烈的雪花噪点。
+b.smiles = {0}米塔在桌旁停下吃饭，看着你微笑。
+b.fall = 画面变得模糊，碎成一道道条纹。你倒在了地上。
+b.kneels = 米塔跑过来，跪在你身旁，抓住你的手。
+b.led_start = 米塔牵着你的手带你走，画面不断撕裂。按住上方向键或 W 行走。
+b.led_door_bedroom = 卧室门开了。
+b.led_door_toilet = 卫生间门开了。
+b.led_end = 你们来到了卫生间，米塔在你面前停下。
+b.dark = 你周围的一切都消失了。只剩下黑暗。
+b.duck_kitchen = 厨房里出现了一只橡皮鸭，在橱柜高处。
+b.specs_take = 米塔从斗柜上拿起红色眼镜戴上。
+b.specs_drop = 米塔摘下眼镜，放回斗柜上。
+b.specs_sound = 斗柜那边传来脚步声和窸窣声，{0}。
+b.nod = 米塔点了点头。
+b.turns_windows = 米塔回头望向窗户。
+b.sauce_player = 你拿起酱料包，用剪刀剪开，把酱倒在食物上。
+b.hearts = 发光的心形在眼前飘浮，画面变得清晰起来。
+b.hearts_eyes = 米塔的眼中闪着心形光芒。
+b.hearts_gone = 心形熄灭了。
+b.tv_on = 你打开电视，米塔立刻从你手里拿走了遥控器。
+b.tv3_fall = 纸盒倒了，爆裂开来。
+b.juice_from_tv = 米塔把手伸进电视屏幕，拿出一杯果汁。
+b.vent_close = 你把卡带放回去，又把通风口重新拧好。
+b.food = 你面前的桌子上有一盘蔬菜意面和一小包酱料。
+b.mirror_stand = 你站在镜子前，米塔站在你身后，扶着你的肩膀。
+b.pills = 你手心里有两片白色药片，你把它们吞了下去。
+
+# --- cut ---
+cut.start = 你在切胡萝卜：下方向键或 S，上方向键或 W。现在向下。
+cut.down = 向下
+cut.up = 向上
+cut.done = 胡萝卜切好了。
+cut.hold = 你正在切胡萝卜；现在{0}。
+cut.hold_auto = 你正在切胡萝卜；现在游戏在动刀。
+cut.now = 现在{0}。
+cut.now_auto = 现在游戏在动刀。
+cut.state = 已切下：胡萝卜的{0}。
+cut.state0 = 胡萝卜还是完整的，一点也没切。
+cut.p1 = 不到四分之一
+cut.p2 = 大约四分之一
+cut.p3 = 大约一半
+cut.p4 = 大约四分之三
+cut.p5 = 几乎全部
+
+# --- led ---
+led.hold = 米塔正在牵着你走。按住上方向键或 W 行走。

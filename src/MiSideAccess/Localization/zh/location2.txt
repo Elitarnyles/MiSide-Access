@@ -1,0 +1,164 @@
+# MiSide Access: Simplified Chinese language pack, table "location2" (Scenes\Location2\Location2Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.salon = 客厅|客厅|客厅
+room.sypialnia = 卧室|卧室|卧室
+room.łazienka = 卫生间|卫生间|卫生间
+room.kuchnia = 厨房|厨房|厨房
+room.korytarz = 走廊|走廊|走廊
+
+# --- oi ---
+oi.WireButtonStart/ButtonStart = 机器旁线缆上的按钮
+oi.Scanner/ButtonScanner = 扫描仪按钮
+oi.GiveItems/Pencil = 扫描仪上放铅笔的位置
+oi.GiveItems/Spoon = 扫描仪上放勺子的位置
+oi.GiveItems/Scrunchy = 扫描仪上放发圈的位置
+oi.ItemTake Spoon = 勺子
+oi.ItemTake Pencil = 铅笔
+oi.ItemTake Bow = 发圈
+oi.Electrical panel/Door = 正门旁的配电箱
+oi.Scarf/Door = 洗手池旁的柜子
+oi.Fridge/DoorDown = 冰箱
+oi.ItemTake BataryServer = 服务器电池
+oi.BlockBatary 1 = 电池插槽1
+oi.BlockBatary 2 = 电池插槽2
+oi.BlockBatary 3 = 电池插槽3
+oi.BlockBatary 4 = 电池插槽4
+oi.Pumpkin = 南瓜
+oi.House/Door Exit = 正门
+oi.Quest 5/InteractiveChars = 冰箱旁地板上的磁力字母
+
+# --- t ---
+t.screen = 机器屏幕
+t.list = 桌子上方的清单
+t.scanner = 扫描仪
+t.sockets = 电池插槽
+t.platform = 桌旁的圆形平台
+t.portal = 传送门
+t.portal_plain = 桌子旁发光的平台
+t.figurine = 架子上的小雕像
+t.recorder = 电视旁的录音机
+t.hand = 洗手池上方窗户里的手
+t.sign = 墙上的字
+t.corridor_signs = 走廊墙上的字
+t.front_door = 正门
+t.corridor_end = 走廊尽头的门
+t.girl = 女孩的身影
+t.bathroom_door = 卫生间门
+t.wall_door = 桌子后面的门
+t.table_sign = 桌子上方的字
+
+# --- sign ---
+sign.Hello = 你好，旁边画着一颗心
+sign.WhoAreYou = 你是谁？
+sign.Dys = 你看不见我吗？旁边画着一只眼睛
+sign.Play = 想玩吗？
+sign.handwritten = 手写字迹，模组无法识别这种语言的图片
+
+# --- text ---
+text.screen = 屏幕
+text.list = 清单
+text.display = 配电箱显示屏
+text.sign = 文字
+text.struck = 已划掉
+text.table_sign = 桌子上方的字
+text.fridge_letters = 冰箱门上的磁力字母
+
+# --- item ---
+item.ItemSpoon = 勺子
+item.ItemPencil = 铅笔
+item.ItemBow = 发圈
+item.ItemBataryServer = 服务器电池
+
+# --- forms ---
+forms.bateria serwerowa = 服务器电池|服务器电池
+
+# --- d ---
+d.button_waiting = 它发着红光并闪烁。
+d.button_idle = 它没有亮。
+d.glows = 它发着光。
+d.battery_glow = 它闪着黄色的光。
+d.door_arrow = 一个白色箭头指向这扇门。
+d.flies = 苍蝇在冰箱周围嗡嗡飞。
+d.platform_still = 一动不动。
+d.platform_alive = 它旋转着，金色光束从中向上射出。
+d.figurine = 它转动着跟随你，并发出红光。
+d.recorder = 它正在播放一段录音。
+d.hand = 它在玻璃后面挥手。
+d.girl = 她一动不动地站着。
+d.corridor_signs = 墙壁、地板和天花板上写满了字：你是谁？
+d.front_door = 它纹丝不动。
+d.wall_door = 在离炉灶最远的那面墙上，桌子后面。
+d.scanner_none = 扫描仪面板是空的。
+d.scanner_outlines = 面板上：{0}。
+d.outline_empty = {0}的轮廓
+d.outline_ready = {0}的轮廓，你可以把它放在那里
+d.outline_placed = {0}放在那里
+d.scanner_green = 扫描仪的粒子发着绿光。
+d.socket_plain = 插槽{0}是空的
+d.socket_blink = 插槽{0}是空的，闪着红光
+d.socket_full = 插槽{0}里装着电池，发着绿光
+d.sockets = {0}。
+d.panel_low = 显示屏上显示：电量低！
+
+# --- r ---
+r.struck = 清单上已划掉：{0}。
+r.placed = {0}放在扫描仪上。
+r.scanner_green = 扫描仪的粒子现在发着绿光。
+r.socket_full = 电池已装入插槽{0}。插槽发着绿光。
+
+# --- n ---
+n.pencil = 铅笔
+n.spoon = 勺子
+n.scrunchy = 发圈
+n.pencil.gen = 铅笔
+n.spoon.gen = 勺子
+n.scrunchy.gen = 发圈
+
+# --- b ---
+b.open_1 = 画面亮了起来。你正拿着手机{0}。
+b.open_1_sit = ，坐在沙发上
+b.open_2 = 你把目光从手机上移开，看了看四周。
+b.open_3 = {0}你站了起来。
+b.open_3_sit = " 从沙发上"
+b.arrow = 一个箭头指向卧室门。
+b.look_screen = 游戏把你的视线转向机器屏幕。
+b.look_scanner = 游戏把你的视线转向扫描仪。
+b.look_other = 游戏正在转动你的视角。
+b.outlines = 扫描仪面板上出现了勺子、铅笔和发圈的浅色脉动轮廓。
+b.platform_alive = 平台活了过来：它旋转着，金色光束从中向上射出。
+b.portal_in = 平台把你拉到它的中心，画面渐渐暗去。
+b.portal_hands = 你把手举到眼前。画面撕裂成彩色条纹，你的手指抽搐、扭曲。
+b.portal_dark_plain = 四周陷入一片漆黑。平台暗了下来。
+b.light_back = 微弱闪烁的光重新亮起，窗外一片漆黑。
+b.figurine = 卧室架子上的小雕像转动着跟随你，发出红光。
+b.panel_open = 你打开配电箱，拨动了开关。
+b.panel_light = 灯光熄灭了，随后又亮起，变得昏暗，泛着深蓝色。
+b.door_shakes = 卫生间门晃动着，哐当作响。
+b.door_still = 门停止了晃动。
+b.door_shut = 你身后的门砰的一声关上了。
+b.toilet_light = 卫生间的灯开始闪烁。
+b.cabinet_open = 洗手池旁的柜子自己开了一条缝。
+b.door_ajar = 卫生间门自己开了一条缝。
+b.corridor = 门后没有卧室，只有一条长长的昏暗走廊，上面写满了字：你是谁？
+b.corridor_girl = 走廊深处，在尽头那扇门前，站着一个女孩的身影。
+b.corridor_hide = 那个身影躲到了走廊尽头的门后。门砰的一声关上了。
+b.corridor_end = 走廊变短了，尽头的门不断靠近。
+b.hand = 洗手池上方窗户里，一只手在挥动。
+b.hand_gone = 那只手缩了回去，消失了。
+b.recorder = 电视柜上，紧挨着电视，一台录音机正在播放录音。
+b.flies = 苍蝇出现在你周围，朝厨房飞去。
+b.portal2_in = 平台又把你拉到了它的中心。
+b.portal2_hands = 你把手举到眼前。
+b.portal2_bright = 房间有一瞬间亮如白昼，画面撕裂，你的手指扭曲变形。
+b.portal2_dark = 一片黑暗。
+b.front_try = 你按下正门的把手往外拉。门纹丝不动。
+b.letters_fall = 四个磁力字母从冰箱上门掉到了地板上。
+b.letters_fall_sound = 有什么小东西在地板上敲了几下，{0}。
+b.letters_floor = 冰箱旁的地板上掉着四个磁力字母。
+b.letters_back = 你从地板上捡起字母，把它们贴回冰箱门上。

@@ -1,0 +1,835 @@
+# MiSide Access: Simplified Chinese language pack, table "core" (Localization\Strings.cs).
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+
+# --- start ---
+msg.ready = MiSide Access 就绪，版本 {0}。
+msg.ready_full = MiSide Access 就绪，版本 {0}，完整版游戏。
+msg.language_changing = 正在切换语言，请稍候。
+
+# --- language screen ---
+screen.language = 语言和配音选择。
+lang.section.languages = 语言
+lang.section.voices = 配音
+lang.apply = 继续，按钮
+lang.hint = 上下方向键在列表中移动，左右方向键在语言、配音和“继续”按钮之间切换，按字母键跳到对应语言，回车选择。
+lang.no_letter = 没有以 {0} 开头的语言。
+f1.language = 语言和配音选择。{0}，{1}。
+f1.position_forms = 项|项
+state.selected = 已选中
+state.community = 社区翻译
+state.position = 第 {0} 项，共 {1} 项
+msg.list_empty = 列表为空
+hist.selected_language = 已选择语言：{0}。
+hist.selected_voice = 已选择配音：{0}。
+
+# --- game languages, by folder name in Data\Languages ---
+lang.Arabic = 阿拉伯语
+lang.Arabic (Egyptian) = 埃及阿拉伯语
+lang.Belorussian = 白俄罗斯语
+lang.Belarusian = 白俄罗斯语
+lang.Bulgarian = 保加利亚语
+lang.ChineseSimplified = 简体中文
+lang.ChineseTraditional = 繁体中文
+lang.Croatian = 克罗地亚语
+lang.Czech = 捷克语
+lang.English = 英语
+lang.Filipino = 菲律宾语
+lang.French = 法语
+lang.German = 德语
+lang.Hungarian = 匈牙利语
+lang.Indonesia = 印度尼西亚语
+lang.Italian = 意大利语
+lang.Japanese = 日语
+lang.Kazakh = 哈萨克语
+lang.Korean = 韩语
+lang.Nederlands = 荷兰语
+lang.Persian = 波斯语
+lang.Polish = 波兰语
+lang.Portugues Portugal = 欧洲葡萄牙语
+lang.Portuguese - Brasil = 巴西葡萄牙语
+lang.Português-Brasil = 巴西葡萄牙语
+lang.Pre-revolutionary_Russian = 革命前俄语
+lang.Pre-revolutionaryRussian = 革命前俄语
+lang.Romanian = 罗马尼亚语
+lang.Russian = 俄语
+lang.Serbian (Latin) = 塞尔维亚语（拉丁字母）
+lang.Slovak = 斯洛伐克语
+lang.Spanish - Latin America = 拉丁美洲西班牙语
+lang.Spanish (LatinAmerica) = 拉丁美洲西班牙语
+lang.Spanish (Spain) = 欧洲西班牙语
+lang.Swedish = 瑞典语
+lang.Thai = 泰语
+lang.Turkish = 土耳其语
+lang.Ukrainian = 乌克兰语
+lang.Vietnamese = 越南语
+
+# --- voices, by folder name in Data\LanguagesVoice ---
+voice.none = 无配音
+voice.Chinese Voice (feat.Bilibili无畏牢叶) = 中文配音
+voice.English = 英语配音
+voice.French = 法语配音
+voice.German voice = 德语配音
+voice.Japanese voice = 日语配音
+voice.Polish = 波兰语配音
+voice.PT-BR = 巴西葡萄牙语配音
+voice.PT-PT = 欧洲葡萄牙语配音
+voice.Russian-Dream Cast = Dream Cast 俄语配音
+voice.Spanish-Latin America = 拉丁美洲西班牙语配音
+voice.Spanish-Spain voice = 欧洲西班牙语配音
+voice.Turkish = 土耳其语配音
+
+# --- direction of an event outside the view (the comma belongs to the text) ---
+dir.behind = 你身后，
+dir.left = 你左边，
+dir.right = 你右边，
+
+# --- msg ---
+msg.wrong_build = MiSide Access {0}：这个模组文件适用于 {1}，不适用于当前游戏。模组即将关闭。请把适用于 {2} 的模组文件放入 Mods 文件夹。
+msg.coverage_end_full = 超出 {0} 版的覆盖范围。
+msg.details_f2 = 按两次 F2 查看详情
+msg.card_open = 右侧描述：{0}。
+msg.screen_unchanged = 屏幕上没有任何变化。
+msg.photo_hidden = 界面已隐藏
+msg.game_version_mismatch = 注意：游戏版本是 {0}，而模组只在 {1} 上测试过。游戏更新后，模组的部分内容可能没有声音或工作异常。请检查是否有更新版本的模组。
+msg.patch_failed = 注意：模组的部分内容无法连接到游戏（{0}）。模组仍可运行，但某些地方可能没有语音。详情见日志。
+msg.dev_blocked = 开发者测试模式之前在设置中处于开启状态，现已关闭。模组正常运行。
+msg.no_screen_reader = MiSide Access：未找到读屏软件。请启动 NVDA、JAWS 或其他读屏软件，模组会通过它朗读。没有读屏软件时，如果 AllowSapi 设置为开启，模组会使用 Windows 语音朗读。
+msg.speech_on = 模组语音已开启。
+msg.speech_off = 模组语音已关闭。
+msg.dump_written = 转储已保存。
+msg.dump_log_only = 转储只写入了日志，文件无法保存。
+msg.selftest_ok = 自检：一切正常。
+msg.selftest_fail = 自检：{0}。详情见日志。
+msg.selftest_problem_forms = 个问题|个问题
+msg.unlabelled = 无标签
+msg.gameplay = 游戏进行中。
+msg.menu_opening = 菜单仍在打开。
+msg.busy_logo = 标志画面。按空格跳过。
+msg.busy_loading = 正在加载，请稍候。
+msg.busy_starting = 正在启动游戏，请稍候。
+msg.game_started = 游戏已开始。
+msg.back_to_game = 返回游戏。
+msg.exiting = 正在关闭游戏。
+msg.unavailable = 不可用。
+msg.still_locked = 按钮仍处于锁定状态。请稍后再试。
+msg.main_menu_no_back = 你已在主菜单中。
+msg.pause_no_back = 暂停。按 Esc 返回游戏。
+msg.no_default = 此项目没有默认值。
+msg.history_empty = 历史记录为空。
+msg.history_start = 历史记录开头。
+msg.history_end = 历史记录结尾。
+msg.nothing_here = 没有项目。
+msg.not_selectable = 此项目无法选中。
+msg.move_failed = 选择没有移动。
+msg.new_game_confirm = 开始新游戏会覆盖可继续的存档。再按一次回车确认。
+msg.phone_mode = 手机屏幕。
+msg.coverage_end = 这就是 {0} 版覆盖范围的终点。从这里开始，模组只读取菜单和暂停界面。
+msg.dialogue_hint = 空格或 E：下一句。
+msg.dialogue_busy = 对话进行中。空格或 E：下一句。
+msg.dialogue_typing = 游戏仍在显示文字。
+msg.dialogue_ready = 下一句。
+msg.day_busy = 请稍候，日期卡。
+msg.zoom = 视野正在缓慢拉近。
+msg.wait = 请稍候。
+msg.goal = 目标：{0}
+msg.goal_none = 游戏尚未在屏幕上显示目标。
+msg.goal_hidden = 游戏当前没有显示目标。
+msg.goal_none_pause = 游戏尚未在屏幕上显示目标。暂停菜单显示：{0}
+msg.last_line = 最后一句：{0}
+msg.no_line = 还没有对话。
+msg.day_unknown = 游戏尚未显示日期卡。
+msg.speaker_line = {0}：{1}
+msg.nothing_happens = 什么也没发生。
+msg.not_enough_money = 金币不足。
+msg.not_enough_energy = 精力不足。
+msg.money = 金币：{0}。
+msg.energy = 精力：{0}。
+msg.stats = 金币：{0}。精力：{1}。
+msg.bars = 饱食度：{0}%。心情：{1}%。
+msg.reward = 奖励，金币：{0}。按回车关闭。
+msg.new_button = 新按钮：{0}。
+msg.marked = 游戏箭头所指
+msg.rooms_locked = 你现在不能去别的房间。
+msg.markers = 游戏箭头指向：{0}。
+msg.markers_new = 游戏箭头：{0}。
+msg.markers_none = 游戏箭头没有指向任何东西。
+msg.marker_count = {0}，{1}
+msg.marker_forms = 项|项
+msg.mita_here = 米塔在这里。
+msg.rooms_on_main = 在主界面切换房间。
+msg.enter_presses = 回车按下此处项目。
+msg.arrows_list_off = 上下方向键已在设置中关闭；使用 Page Up 和 Page Down 切换项目。
+msg.bought = 已购买：{0}。
+msg.room_count = 可点击：{0}
+msg.room_nothing = 没有可点击的东西
+msg.where_phone = 手机，{0}。
+msg.where_phone_room = 手机，{0}，{1}。
+msg.phone_empty = 此屏幕上没有可按下的东西。
+msg.exit_confirm = 再按一次退格键离开迷你游戏。
+msg.cannot_exit = 你无法离开这个迷你游戏。
+msg.no_back = 这里无法返回。按 Esc 打开暂停菜单。
+msg.items_forms = 项|项
+msg.coins_forms = 枚金币|枚金币
+msg.list_count = 列表中有：{0}。
+msg.room_new = 房间里的新东西：{0}。
+msg.item_gone = {0}从屏幕上消失了。
+msg.walk_intro = 行走中。方向键和 WASD 属于游戏。用 {0} 和 {1} 浏览目标。按 Shift+{2} 走向目标，按 {3} 使用目标。按 {4} 了解周围有什么。
+msg.can_move = 你可以移动了。
+msg.hold_body = 游戏正在移动你。
+msg.hold_look = 游戏正在转动你的视角。
+msg.hold_key = 现在不行：{0}。
+msg.tetris_key = 请先收起掌机：按 Esc。
+msg.state_free = 你可以行走。
+msg.state_held = 你现在不能行走：{0}。
+msg.coverage_end_mid = 这就是 {0} 版覆盖范围的终点。从这里开始，模组会读取菜单、暂停、目标和台词，但不会再为你带路。
+msg.saved = 进度已保存。
+msg.saved_chapter = 进度已保存。屏幕上的章节名：{0}。
+msg.chapter = 屏幕上的章节名：{0}。
+
+# --- edition ---
+edition.demo.gen = 试玩版
+edition.full.gen = 完整版游戏
+edition.unknown.gen = 未知游戏
+
+# --- hist ---
+hist.card = 描述：{0}。
+hist.confirmed = 已确认：{0}。
+hist.new_game = 新游戏。
+hist.step_failed = 模组在第 {0} 步出错。详情见日志。
+
+# --- f3 ---
+f3.card = 右侧：{0}
+f3.card_icon = 描述下方的图片：一张粉色掌机卡带
+
+# --- screen ---
+screen.photo = 拍照模式
+screen.menu_loading = 正在切换语言。
+screen.untitled = 菜单
+screen.logo = AIHASTO。按空格跳过。
+screen.loading = 正在加载。
+screen.menu_intro = 菜单开场。按空格跳过。
+screen.starting = 正在启动游戏。
+screen.pause = 暂停
+screen.gameplay = 游戏进行中。
+screen.unknown = 未知屏幕。
+screen.options_list = 选择列表
+screen.Location Menu = 主菜单
+screen.Location Load = 读取
+screen.Location MainOptions = 设置
+screen.Location Options Graphics = 图像
+screen.Location Options Game = 游戏设置
+screen.Location Achievements = 成就
+screen.Location Author = 开发者
+screen.Location OptionsChange = 选择列表
+screen.Location Clothes = 服装
+screen.Location ExitGame = 退出游戏？
+
+# --- role ---
+role.counter = 计数器
+role.button = 按钮
+role.slider = 滑块
+role.toggle = 开关
+role.list = 选择列表
+role.link = 链接，会打开浏览器
+
+# --- state ---
+state.on = 开
+state.off = 关
+state.disabled = 不可用
+state.dressed = 已穿戴
+state.cloth_locked = 已锁定
+state.locked_item = 锁定项目
+state.overwrites_save = 将覆盖存档
+state.ach_got = 已获得
+state.ach_not = 未获得
+
+# --- ach ---
+ach.hidden_name = 隐藏名称
+ach.summary = 已获得：{0}，未获得：{1}
+
+# --- ui ---
+ui.Button Animation = 动画
+ui.Button Right = 向右转
+ui.Button Left = 向左转
+ui.Button Steam = Steam
+ui.Button Back = 返回
+
+# --- f1 ---
+f1.screen_count = {0}，{1}。
+
+# --- f4 ---
+f4.version = 版本：{0}。
+f4.save_yes = 有可继续的存档。
+f4.save_no = 没有可继续的存档。
+f4.achievements = 成就：{0}。
+f4.language = 游戏语言：{0}。配音：{1}。
+
+# --- emo ---
+emo.smile = （微笑）
+emo.sad = （悲伤）
+emo.wink = （眨眼）
+emo.grin = （咧嘴笑）
+emo.tongue = （吐舌）
+emo.heart = （爱心）
+emo.squint = （眯紧眼睛）
+emo.silence = （沉默）
+
+# --- name ---
+name.prefilled = 输入框中已有：{0}。字母和退格由游戏本身处理；回车确认。
+name.prompt = 游戏要求输入名字。输入字母，回车确认。
+name.upper = 大写 {0}
+name.removed = 已删除 {0}
+name.empty = 名字输入框为空。
+name.value = 名字：{0}。
+name.full = 再输入字母就放不下了。
+name.mapped = {0} 已改为 {1}
+name.not_letter = 只能输入 A 到 Z 的字母。
+name.only_letters = 只能输入字母、退格和回车。
+name.spell_upper = 大写 {0}
+name.rules = 名字只能使用 A 到 Z 的拉丁字母，最多 {0} 个。游戏要求至少三个字母；不足三个字母时，游戏会用字母 A 补齐。按退格删除，按 Home 朗读整个名字。
+name.padded = 名字太短，游戏已补齐：{0}。按回车确认，按退格删除。
+name.confirmed = 名字已确认：{0}。
+
+# --- phone ---
+phone.done.Squa = 衣柜正移到标记的位置。
+phone.screen.main = 主界面
+phone.screen.shop = 商店
+phone.screen.shop_category = 分类
+phone.screen.games = 迷你游戏
+phone.screen.popup = 购买弹窗
+phone.screen.reward = 奖励
+phone.screen.dialogue = 对话
+phone.screen.day = 日期卡
+phone.screen.zoom = 特写
+phone.screen.wait = 请稍候
+phone.screen.name = 名字
+phone.screen.game.cooking = 迷你游戏：切菜
+phone.screen.game.cartridge = 迷你游戏：卡带
+phone.screen.game.chip = 迷你游戏：电路
+phone.screen.game.sorting = 迷你游戏：分类
+phone.screen.game.unknown = 迷你游戏
+phone.group.buttons = 按钮
+phone.group.room = 房间里
+phone.group.items = 物品
+phone.group.parts = 部件
+phone.group.figures = 形状
+phone.group.boxes = 箱子
+phone.group.tiles = 图块
+phone.case_number = 第 {0} 项
+phone.room.0 = 厨房
+phone.room.1 = 客厅
+phone.room.2 = 卧室
+phone.room.3 = 卫生间
+phone.btn.gift = 礼物
+phone.btn.close_window = 关闭窗口
+phone.btn.close_game = 离开迷你游戏
+phone.btn.reward_close = 关闭奖励弹窗
+phone.btn.popup_close = 关闭弹窗
+phone.btn.unknown = 按钮
+phone.obj.Trash = 衣物
+phone.obj.Basket = 脏衣篓
+phone.obj.Food = 鸡汤原料
+phone.obj.Squa = 衣柜位置
+phone.obj.unknown = 东西
+phone.icon.chicken soup = 鸡汤
+phone.icon.soup 2 = 罗宋汤
+phone.icon.soup 3 = 奶油汤
+phone.icon.main 1 = 煎蛋卷
+phone.icon.main 2 = 土豆泥配肉饼
+phone.icon.main 3 = 三文鱼
+phone.icon.snack 1 = 寿司
+phone.icon.snack 2 = 披萨
+phone.icon.snack 3 = 蛋糕
+phone.icon.drink 1 = 橙汁
+phone.icon.drink 2 = 咖啡
+phone.icon.drink 3 = 罐装汽水
+phone.icon.display 1 = 带天线的小红电视
+phone.icon.display 2 = 灰色显示器
+phone.icon.display 3 = 灰色电视
+phone.icon.bed 1 = 金属床
+phone.icon.bed 2 = 木床
+phone.icon.bed 3 = 带床柱的大木床
+phone.icon.chair 1 = 木凳
+phone.icon.chair 2 = 木椅
+phone.icon.chair 3 = 粉色软垫椅
+phone.icon.table 1 = 单腿小圆桌
+phone.icon.table 2 = 四条腿的圆桌
+phone.icon.table 3 = 铺桌布的长方桌
+phone.icon.game 1 = 带上下箭头的粉色卡带
+phone.icon.game 2 = 带点间路径的粉色图块
+phone.icon.game 3 = 绿色电路板
+phone.icon.game 4 = 带彩色符号的纸箱
+phone.icon.game 5 = 藤篮和鸡蛋
+phone.icon.game 6 = 带开关的灰色面板
+phone.icon.game 7 = 带箭头的蓝色传送门
+phone.icon.game 8 = 带跳跃箭头的草地平台
+phone.icon.game 9 = 有奔跑角色的赛道
+phone.icon.game 10 = 蜿蜒小路旁的塔楼
+phone.icon.game 11 = 彩色球和发射器
+phone.icon.game 12 = 彩色方块
+phone.icon.present = 礼物
+
+# --- pos ---
+pos.left = 左侧
+pos.center = 中间
+pos.right = 右侧
+pos.top = 顶部
+pos.bottom = 底部
+pos.both = {0}，{1}
+
+# --- detail ---
+detail.price = {0}
+detail.price_ok = 买得起
+detail.price_low = 金币不足
+detail.energy = {0} 点精力
+detail.energy_ok = 精力足够
+detail.energy_low = 精力不足
+detail.where = 在屏幕{0}
+
+# --- trash ---
+trash.taken = 拿起来了。篮子上面出现了一个箭头。
+trash.basket = 放进篮子。还剩{0}。
+trash.done = 放进篮子。全部清理完了。
+trash.held = 拿在手里
+
+# --- cook ---
+cook.carrot = 胡萝卜
+cook.potato = 土豆
+cook.knife = 刀
+cook.on_board = 在案板上
+cook.knife_hint = 按向下方向键或回车切
+cook.taken = 案板上：{0}。
+cook.knife_ready = 刀已就绪。按向下方向键切。
+cook.cut = 切好了。还剩{0}。
+cook.food_done = 切完了。
+cook.knife_back = 刀还没回来。
+cook.not_ready = 请先把蔬菜放到案板上。
+
+# --- cart ---
+cart.switch = 开关
+cart.cartridge = 卡带 {0}
+cart.bolt = 螺丝 {0}
+cart.up = 盖子
+cart.plan = 电路板
+cart.ready = 就绪
+cart.held = 拿在手里
+cart.fell = 卡带从管道里掉落：{0}。
+cart.taken = 手里拿着：{0}。螺丝：{1}。
+cart.view = 视野中：{0}。
+cart.view_none = 这一面没有可点击的部件。左右方向键旋转卡带。
+cart.turning = 正在旋转。
+cart.rotate_need_held = 只能旋转你拿在手里的卡带。
+cart.bolt_out = 已拧下。剩余螺丝：{0}。
+cart.part_free = 可以取下：{0}。
+cart.part_off = 已取下：{0}。
+cart.done = 卡带已完成。还剩{0}。
+
+# --- sort ---
+sort.figure.1 = 红色球体
+sort.figure.2 = 蓝色立方体
+sort.figure.3 = 绿色金字塔
+sort.figure = 形状
+sort.box = {0}箱子
+sort.box.red = 红色
+sort.box.green = 绿色
+sort.box.blue = 蓝色
+sort.held = 拿在手里
+sort.taken = 手里拿着：{0}。现在轮到箱子。
+sort.hit = 放进去了。还剩{0}。
+sort.bounced = 它弹回了堆里。
+
+# --- chip ---
+chip.arc = 弯道 {0} 和 {1}
+chip.straight_h = 水平直线
+chip.straight_v = 垂直直线
+chip.dir.left = 左
+chip.dir.right = 右
+chip.dir.up = 上
+chip.dir.down = 下
+chip.empty = 空
+chip.cell = 第 {0} 行第 {1} 列：{2}
+chip.entry = 入口：第 {0} 行，{1}边缘。
+chip.exit = 出口：第 {0} 行，{1}边缘。
+chip.edge.left = 左
+chip.edge.right = 右
+chip.edge.top = 上
+chip.edge.bottom = 下
+chip.tile = 图块：{0}，第 {1} 个，共 {2} 个。
+chip.placed = 已放置：{0}。第 {1} 行第 {2} 列。
+chip.tile_now = 手里的图块：{0}。
+chip.need_tile = 先用 Page Up 或 Page Down 选择一个图块。
+chip.row = 第 {0} 行：{1}。
+chip.board_edge = 棋盘边缘。
+chip.intro = 棋盘是 4 乘 4。方向键在格子上移动，Page Up 和 Page Down 选择图块，回车放置。
+chip.no_tile = 未选择
+
+# --- unit ---
+unit.meter_forms = 米|米
+unit.meter_fraction = 米
+unit.meter_zero = 不到 10 厘米
+unit.cm = {0} 厘米
+
+# --- fmt ---
+fmt.ratio = $1 比 $2
+fmt.of = $2 分之 $1
+
+# --- gate ---
+gate.free = 你可以行走
+gate.animation = 游戏正在移动你
+gate.look = 游戏正在转动你的视角
+gate.dont_move = 游戏让你站在原地
+gate.cutscene = 正在播放过场动画
+gate.choice = 游戏正在等待选择
+gate.console = 开发者控制台已打开
+gate.tetris = 你正拿着掌机
+gate.view_held = 游戏现在控制着你的视角
+gate.none = 视野中没有玩家角色
+gate.game_keys = 游戏正在等待移动按键
+gate.minigame = 迷你游戏正在进行
+gate.look_only = 游戏允许你环顾四周，但还不能行走
+gate.window = 游戏正在等待窗口中的选择
+
+# --- dlg ---
+dlg.player_label = 你
+dlg.bg_label = {0}，在背景中
+dlg.bg_label_anon = 在背景中
+dlg.question_marks = 只有问号
+dlg.name_marks = 名字处是问号
+dlg.question_marks_inline = 问号
+dlg.original = {0}；英文版中：{1}
+
+# --- key ---
+key.space = 空格
+key.enter = 回车
+key.escape = Esc
+key.tab = Tab
+
+# --- key names and key help (F5) ---
+keyname.None = 无按键
+keyname.PageUp = Page Up
+keyname.PageDown = Page Down
+keyname.Return = 回车
+keyname.KeypadEnter = 小键盘回车
+keyname.Space = 空格
+keyname.LeftControl = 左 Ctrl
+keyname.RightControl = 右 Ctrl
+keyname.LeftAlt = 左 Alt
+keyname.RightAlt = 右 Alt
+keyname.LeftShift = 左 Shift
+keyname.RightShift = 右 Shift
+keyname.CapsLock = Caps Lock
+keyname.LeftBracket = 左方括号
+keyname.RightBracket = 右方括号
+keyname.Comma = 逗号
+keyname.Period = 句号
+keyname.Slash = 斜杠
+keyname.Backslash = 反斜杠
+keyname.Semicolon = 分号
+keyname.Quote = 单引号
+keyname.BackQuote = Tab 上方的键
+keyname.Minus = 减号
+keyname.Equals = 等号
+keyname.UpArrow = 上方向键
+keyname.DownArrow = 下方向键
+keyname.LeftArrow = 左方向键
+keyname.RightArrow = 右方向键
+keyname.keypad = 小键盘 {0}
+help.more = 连按两次 {0}：其他按键。
+help.more_all = 连按三次 {0}：所有地方都能用的按键。
+help.mg.info = {0}、{1}、{2} 和 {3}：询问迷你游戏中正在发生什么。
+help.wait = 现在不需要按任何键。
+help.outside = 这里使用游戏本身的按键。模组不会描述这个地方。
+help.menu.move = 上下方向键：切换项目。
+help.menu.value = 左右方向键：更改数值。
+help.menu.step = 按住 Shift 加方向键：以更大步长调整。
+help.menu.use = 回车：选择。
+help.menu.default = {0}：恢复默认值。
+help.menu.back = {0}：返回上一屏幕。
+help.menu.resume = Esc：返回游戏。
+help.menu.info = {0}：当前是什么屏幕。{1}：选中的项目。{2}：整个屏幕。{3}：进度和存档。
+help.phone.move = {0} 和 {1}：下一个和上一个项目。
+help.phone.use = {0}：按下它。
+help.phone.rooms = 左右方向键：切换房间。
+help.phone.rotate = 左右方向键：旋转你拿着的卡带。
+help.phone.cut = 向下方向键：案板上有蔬菜时切菜。
+help.phone.back = {0}：返回。
+help.phone.group = Shift+{0} 和 Shift+{1}：切换另一组项目。
+help.phone.read = {0}：重听项目。{1}：描述项目。
+help.phone.info = {0}：屏幕上的内容。{1}：选中的项目。{2}：金币和精力。{3}：目标。
+help.phone.info2 = 连按两次 {0}：所有项目。{1}：游戏箭头所指的东西。{2}：饱食度和心情。{3}：日期和最后一句。
+help.choice.move = {0} 和 {1}：下一个和上一个回答。
+help.choice.use = {0}：选择回答。
+help.choice.read = {0}：重听回答。{1}：所有回答。
+help.choice.escape = 在这里按 Esc 选择列表最下方的回答。
+help.window.move = {0} 和 {1}：下一个和上一个按钮。
+help.window.read = {0}：重听按钮。{1}：朗读整个窗口。
+help.sounds = 连按两次 {0}：各种声音的含义。
+help.tetris.arrows = 方向键：玩掌机游戏。
+help.auto.on = 自动领航正在控制。你现在不需要按任何键。
+help.auto.stop = Shift+{0}：停止自动领航。
+help.auto.start = Shift+{0}：开启自动领航。
+help.march.stop = Shift+{0}：停止行走。
+help.tetris = Esc：收起掌机。
+help.hold = 当前：{0}。
+help.walk.go = Shift+{0}：走向目标。
+help.walk.use = {0}：使用目标。
+help.walk.pass = Shift+{0}：穿过门或通道。
+help.walk.remote = {0}：远程使用。
+help.walk.browse = {0} 和 {1}：下一个和上一个目标。
+help.walk.group = Shift+{0} 和 Shift+{1}：切换另一组目标。
+help.walk.read = {0}：重听目标。{1}：描述目标。
+help.walk.turn = {0} 和 {1}：向左转和向右转。{2}：向后转。
+help.walk.info = {0}：你所在的位置和附近的东西。{1}：你面前的东西。{2}：你随身携带的东西。{3}：目标。
+help.walk.info2 = 连按两次 {0}：通道。{1}：游戏要求的按键。{2}：你是否可以行走。{3}：最后的提示或文字。
+help.walk.face = Shift+{0}：看向目标。
+help.walk.around = Shift+{0}：环顾四周。
+help.walk.crouch = {0}：蹲下或站起。
+help.walk.where = {0}：你所在的房间或地点。
+help.walk.teleport = 左 Alt+{0}：无法走到目标时直接传送到目标。
+help.walk.game = 游戏本身的按键：方向键或 W、A、S、D 行走，E 使用，Esc 打开暂停菜单。
+help.all.silence = 右 Ctrl：让读屏软件静音。游戏不使用这个键。
+help.all.history = {0} 和 {1}：历史记录中更早和更晚的句子。
+help.all.toggle = 左 Alt+{0}：关闭或开启模组语音。
+help.all.volume = 左 Alt+{0} 和左 Alt+{1}：模组声音变小和变大。
+help.all.diag = {0}：保存游戏状态用于错误报告。{1}：运行模组自检。
+help.all.changed = 设置中更改的按键：{0}。
+help.all.changed_pair = {0} 现在是 {1}
+help.all.settings = 你可以在游戏的 UserData 文件夹中的 MelonPreferences.cfg 文件里更改按键和设置。
+msg.ready_help = {0}：当前地点可用的按键。
+msg.wrong_build_unknown = MiSide Access {0}：模组无法识别这个游戏，正在关闭。它只支持 MiSide 和 MiSide 试玩版。请检查模组文件是否放在正确游戏的 Mods 文件夹中，以及你是否有最新版本的模组。
+
+# --- mg ---
+mg.keys_only = 你使用游戏本身的按键来玩这个迷你游戏。F1 到 F4 会播报它的状态，连按两次 F1 会重听操作说明。
+mg.no_controls = 操作方式尚不清楚。
+mg.no_state = 状态尚不清楚。
+
+# --- snd ---
+snd.volume = 模组声音：{0}。
+snd.volume_zero = 模组声音：0，已静音。
+snd.unavailable = 模组声音在这个游戏中不可用；详情见日志。
+
+# --- popup ---
+popup.line = 弹窗：{0}。
+
+# --- time ---
+time.hour_forms = 小时|小时
+time.minute_forms = 分钟|分钟
+time.second_forms = 秒|秒
+time.zero = 0 秒
+
+# --- choice ---
+choice.forms = 个回答|个回答
+choice.open = 选项，{0}。第 1 个，共 {1} 个：{2}
+choice.item = {0}，第 {1} 个，共 {2} 个。
+choice.arrow = ，带箭头表示还有更多
+choice.first = 第一个回答。
+choice.last = 最后一个回答。
+choice.all = 所有回答：{0}。
+choice.all_item = {0}：{1}
+choice.hint = Page Up 和 Page Down 浏览回答，回车选择。在这里按 Esc 选择最下方的回答。
+choice.chosen = 已选择：{0}
+choice.closed = 对话已结束。
+choice.waiting = 游戏正在等待你的回答。
+choice.f1 = 游戏正在等待你的回答；{0}，已选中：{1}。在这里按 Esc 选择最下方的回答。
+choice.none = 选择窗口已经关闭。
+choice.keyed = {0}：{1}
+choice.hint_full = Page Up 和 Page Down 浏览回答，回车选择。
+choice.f1_full = 游戏正在等待你的回答；{0}，已选中：{1}。
+choice.escape = 在这里按 Esc 选择这个回答：{0}
+choice.digits = 回答旁边的数字是游戏按键：按数字行上的数字可以直接选择一个回答。
+
+# --- sight ---
+sight.line = {0}，{1}，{2}{3}{4}。
+sight.line_close = {0}，就在你旁边{1}{2}。
+sight.edge_left = ，在视野左边缘
+sight.edge_right = ，在视野右边缘
+sight.activity_only = {0} {1}。
+
+# --- face ---
+face.line = {0}{1}。
+face.0 = 微笑
+face.1 = 露出疑问的神情
+face.2 = 微笑
+face.3 = 露出难过神情
+face.4 = 面无表情，一动不动
+face.5 = 生气
+face.6 = 露出奇怪的笑容
+face.7 = 脸红
+face.8 = 微笑
+face.9 = 吐舌头
+face.10 = 尴尬地笑
+face.11 = 很惊讶
+face.12 = 闭上眼睛
+face.13 = 半闭着眼睛
+face.14 = 露出怀疑的神情
+face.15 = 绷紧了脸
+face.16 = 不高兴
+face.17 = 嘴唇微微张开
+face.18 = 露出好奇的神情
+face.19 = 露出高高在上的神情
+face.20 = 睁大眼睛
+face.now = 现在她{0}。
+
+# --- walk ---
+walk.char_blocks = {0}挡住了去路。
+walk.char_steps_aside = {0}让开了路。
+walk.cannot_talk = 你现在不能和这个角色交谈。
+walk.group.0 = 物品
+walk.group.1 = 家具
+walk.group.2 = 通道和门
+walk.group.3 = 角色
+walk.group_line = {0}，{1}。
+walk.group_empty = {0}：没有。
+walk.target_forms = 个目标|个目标
+walk.target = {0}，{1}，{2}，{3}{4}。
+walk.hour = {0} 点钟方向
+walk.hour_at = 在 {0} 点钟方向
+walk.target_around = {0}，{1}，就在你周围{2}。
+walk.around_here = {0}：就在你周围。
+walk.low = ，较低
+walk.high = ，较高
+walk.glows = ，在发光
+walk.no_target = 没有选中目标。使用 Page Up 和 Page Down 选择。
+walk.no_targets = 视野里什么也没有。
+walk.generic_thing = 东西
+walk.door_to = 通往{0}的门
+walk.door_generic = 门
+walk.where_room = {0}。
+walk.where_door = 在{0}和{1}之间的门口。
+walk.unknown_place = 未知地点。
+walk.desc_reach = 伸手可及。
+walk.desc_far = 太远够不着：{0}。
+walk.desc_door_open = 门半开着。
+walk.desc_door_closed = 门关着。
+walk.desc_locked = 已锁上。
+walk.something = 某个没有名字的东西
+walk.aim_missed = 你没瞄准目标，它太小或者正在移动。再按一次回车。
+walk.wall = 墙
+walk.obstacle = 不在列表上的障碍物
+walk.step_left = 向左走一步就能看到。
+walk.step_right = 向右走一步就能看到。
+walk.step_either = 往旁边走一步就能看到。
+walk.going = 正在走向：{0}，{1}。
+walk.passing = 正在穿过：{0}。
+walk.arrived = 你已到达：{0}。
+walk.arrived_usable = 你已到达：{0}。可以使用。
+walk.arrived_remote = 你已到达：{0}。无法再靠近；按 G 应该可以从这里够到。
+walk.already_there = 你已经在这里了：{0}。
+walk.stopped = 你停下了。
+walk.interrupted_keys = 行走已停止，你接管了操作。
+walk.interrupted_escape = 行走已停止。
+walk.interrupted_hold = 行走已停止：{0}。
+walk.target_gone = 行走已停止：目标消失了。
+walk.too_long = 行走已停止：耗时太长。
+walk.no_path = 找不到通往{0}的路。万不得已时，按左 Alt+Home 会把你移到它附近。
+walk.no_path_plain = 从这里看不到通往{0}的路。
+walk.teleport_limited = 紧急传送在这里已关闭；可通过 TeleportWhereLimited 设置开启。
+walk.lookbox_out = 正在把你向{0}移动到空闲位置。
+walk.stuck = 你在{0}这里卡住了。万不得已时，按左 Alt+Home 会把你移到目标附近。
+walk.stuck_unknown = 你卡住了。万不得已时，按左 Alt+Home 会把你移到目标附近。
+walk.stuck_plain = 你在{0}这里卡住了。
+walk.stuck_unknown_plain = 你卡住了。
+walk.not_passage = 那不是通道。按 Shift+Home 会带你走向目标。
+walk.door_locked = 已锁上。
+walk.door_blocked = 你从这里过不去。
+walk.door_fake = 这扇门打不开。
+walk.teleported = 已移动到附近：{0}。
+walk.teleport_door = 已移动到门前。按 Shift+Home 会带你继续穿过门，前往：{0}。
+walk.teleport_fail = 无法把你移到那里。
+walk.teleport_cut = 只移动到了游戏开始某个事件的位置。按 Shift+Home 继续前进。
+walk.teleport_partial = 已尽可能靠近。距离{0}还有 {1}。
+walk.teleport_moving = 传送在这里不起作用。按 Shift+Enter 带你过去。
+walk.teleport_at_door = 你已经在门前了。按 Shift+Home 会带你继续穿过门，前往：{0}。
+walk.confirm_teleport = 万不得已：移动到附近：{0}。再按一次左 Alt+Home 确认。
+walk.confirm_remote = 远程使用：{0}。再按一次 G 确认。
+walk.zone_nothing = 你就站在里面。什么也没发生。
+walk.use_interrupted = 使用被打断：{0}。
+walk.use_interrupted_plain = 使用被打断。
+walk.too_far = 太远了：{0}。按 Shift+Home 走过去。
+walk.aiming = 正在瞄准。
+walk.blocked_by = 挡路的是：{0}。
+walk.not_now = 你现在不能使用那个。
+walk.use_passage = 那是通道。按 Shift+Enter 穿过。
+walk.use_furniture = 那个不能使用。按 Shift+Home 走过去。
+walk.remote = 远程：{0}。
+walk.remote_fail = 你现在不能使用那个，远程也不行。
+walk.key_hint = 游戏要求按 {0}：{1}。
+walk.key_hint_wait = 游戏要求按 {0}：{1}。这是游戏按键。
+walk.key_hints_multi = 游戏要求按 {0}。
+walk.key_hints_wait_multi = 游戏要求按 {0}。这些是游戏按键。
+walk.key_hints_or = "，或 "
+walk.hint_pair = {0}：{1}
+walk.nothing_changed = 什么也没变。
+walk.nothing_to_use = 这里没有可以使用的东西。
+walk.item_taken = 你随身携带：{0}。
+walk.item_given = 已放下：{0}。
+walk.item_none_left = 你的物品栏是空的。
+walk.appeared = 出现了：{0}。
+walk.glow_started = 开始发光：{0}。
+walk.disappeared = 消失了：{0}。
+walk.turned = 正在转身。
+walk.facing = 正前方：{0}。
+walk.facing_wall = 前方有障碍物，{0}。
+walk.facing_named = 正前方：{0}，{1}。
+walk.surface_wall = 墙
+walk.surface_floor = 地板
+walk.surface_wall_acc = 墙
+walk.surface_floor_acc = 地板
+walk.surface_edge = 边缘，另一侧更低
+walk.surface_edge_acc = 边缘，另一侧更低
+walk.f2_surface = 你正看着{0}，{1}。
+walk.face_blocked = 面向：{0}。挡路的是：{1}。
+walk.facing_open = 前方是开阔空间。
+walk.view_held = 游戏现在控制着你的视角。
+walk.face_target = 面向：{0}。
+walk.look_around = 正在环顾四周。
+walk.look_around_result = 周围可见：{0}。
+walk.look_around_none = 周围没有可见的可用东西。
+walk.cannot_crouch = 这里不能蹲下。
+walk.crouch_on = 你蹲下了。
+walk.crouch_off = 你站起来了。
+walk.f1_nearest = 最近的：{0}。
+walk.f1_furniture = 家具：{0}。
+walk.f1_more = 以及另外 {0} 项
+walk.f1_no_furniture = 这里没有家具。
+walk.f1_passages = 通道：{0}。
+walk.f1_no_passages = 视野中没有通道。
+walk.f2_cast = 你正看着：{0}，{1}。
+walk.f2_cast_usable = 你正看着：{0}，{1}。可以使用。
+walk.f2_nothing = 你正看着一个不能使用的东西，{0}。
+walk.f2_void = 视线前方没有什么靠近的东西。
+walk.f2_hints = 游戏要求按一个键：{0}。
+walk.f2_no_hints = 游戏现在没有要求按键。
+walk.f3_items = 你随身携带：{0}。
+walk.f3_nothing = 你身上什么也没带。
+walk.f4_last_hint = 最后的提示：{0}
+walk.f4_last_text = 最后的文字：{0}
+walk.f4_none = 屏幕上还没有提示或文字。
+walk.text_line = {0}：{1}
+walk.text_new = 新文字：{0}
+walk.text_changed = 文字变了：{0}
+walk.text_offview = {0}，在 {1} 点钟方向。
+walk.tetris_on = 你拿出一台掌机。游戏会自动进行；方向键接管操作，按 Esc 收起掌机。
+walk.tetris_off = 掌机已收起。
+walk.tetris_lost = 掌机游戏失败，得分 {0}。
+walk.tetris_score = 手里拿着掌机，得分 {0}。按 Esc 收起。
+walk.tetris_on_full = 你拿出一台掌机。游戏会自动进行；方向键接管操作，按 Shift+Home 开启自动领航。
+walk.tetris_on_auto = 你拿出一台掌机。自动领航正在玩；按 Shift+Home 停止。
+walk.tetris_lost_auto = 掌机游戏失败，得分 {0}。自动领航会重新开始。
+walk.tetris_25 = 25 金币。
+walk.tetris_auto_off = 掌机自动领航已停止；你用方向键玩。按 Shift+Home 恢复。
+walk.tetris_auto_on = 掌机自动领航正在玩。按 Shift+Home 停止。
+
+# --- col ---
+col.cartridge = 收集用卡带
+col.flash = 收集用 U 盘
+col.seen = 已在列表中：{0}，{1}{2}。
+col.cartridge_noun = 卡带
+col.flash_noun = U 盘
+col.shield = 现在不行：拾取动画会把你移到一个游戏会开始其场景的位置，拾取就会丢失。{0}仍留在列表中，场景结束后你就可以拿。如果场景还没开始，你继续前进时它就会开始；前进路线会带你去游戏预期的地方。
+col.interrupted = 拾取被打断：游戏开始了它的场景，{0}没有加入收藏。它仍留在列表中；场景结束后再拿一次。
+col.interrupted_plain = 拾取被打断：{0}没有加入收藏。它仍留在列表中；再拿一次。
+col.lost = 拾取失败：{0}消失，没有加入收藏。下次读取章节时它会重新出现。
+col.and = " 和 "

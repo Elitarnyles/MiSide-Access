@@ -1,0 +1,248 @@
+# MiSide Access: Simplified Chinese language pack, table "furn.location7" (Scenes\Location7\Location7Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- sypialnia ---
+sypialnia.lodowka.name = 冰箱
+sypialnia.lodowka.short = 冰箱
+sypialnia.lodowka.desc = 靠墙放着一台高大的青绿色冰箱，显得格格不入；上面有一个盘子，盘里放着一个红苹果。
+sypialnia.kosz.name = 木箱
+sypialnia.kosz.short = 木箱
+sypialnia.kosz.desc = 门边有一个蓝色塑料箱，里面有一个米色包。
+sypialnia.taboret.name = 凳子
+sypialnia.taboret.short = 凳子
+sypialnia.taboret.desc = 一张木凳，上面放着一盆盆栽。
+sypialnia.lustro.name = 镜子
+sypialnia.lustro.short = 镜子
+sypialnia.lustro.desc = 一面带框的高大镜子靠在墙上。
+sypialnia.krzeslo_obrotowe.name = 转椅
+sypialnia.krzeslo_obrotowe.short = 转椅
+sypialnia.krzeslo_obrotowe.desc = 一把带轮子的粉色转椅，放在一块米色小地毯上；旁边没有书桌。
+sypialnia.krzeslo.name = 扶手椅
+sypialnia.krzeslo.short = 扶手椅
+sypialnia.krzeslo.desc = 一把带木腿的粉色扶手椅。
+sypialnia.szafka.name = 转角柜
+sypialnia.szafka.short = 柜子
+sypialnia.szafka.desc = 角落里有一个矮柜。
+sypialnia.lampa.name = 灯
+sypialnia.lampa.short = 灯
+sypialnia.lampa.desc = 一盏吸顶灯。
+
+# --- - ---
+-.drzwi_sypialnia.name = 门
+-.drzwi_sypialnia.short = 门
+-.drzwi_sypialnia.desc = 墙上有一扇门。
+
+# --- lazienka ---
+lazienka.kanapa.name = 沙发
+lazienka.kanapa.short = 沙发
+lazienka.kanapa.desc = 一张沙发，放在卫生间里显得完全格格不入。
+lazienka.naroznik.name = 转角沙发
+lazienka.naroznik.short = 转角沙发
+lazienka.naroznik.desc = 它立在卫生间里。
+lazienka.fotel.name = 扶手椅
+lazienka.fotel.short = 扶手椅
+lazienka.fotel.desc = 一把柔软的扶手椅。
+lazienka.sedes.name = 马桶
+lazienka.sedes.short = 马桶
+lazienka.sedes.desc = 靠墙放着一个马桶。
+lazienka.roslina.name = 植物
+lazienka.roslina.short = 植物
+lazienka.roslina.desc = 一盆盆栽。
+
+# --- salon ---
+salon.lampy.name = 落地灯
+salon.lampy.short = 落地灯
+salon.lampy.desc = 靠窗的墙边立着一丛高高的落地灯；它们之间的地板上还有小灯。唯一能通过的窄道正对着窗户。
+salon.szafka_buty.name = 鞋柜
+salon.szafka_buty.short = 鞋柜
+salon.szafka_buty.desc = 一个窄鞋柜。
+salon.szafka_kwiatek.name = 圆桌
+salon.szafka_kwiatek.short = 圆桌
+salon.szafka_kwiatek.desc = 又小又矮。
+salon.stolik.name = 茶几
+salon.stolik.short = 小桌子
+salon.stolik.desc = 一张矮茶几。
+salon.stojak.name = 伞架
+salon.stojak.short = 伞架
+salon.stojak.desc = 落地灯旁有一个伞架。
+salon.koszyk.name = 篮子
+salon.koszyk.short = 篮子
+salon.koszyk.desc = 白色的圆形篮子，带盖子；放在地板上。
+salon.szafka.name = 柜子
+salon.szafka.short = 柜子
+salon.szafka.desc = 门边有一个矮柜。
+salon.lampa.name = 吸顶灯
+salon.lampa.short = 灯
+salon.lampa.desc = 一盏带灯的吸顶风扇。
+
+# --- telewizor ---
+telewizor.telewizor.name = 电视机
+telewizor.telewizor.short = 电视机
+telewizor.telewizor.desc = 一台黑屏的平板电视。
+telewizor.siedzisko.name = 长凳
+telewizor.siedzisko.short = 长凳
+telewizor.siedzisko.desc = 电视机前有一张低矮柔软的长凳。
+telewizor.beczka.name = 桶
+telewizor.beczka.short = 桶
+telewizor.beczka.desc = 一个金属桶。
+telewizor.karton.name = 盒子
+telewizor.karton.short = 盒子
+telewizor.karton.desc = 地板上有一个纸箱。
+telewizor.lampa_foto.name = 摄影灯
+telewizor.lampa_foto.short = 摄影灯
+telewizor.lampa_foto.desc = 三脚架上的摄影灯。
+telewizor.kanistry.name = 油桶
+telewizor.kanistry.short = 油桶
+telewizor.kanistry.desc = 四个蓝色油桶靠墙排成一排。
+telewizor.roslina.name = 大植物
+telewizor.roslina.short = 植物
+telewizor.roslina.desc = 灰色花盆里的一棵高挑纤细的小树。
+telewizor.kosz.name = 垃圾桶
+telewizor.kosz.short = 垃圾桶
+telewizor.kosz.desc = 斗柜旁有一个粉色小垃圾桶。
+telewizor.komoda.name = 带台灯的斗柜
+telewizor.komoda.short = 斗柜
+telewizor.komoda.desc = 门边有一个木制斗柜，上面放着一盏粉色灯罩的台灯；上方的搁板上有一个灭火器。
+
+# --- korytarze ---
+korytarze.szafka_poduszka.name = 带靠垫的柜子
+korytarze.szafka_poduszka.short = 带靠垫的柜子
+korytarze.szafka_poduszka.desc = 角落里有一个矮柜；上面放着一个靠垫。
+
+# --- - ---
+-.schody_1.name = 楼梯
+-.schody_1.short = 楼梯
+-.schody_1.desc = 楼梯。
+-.schody_2.name = 楼梯
+-.schody_2.short = 楼梯
+-.schody_2.desc = 楼梯。
+-.schody_3.name = 楼梯
+-.schody_3.short = 楼梯
+-.schody_3.desc = 楼梯。
+-.schody_4.name = 楼梯
+-.schody_4.short = 楼梯
+-.schody_4.desc = 楼梯。
+
+# --- dlugi ---
+dlugi.szafa.name = 衣柜
+dlugi.szafa.short = 衣柜
+dlugi.szafa.desc = 侧走廊的墙边立着一个高衣柜。
+dlugi.szafki_nocne.name = 窄柜
+dlugi.szafki_nocne.short = 窄柜
+dlugi.szafki_nocne.desc = 白色的，带抽屉，在衣柜旁边；其中一个上面放着一个藤编盒子。
+dlugi.szafka_okno.name = 木柜
+dlugi.szafka_okno.short = 木柜
+dlugi.szafka_okno.desc = 靠着墙；上面有两个游戏手柄和一个装着铅笔的杯子。
+dlugi.koszyk.name = 篮子
+dlugi.koszyk.short = 篮子
+dlugi.koszyk.desc = 白色的圆形篮子，带盖子；放在地板上。
+dlugi.roze.name = 玫瑰
+dlugi.roze.short = 玫瑰
+dlugi.roze.desc = 地板上的花瓶里插着玫瑰。
+dlugi.lawka.name = 座位
+dlugi.lawka.short = 座位
+dlugi.lawka.desc = 靠墙的一个低矮柔软的座位。
+dlugi.wiadro.name = 水桶
+dlugi.wiadro.short = 水桶
+dlugi.wiadro.desc = 地板上的一个水桶。
+dlugi.kartony.name = 箱子
+dlugi.kartony.short = 箱子
+dlugi.kartony.desc = 几个箱子叠放在一起。
+dlugi.roslina.name = 植物
+dlugi.roslina.short = 植物
+dlugi.roslina.desc = 一盆盆栽。
+dlugi.lampa.name = 吸顶灯
+dlugi.lampa.short = 灯
+dlugi.lampa.desc = 一盏吸顶灯。
+
+# --- - ---
+-.czlowiek.name = 男人
+-.czlowiek.short = 男人
+-.czlowiek.desc = 一个男人。
+
+# --- kartony ---
+kartony.szafka.name = 转角柜
+kartony.szafka.short = 柜子
+kartony.szafka.desc = 房间角落里的一个窄柜。
+kartony.stos_sciana.name = 靠墙的箱子堆
+kartony.stos_sciana.short = 靠墙的箱子堆
+kartony.stos_sciana.desc = 靠墙叠放着几个箱子。
+kartony.stos_srodek.name = 中间的箱子堆
+kartony.stos_srodek.short = 中间的箱子堆
+kartony.stos_srodek.desc = 房间中间叠放着箱子。
+kartony.skrzynki.name = 箱子和木箱
+kartony.skrzynki.short = 箱子和木箱
+kartony.skrzynki.desc = 门边靠墙放着箱子和木箱。
+kartony.kartony_drzwiczki.name = 靠墙的箱子
+kartony.kartony_drzwiczki.short = 靠墙的箱子
+kartony.kartony_drzwiczki.desc = 两个靠墙的箱子。
+kartony.lampa.name = 吸顶灯
+kartony.lampa.short = 灯
+kartony.lampa.desc = 一盏长条吸顶灯。
+
+# --- - ---
+-.pudlo.name = 盒子
+-.pudlo.short = 盒子
+-.pudlo.desc = 一个盒子。
+-.drzwiczki_plyta.name = 小门
+-.drzwiczki_plyta.short = 小门
+-.drzwiczki_plyta.desc = 一扇小门。
+
+# --- drabina ---
+drabina.fotel.name = 扶手椅
+drabina.fotel.short = 扶手椅
+drabina.fotel.desc = 一把柔软的扶手椅。
+drabina.fotel_2.name = 第二把扶手椅
+drabina.fotel_2.short = 扶手椅
+drabina.fotel_2.desc = 一把柔软的扶手椅。
+drabina.taborety.name = 凳子
+drabina.taborety.short = 凳子
+drabina.taborety.desc = 几个凳子排成一排，靠着放梯子的那面墙。
+drabina.lampa.name = 吸顶灯
+drabina.lampa.short = 灯
+drabina.lampa.desc = 一盏吸顶灯。
+
+# --- - ---
+-.drzwi_drabina.name = 门
+-.drzwi_drabina.short = 门
+-.drzwi_drabina.desc = 一扇门。
+
+# --- hala ---
+hala.szafka.name = 柜子
+hala.szafka.short = 柜子
+hala.szafka.desc = 靠墙的一个柜子。
+hala.fotel.name = 矮凳
+hala.fotel.short = 矮凳
+hala.fotel.desc = 木制的；上面放着一盆盆栽。
+hala.roslina.name = 大植物
+hala.roslina.short = 植物
+hala.roslina.desc = 一盆大型盆栽。
+hala.podnozki.name = 脚凳
+hala.podnozki.short = 脚凳
+hala.podnozki.desc = 两个柔软的脚凳。
+hala.karton.name = 盒子
+hala.karton.short = 盒子
+hala.karton.desc = 一个纸箱。
+hala.narzedzia.name = 工具箱
+hala.narzedzia.short = 工具箱
+hala.narzedzia.desc = 地板上的一个工具箱。
+hala.skrzynki.name = 木箱
+hala.skrzynki.short = 木箱
+hala.skrzynki.desc = 几个木箱。
+hala.monitory.name = 显示器和电池
+hala.monitory.short = 显示器
+hala.monitory.desc = 地板上的旧显示器和电池。
+
+# --- - ---
+-.schody_hala.name = 楼梯
+-.schody_hala.short = 楼梯
+-.schody_hala.desc = 楼梯。
+-.dekoracje.name = 装饰
+-.dekoracje.short = 装饰
+-.dekoracje.desc = 装饰。

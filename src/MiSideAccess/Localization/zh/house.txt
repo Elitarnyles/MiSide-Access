@@ -1,0 +1,12 @@
+# MiSide Access: Simplified Chinese language pack, table "house" (Scenes\House\HouseCommon.cs (RoomForms)).
+# Room names of the house: nominative|genitive|instrumental.
+# Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+salon = 客厅|客厅|客厅
+sypialnia = 卧室|卧室|卧室
+łazienka = 卫生间|卫生间|卫生间
+kuchnia = 厨房|厨房|厨房

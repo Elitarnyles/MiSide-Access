@@ -1,0 +1,103 @@
+# MiSide Access: Simplified Chinese language pack, table "location9" (Scenes\Location9\Location9Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+room.pokoj = 工厂房间
+room.pokoj.gen = 工厂房间
+room.pokoj.ins = 工厂房间
+
+t.small = 桌子上的小小身影
+t.small_named = 袖珍米塔
+
+d.small = 一个身高十几厘米的小小身影，穿着红毛衣和蓝裙子，深蓝色头发上戴着橙色发带。
+
+a.small_stands = 站在桌子上
+a.small_walks = 在桌上走来走去
+a.small_search = 翻找一件微小的家具
+a.small_nope = 摇头
+a.small_found = 拿出一把小小的钥匙
+a.small_door = 用钥匙打开小房间墙上的小门
+a.small_cart = 推着一辆小车
+a.small_point_cart = 指着装着铁锭的小车
+a.small_point_pipe = 指着熔炉上的管道
+a.small_point_wood = 指着木柴
+a.small_wood = 把原木放进熔炉
+a.small_sit = 坐在风箱旁
+a.small_cup = 打开坩埚
+a.small_button = 按下一个小按钮
+a.small_hands = 举起小手
+a.small_talk = 她头顶上方有一个对话气泡
+a.no_talk = 你现在不能和她说话。
+
+oi.tumb = 迷你柜子
+oi.scarf = 迷你衣柜
+oi.longtumb = 迷你斗柜
+oi.shelves = 迷你置物架
+
+d.mini = 桌上粉色小房间里、工厂旁边的微缩家具。
+d.mark = 它上方有一个感叹号在发光。
+
+oi.cart = 装着铁锭的小车
+
+d.cart = 一辆装满铁锭的微小蓝色小车，在工厂的管道旁。
+
+oi.woods = 木柴
+
+d.woods = 工厂后方小搁板上的几根微小原木。
+
+oi.blowood = 风箱
+
+d.blowood = 工厂熔炉旁的微型风箱。
+
+oi.bigbutton = 大按钮
+
+d.bigbutton = 工厂红色箱子上的大红色按钮，在压机旁边。
+
+oi.key = 钥匙
+
+nr.exit = 注意：还在放着仙人掌的凳子上：{0}。一旦穿过这扇门，你就回不了这个房间了；离开前拿上。
+
+d.key = 刚从模具里出来的金钥匙；它躺在模具的格栅上。
+
+oi.door = 门
+
+d.door = 放着桌子的那面墙上的木门，就在旁边。
+d.door_locked = 放着桌子的那面墙上的木门，就在旁边。锁着。
+
+oi.lock = 门旁的锁
+
+d.lock = 破损墙壁上的圆形金属锁，就在门旁边。
+
+oi.flash = U 盘
+oi.talk = 小小身影：交谈
+
+item.key = 钥匙
+
+bellows.note = ；每按一次 E，风箱就鼓一次风
+bellows.progress = 风箱：{0}%。
+bellows.ready = 熔炉里的火烧旺了。
+
+b.start = 一个带夹层的高大房间。正前方，墙和地板上破开的洞里，有一张放着微型工厂的桌子。
+b.marks = 桌上粉色小房间里四件微小家具的上方亮起了感叹号。
+b.search = 袖珍米塔往里面看。
+b.nope = 她摇了摇头。其他家具上方的感叹号还亮着。
+b.found = 她掏出一把小小的钥匙，跳了跳，挥舞着它。
+b.door = 她打开小房间墙上的小门，走了出去，来到工厂。
+b.cart = {0}她把装满铁锭的小车推来，停在管道旁。
+b.pour = 你把铁锭从小车倒进熔炉的管道里。
+b.take_woods = 你把原木从搁板搬到桌子上。
+b.wood = 她打开熔炉，把原木一根根扔进去，关上门，按下一个按钮。
+b.sit = 她坐在风箱旁的小凳子上。
+b.cup = 她打开坩埚。{0}熔化的金属慢慢流进一个钥匙形状的模具；机器自己运转起来。
+b.button = 她按下一个小按钮。玻璃盖向后摆开，露出一个大红色按钮。
+b.press = 压机压到烧红的模具上。
+b.key = 一把金钥匙从模具里弹出来，落在它的格栅上。
+b.talk_icon = 袖珍米塔头顶出现一个对话气泡。
+b.unlock = 你把钥匙插进锁里转动。锁开了；钥匙留在锁里。
+b.ring = 戒指亮起光芒；上面的文字从 {0} 变成了 {1}。
+b.ring_plain = 戒指亮了起来。
+
+t.small_unnamed = 小小身影

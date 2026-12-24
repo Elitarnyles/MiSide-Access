@@ -1,0 +1,26 @@
+# MiSide Access: Simplified Chinese language pack, table "furn.location12" (Scenes\Location12\Location12Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+sypialnia.szafka_rog.desc = 矮柜，在角落里，靠近卫生间门。上面有一盆盆栽。
+sypialnia.szafka_torby.desc = 带轮子，有三层搁板，靠墙放在转角柜旁边。上面放着一个手提包和一个书包。
+sypialnia.okno.desc = 带窗帘，在床头板上方。窗台上有一盆盆栽和一个小风扇。
+
+salon.kanapa_kuchnia.desc = 紫黑相间的方格图案，带白色坐垫，在窗角和厨房门之间。
+salon.stolik.desc = 矮桌，在沙发和电视之间。上面放着两个游戏手柄。
+salon.pufa.desc = 柔软的脚凳，在卧室一侧的窗下，书柜旁边。
+
+kuchnia.szafka_okno.desc = 矮柜，在窗下，上面有一个插着玫瑰的花瓶。旁边有一个箱子和一盆大盆栽。
+kuchnia.taboret_rog.desc = 在靠客厅墙的角落里。
+
+sypialnia.dluga_szafka.name = 长斗柜
+sypialnia.dluga_szafka.short = 长斗柜
+sypialnia.dluga_szafka.desc = 靠床对面的墙。上面立着一个插着玫瑰的花瓶，上方有一个放着录音机和书的架子，再高处有一个时钟。
+sypialnia.fotel.name = 带靠垫的扶手椅
+sypialnia.fotel.short = 扶手椅
+sypialnia.fotel.desc = 在客厅门旁的角落里，紧挨着一张小圆桌。上面放着一个靠垫。

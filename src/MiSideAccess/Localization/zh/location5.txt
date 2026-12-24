@@ -1,0 +1,132 @@
+# MiSide Access: Simplified Chinese language pack, table "location5" (Scenes\Location5\Location5Strings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- oi ---
+oi.radio = 收音机
+oi.flash = 手电筒
+oi.scarf = 衣柜
+oi.door = 衣柜里的门
+oi.key = 钥匙
+
+# --- item ---
+item.flash = 手中的手电筒
+item.key = 钥匙
+
+# --- t ---
+t.mita = 米塔
+t.legs = 米塔的下半身
+
+# --- d ---
+d.legs = 只有米塔身体的下半部分：臀部、蓝色百褶裙、顶部有条纹的红色长袜和鞋子。
+
+# --- a ---
+a.no_talk = 你现在不能和她说话。
+a.door = 站在半开的卫生间门里，朝你这边看
+a.table = 站在厨房的桌子旁
+a.knife = 拿着一把刀
+a.knife_run = 拿着刀朝你跑来
+a.sits = 坐在厨房角落的地板上，冰箱旁边
+a.stands = 站着
+a.stands_radio = 靠客厅墙站着，在放着收音机的斗柜旁
+a.walks = 走着
+a.runs = 跑过客厅
+a.kicks = 踢墙
+a.no_talk_legs = 你没法跟那个说话。
+
+# --- t ---
+t.front_door = 正门
+
+# --- d ---
+d.front_door = 关着。
+
+# --- t ---
+t.wall_door = 入口旁的门
+
+# --- d ---
+d.wall_door = 和入口在同一面墙上，在入口左边，靠近角落。
+d.wardrobe_open = 开着。深处，原本的后墙位置是一扇门。
+d.door_locked = 已锁上。
+d.door = 在打开的衣柜深处，原本的后墙位置。
+d.caption = 把准星对准它，游戏会显示说明：{0}。
+
+# --- f ---
+f.chairs = 地板上的椅子
+f.chairs_d = 被扔在路上，躺在倒下的地方。
+f.hanged = 绳子上的尸体
+f.hanged_d = 卫生间中央，一具灰色的人形挂在绳子上。
+
+# --- door ---
+door.held = 门打不开。
+door.wall = 你不能再往前走了。
+
+# --- f1 ---
+f1.dark = 很暗。
+f1.dark_hand = 四周一片黑暗，只有你的手电筒亮着。
+f1.light = 光 {0}，{1}，{2}。
+f1.light_and = " 另一处 {0}，{1}，{2}。"
+
+# --- loc ---
+loc.łazienka = 在卫生间里
+loc.salon = 在客厅里
+loc.sypialnia = 在卧室里
+loc.kuchnia = 在厨房里
+
+# --- heard ---
+heard.mita = 米塔模糊的声音，{0}。
+heard.someone = 一个模糊的声音，{0}。
+
+# --- text ---
+text.play = 门上的字
+text.play_t = 想玩吗？
+text.afraid = 门周围写的字
+text.afraid_t = 你怕了吗？
+text.find = 墙上的字
+text.find_t = 找到我
+text.count = {0}；其中 {1} 处
+
+# --- b ---
+b.open = 黑暗褪去。现在是夜晚，卧室半暗。你面前有一个衣柜。
+b.dark_note = 天很黑，所以目标列表、描述和文字只涵盖有光照到的地方以及紧挨着你的东西。F1 会说哪里能看到光。
+b.mita_hide = 米塔退到卫生间门后。门关上了。
+b.wardrobe_open = 你打开衣柜。里面原本是后墙的位置有一扇门。
+b.door_locked = 把手转不动。门锁着。
+b.radio = 你关掉收音机。
+b.hand = 厨房深处，窗户下的水槽里，有一支手电筒在发光。
+b.hand_drop = 一只手从水槽里拿起手电筒，直直照向你，又把它放回水槽，然后消失了。
+b.flash = 你拿起手电筒。房子里的灯都灭了，只有你的手电筒亮着。
+b.chair_moves = 桌旁的椅子自己向后滑开。
+b.chair_falls_near = 就在你旁边，{0}，一把椅子砸落下来。
+b.chair_falls_at = 一把椅子砸了下来：距你{0}，{1}。
+b.chair_falls_more1 = 又一把椅子倒下。
+b.chair_falls_more_few = 又倒下了 {0} 把椅子。
+b.chair_falls_more_many = 又倒下了 {0} 把椅子。
+b.toilet_open = 卫生间里亮起红灯。卫生间的门慢慢打开了。
+b.hanged = 卫生间里，一个灰色的人形挂在绳子上。
+b.hanged_rush = 尸体朝你扑来，然后消失了。
+b.toilet_slam = 卫生间的门砰地关上。
+b.hanged_gone = 卫生间里的尸体不见了。
+b.trap_push = 有什么东西把你推进了卫生间。
+b.mirror = 镜子里你看到米塔，和平时不太一样。她{0}，越来越近。
+b.mirror_behind = 在你背后
+b.mirror_at = {0}
+b.trap_dark = 卫生间的灯灭了。
+b.mirror_break = 镜子裂开了。
+b.hands = 门开了一条缝，有谁的手从缝里伸了进来。
+b.slam = 门一次又一次地夹住那些手。血流了出来，手指掉到地板上。
+b.slam_pixel = 门一次又一次地夹住那些手。一片马赛克像素盖住了那个地方。
+b.hands_gone = 手消失了，门关上了。
+b.knife = 米塔从桌上拿起一把刀。她的脸变得很吓人：苍白，眼神空洞，带着黑色条纹。
+b.knife_far = 米塔从桌上拿起一把刀。
+b.kitchen_shut = 厨房的门自己砰地关上了。
+b.sit_move = 米塔深深弯下腰。
+b.knife_run = 米塔拿着刀从门口径直朝你冲来，脸色惨白。
+b.glitch = 米塔碎成闪烁的像素，然后消失了。
+b.glitch_only = 画面碎裂成雪花。
+b.dots = 客厅墙上有两个白点在发光。
+b.kick = 米塔的下半身踢了踢窄柜旁边的墙。
+b.key = 卧室的窄柜上放着一把钥匙。
+b.unlock = 你用钥匙打开了门。

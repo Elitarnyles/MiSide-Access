@@ -592,13 +592,13 @@ help.walk.game = The game's keys: arrows or W, A, S, D walk, E uses, Escape open
 help.all.silence = Right Control: silence the screen reader. The game does not use this key.
 help.all.history = {0} and {1}: earlier and later sentences from the history.
 help.all.toggle = Left Alt {0}: turn the mod's speech off or on.
-help.all.volume = Left Alt {0} and left Alt {1}: mod sounds quieter and louder.
+help.all.volume = Left Alt {0} and Left Alt {1}: mod sounds quieter and louder.
 help.all.diag = {0}: save the game state for a bug report. {1}: the mod's self-test.
 help.all.changed = Keys changed in the settings: {0}.
 help.all.changed_pair = {0} is now {1}
 help.all.settings = You can change keys and settings in the file MelonPreferences.cfg in the game's UserData folder.
 msg.ready_help = {0}: the keys that work in the current place.
-msg.wrong_build_unknown = MiSide Access {0}: the mod does not recognise this game and is turning itself off. It works only with MiSide and the MiSide demo. Check that the mod file is in the Mods folder of the right game and that you have the latest version of the mod.
+msg.wrong_build_unknown = MiSide Access {0}: the mod does not recognize this game and is turning itself off. It works only with MiSide and the MiSide demo. Check that the mod file is in the Mods folder of the right game and that you have the latest version of the mod.
 
 # --- mg ---
 mg.keys_only = You play this mini-game with the game's keys. F1 to F4 tell you its status, and a second quick F1 repeats the controls.

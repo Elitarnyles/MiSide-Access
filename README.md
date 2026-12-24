@@ -23,7 +23,7 @@ The mod:
 - explains the mini-games and tells you what changed after each move;
 - has autopilots for moments that depend on eyesight or fast reactions.
 
-The mod speaks English and Polish and follows the language of the game. The community can add other languages.
+The mod speaks English and Polish and follows the language of the game. A Simplified Chinese language pack is included in the release package, and the community can add other languages.
 
 It was tested with the full version of MiSide on Steam, the one that calls itself 0.93L. MiSide Demo needs a separate mod file, which is not part of this release.
 
@@ -115,7 +115,7 @@ English is selected at first.
 
 The mod follows the language of the game. It speaks Polish when the game is in Polish and English in every other case, unless you have a community language pack. Until you choose a language for the first time, the mod speaks Polish on Polish Windows and English on any other. If you change the language in the game, the mod switches too.
 
-If you turn on voice acting in the same language as the text, the mod says only who is speaking, so it doesn't talk over the actors. When the voices are in a different language than the text, the mod reads the whole lines.
+If you turn on voice acting in the same language as the text, the mod says only who is speaking, so it doesn't talk over the actors. When the voices are in a different language from the text, the mod reads the whole lines.
 
 If you already have a save, New Game replaces it, so the mod asks you to press Enter a second time.
 
@@ -273,6 +273,8 @@ Reports are public. These files contain text from the game, and they may contain
 ## Other languages
 
 You can translate the mod without programming, because its texts are in plain text files. The page [Translating the mod](docs/TRANSLATING.md) in the repository explains how to make a language pack. The templates contain text from the whole game, so finish it first.
+
+Finished packs kept in `src\MiSideAccess\Localization\<code>` are copied into the release zip under `UserData\MiSideAccess\lang\<code>`. The Simplified Chinese pack is in `src\MiSideAccess\Localization\zh`.
 
 ## Building from source
 

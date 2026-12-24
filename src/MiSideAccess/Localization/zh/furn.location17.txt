@@ -1,0 +1,18 @@
+# MiSide Access: Simplified Chinese language pack, table "furn.location17" (Scenes\Location17\Location17Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+sypialnia.szafka_rog.desc = 矮柜，在角落里，靠近卫生间门。上面有一盆盆栽。
+salon.szafka_dluga.desc = 矮柜，靠厨房墙，在厨房门和玄关之间。上面立着一盆盆栽。
+kuchnia.kuchenka.desc = 带烤箱，在靠客厅墙的角落里，上方有一个抽油烟机。
+sypialnia.dluga_szafka.name = 长斗柜
+sypialnia.dluga_szafka.short = 长斗柜
+sypialnia.dluga_szafka.desc = 靠床对面的墙。上面立着一个插着玫瑰的花瓶，上方有一个放着录音机和书的架子，再高处有一个时钟。
+sypialnia.fotel.name = 带靠垫的扶手椅
+sypialnia.fotel.short = 扶手椅
+sypialnia.fotel.desc = 在客厅门旁的角落里，紧挨着一张小圆桌。上面放着一个靠垫。

@@ -1,0 +1,100 @@
+# MiSide Access: Simplified Chinese language pack, table "realroom" (Scenes\RealRoom\RoomStrings.cs).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- room ---
+room.pokój = 房间|房间|房间
+
+# --- oi ---
+oi.Interactive Mobile = 书桌上的手机
+oi.Interactive PC = 电脑
+oi.Interactive Air = 置物架上的飞机模型
+oi.Interactive TShip = 床上的 T 恤
+oi.Interactive TShip Tutorial = 床上的 T 恤
+oi.Interactive PhotoMe = 书桌上方的带框照片
+oi.Interactive PhotoTeam = 墙上的合影
+oi.Interactive Trash = 垃圾桶旁的垃圾
+oi.Interactive Cubik = 魔方
+oi.Interactive PhotoCat = 板子上的猫咪照片
+
+# --- t ---
+t.door = 房间的门
+
+# --- d ---
+d.door = 你进来时那扇关着的门。上面没有什么可以使用的。
+d.clock_time = 闹钟显示{0}。
+
+# --- w ---
+w.yes = 勾号，是
+w.no = 叉号，否
+w.button = 按钮{0}
+w.open = 游戏窗口：{0}按钮：{1}。Page Down 和 Page Up 选择，回车按下。
+w.item = {0}，第 {1} 项，共 {2} 项
+w.chosen = 已选中：{0}。
+w.waiting = 游戏正在等待你在窗口中做出选择。Page Down 和 Page Up 选择，回车按下。
+w.where = 屏幕中央的游戏窗口：{0}已选中：{1}。
+w.look_step = 游戏窗口：{0}一个鼠标图标和一条进度条。鼠标转动你的视线；逗号、句号、斜杠和 Shift+斜杠也能做到，并计入进度条。
+w.move_step = 游戏窗口：{0}按键 W、S、A 和 D。方向键作用相同，模组的行走也算数。
+w.half = 进度条半满。
+w.full = 进度条满了。
+w.use_hint = 交互，E 键和鼠标左键
+w.use_key = {0}，按键 {1}
+w.text_prefix = T 恤旁边的文字
+
+# --- b ---
+b.studio = 从角落看到的整个房间，上面浮现着文字：{0}。
+b.present = 下方：{0}。
+b.room_view = 画面亮了起来：白天的房间，窗下有一张床。
+b.message = 书桌上的手机亮了：来了一条新消息。
+b.door = 你正站在这个房间里，门口处。
+b.phone_take = 你拿起手机并解锁。
+b.phone_download = 你拿着手机坐到床上。
+b.phone_play = 你把手机横过来，画面拉近到黑色屏幕上。
+b.back_in_room = 你又回到了房间里。你坐在床上，手里拿着手机。
+
+# --- text ---
+text.phone_screen = 手机屏幕
+
+# --- b ---
+b.mita_hello = 米塔朝你挥手。她穿着红色毛衣和蓝色裙子，留着深色长发，戴着红色发箍。
+b.mita_house = 米塔身后是从上方俯视的她那座小房子，没有屋顶。
+b.zoom_mita = 画面缓缓拉近米塔。她双手交叠站着，看着你。
+b.air = 你扔出飞机模型；它落在了最上层的架子上。
+b.zoom = 画面拉近到照片上。
+b.mirror_figure = 镜子里，你的背后站着一个身影，正看着你。画面扭曲起来。
+b.mirror_gone = 镜子里的身影消失了。画面恢复正常。
+
+# --- ff ---
+ff.Sink = 洗手池下的柜子
+ff.BathTumb = 卫生间的高柜
+ff.BedTumb 1 = 卧室窗下的柜子
+ff.BedTumb 2 = 带抽屉的书桌
+ff.BedTumb 3 = 床头柜
+ff.BedTumb 4 = 卧室角落的柜子
+ff.HallTumb 1 = 客厅窗边的柜子
+ff.HallTumb 2 = 电视下面的柜子
+ff.HallTumb 3 = 扶手椅旁的柜子
+ff.HallTumb 4 = 鞋柜
+ff.HallTumb 5 = 斗柜
+ff.HallTumb 6 = 厨房旁的小柜子
+ff.HallTumb 7 = 矮柜
+ff.HallTumb 8 = 白色台面的小柜子
+ff.KitchenTumb 1 = 烤箱
+ff.KitchenTumb 2 = 台面下的橱柜
+ff.KitchenTumb 3 = 台面上方的吊柜
+ff.KitchenTumb 4 = 冰箱旁的吊柜
+ff.KitchenTumb 5 = 厨房窗下的柜子
+ff.opened = 开着
+ff.frame = 有框的
+ff.empty = 空的。
+ff.coins = 里面有硬币。
+ff.duck = 里面有一只橡皮鸭。
+ff.knife = 里面有一把刀。
+ff.tumbes = 柜子轰隆一声倒了下来。
+ff.saw = 里面有一把电锯。
+ff.brush = 里面有一把梳子。
+ff.searching = 正在搜索：{0}。
+ff.locked = 你现在打不开那个。

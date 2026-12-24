@@ -87,7 +87,16 @@ public static class SelfTest
 
         sb.AppendLine($"  język gry pisany cyrylicą: {GameRefs.LanguageUsesCyrillic}");
 
-        foreach (var (m, expected) in new[] { (2.4f, "2,4 metra"), (1f, "1 metr"), (3f, "3 metry"), (12.3f, "12 metrów"), (0.5f, "0,5 metra"), (22f, "22 metry") })
+        var meterCases = new (float Meters, string Expected)[]
+        {
+            (2.4f, $"2{Lang.Decimal}4 {Strings.T("unit.meter_fraction")}"),
+            (1f, Strings.Count(1, "unit.meter_forms")),
+            (3f, Strings.Count(3, "unit.meter_forms")),
+            (12.3f, Strings.Count(12, "unit.meter_forms")),
+            (0.5f, $"0{Lang.Decimal}5 {Strings.T("unit.meter_fraction")}"),
+            (22f, Strings.Count(22, "unit.meter_forms")),
+        };
+        foreach (var (m, expected) in meterCases)
         {
             string got = Strings.Meters(m);
             Check(sb, got == expected, $"odległość {m.ToString(System.Globalization.CultureInfo.InvariantCulture)}: \"{got}\", oczekiwano \"{expected}\"");
@@ -186,7 +195,8 @@ public static class SelfTest
         {
             string raw = ItemReader.RawText(item);
             string label = ItemReader.Label(item, true, out _);
-            bool bad = UiText.IsPrefabPlaceholder(label) || label.Contains("???") || (label.Length > 2 && label == label.ToUpperInvariant() && label.Any(char.IsLetter));
+            bool allCaps = label.Length > 2 && label.Any(char.IsUpper) && !label.Any(char.IsLower);
+            bool bad = UiText.IsPrefabPlaceholder(label) || label.Contains("???") || allCaps;
             Check(sb, !bad, $"etykieta {item.LogName}: \"{label}\" (surowo \"{raw}\")");
         }
     }

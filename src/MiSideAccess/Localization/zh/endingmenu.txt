@@ -1,0 +1,19 @@
+# MiSide Access: Simplified Chinese language pack, table "endingmenu" (Screens\Full\EndingMenu.cs (EndingMenuStrings)).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+# --- b ---
+b.scene = 米塔的手在保险箱上输入密码。里面放着一台游戏机，屏幕上显示着你的房间。
+
+# --- s ---
+s.console = 米塔拿起游戏机。
+s.cartridge = 她取出一张标有 {0} 的卡带，屏幕变暗。米塔笑了。
+s.cartridge_plain = 她取出卡带，屏幕变暗。米塔笑了。
+
+# --- msg ---
+msg.wait = 结局后的场景正在播放；菜单会自动出现。
+msg.auto = 过一会儿游戏会自动继续。
+msg.note = 结局之后“继续”按钮会消失；章节位于菜单的“读取”中。

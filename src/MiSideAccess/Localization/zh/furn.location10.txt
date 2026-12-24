@@ -1,0 +1,137 @@
+# MiSide Access: Simplified Chinese language pack, table "furn.location10" (Scenes\Location10\Location10Furniture.cs).
+# Furniture names and descriptions. The Polish text stays in the code next to the furniture entry;
+# keys are the entry id plus .name (list name), .short (short lower-case name for F1) or .desc (End description).
+# Scene texts: they describe the story as it happens (spoilers). Not in the pl.default.txt template.
+# Format: key = text, one per line. Lines starting with # are comments.
+# Wrap a text in "double quotes" to keep spaces at its start or end; \n is a new line, \\ a backslash.
+# Keys missing here fall back to the built-in English table, then Polish; missing keys that fall through to Polish are logged once as LANG-MISSING.
+# The hidden setting LangExportTemplate writes every key with its Polish text to UserData\MiSideAccess\lang\template.
+
+salon1.s1.kanapa.name = 沙发
+salon1.s1.kanapa.short = 沙发
+salon1.s1.kanapa.desc = 客厅中间的沙发，正对着电视。
+salon1.s1.narozna.name = 转角沙发
+salon1.s1.narozna.short = 转角沙发
+salon1.s1.narozna.desc = 角落里的转角沙发，旁边有一个脚凳。
+salon1.s1.stolik.name = 茶几
+salon1.s1.stolik.short = 茶几
+salon1.s1.stolik.desc = 沙发前面的矮桌；上面放着书。
+salon1.s1.telewizor.name = 柜子上的电视机
+salon1.s1.telewizor.short = 电视机
+salon1.s1.telewizor.desc = 靠墙矮柜上的电视机。
+salon1.s1.regal.name = 书柜
+salon1.s1.regal.short = 书柜
+salon1.s1.regal.desc = 角落里的书柜，旁边有一个矮凳。
+salon1.s1.fotel.name = 扶手椅
+salon1.s1.fotel.short = 扶手椅
+salon1.s1.fotel.desc = 柔软的扶手椅，旁边有一盏落地灯。
+salon1.s1.szafki.name = 玄关的柜子
+salon1.s1.szafki.short = 柜子
+salon1.s1.szafki.desc = 玄关旁的柜子，还有挂着衣服的衣帽架和伞架。
+salon1.s1.komoda.name = 大斗柜
+salon1.s1.komoda.short = 斗柜
+salon1.s1.komoda.desc = 靠墙的大斗柜。
+salon1.s1.szafka_rog.name = 转角柜
+salon1.s1.szafka_rog.short = 柜子
+salon1.s1.szafka_rog.desc = 转角柜，旁边还有一个。
+salon1.s1.roslina.name = 植物
+salon1.s1.roslina.short = 植物
+salon1.s1.roslina.desc = 盆栽植物。
+
+salon2.s2.kanapa.name = 沙发
+salon2.s2.kanapa.short = 沙发
+salon2.s2.kanapa.desc = 客厅中间的沙发，正对着电视。
+salon2.s2.narozna.name = 转角沙发
+salon2.s2.narozna.short = 转角沙发
+salon2.s2.narozna.desc = 角落里的转角沙发，旁边有一个脚凳。
+salon2.s2.stolik.name = 茶几
+salon2.s2.stolik.short = 茶几
+salon2.s2.stolik.desc = 沙发前面的矮桌；上面放着书。
+salon2.s2.telewizor.name = 柜子上的电视机
+salon2.s2.telewizor.short = 电视机
+salon2.s2.telewizor.desc = 靠墙矮柜上的电视机。
+salon2.s2.regal.name = 书柜
+salon2.s2.regal.short = 书柜
+salon2.s2.regal.desc = 角落里的书柜，旁边有一个矮凳。
+salon2.s2.fotel.name = 扶手椅
+salon2.s2.fotel.short = 扶手椅
+salon2.s2.fotel.desc = 柔软的扶手椅，旁边有一盏落地灯。
+salon2.s2.szafki.name = 玄关的柜子
+salon2.s2.szafki.short = 柜子
+salon2.s2.szafki.desc = 玄关旁的柜子，还有挂着衣服的衣帽架和伞架。
+salon2.s2.komoda.name = 大斗柜
+salon2.s2.komoda.short = 斗柜
+salon2.s2.komoda.desc = 靠墙的大斗柜。
+salon2.s2.szafka_rog.name = 转角柜
+salon2.s2.szafka_rog.short = 柜子
+salon2.s2.szafka_rog.desc = 转角柜，旁边还有一个。
+salon2.s2.roslina.name = 植物
+salon2.s2.roslina.short = 植物
+salon2.s2.roslina.desc = 盆栽植物。
+
+salon2.s3.kanapa.name = 沙发
+salon2.s3.kanapa.short = 沙发
+salon2.s3.kanapa.desc = 客厅中间的沙发，正对着电视。
+salon2.s3.narozna.name = 转角沙发
+salon2.s3.narozna.short = 转角沙发
+salon2.s3.narozna.desc = 角落里的转角沙发，旁边有一个脚凳。
+salon2.s3.stolik.name = 茶几
+salon2.s3.stolik.short = 茶几
+salon2.s3.stolik.desc = 沙发前面的矮桌；上面放着书。
+salon2.s3.telewizor.name = 柜子上的电视机
+salon2.s3.telewizor.short = 电视机
+salon2.s3.telewizor.desc = 靠墙矮柜上的电视机。
+salon2.s3.regal.name = 书柜
+salon2.s3.regal.short = 书柜
+salon2.s3.regal.desc = 角落里的书柜，旁边有一个矮凳。
+salon2.s3.fotel.name = 扶手椅
+salon2.s3.fotel.short = 扶手椅
+salon2.s3.fotel.desc = 柔软的扶手椅，旁边有一盏落地灯。
+salon2.s3.szafki.name = 玄关的柜子
+salon2.s3.szafki.short = 柜子
+salon2.s3.szafki.desc = 玄关旁的柜子，还有挂着衣服的衣帽架和伞架。
+salon2.s3.komoda.name = 大斗柜
+salon2.s3.komoda.short = 斗柜
+salon2.s3.komoda.desc = 靠墙的大斗柜。
+salon2.s3.szafka_rog.name = 转角柜
+salon2.s3.szafka_rog.short = 柜子
+salon2.s3.szafka_rog.desc = 转角柜，旁边还有一个。
+salon2.s3.roslina.name = 植物
+salon2.s3.roslina.short = 植物
+salon2.s3.roslina.desc = 盆栽植物。
+
+sypialnia2.b2.lozko.name = 床
+sypialnia2.b2.lozko.short = 床
+sypialnia2.b2.lozko.desc = 靠墙的大床，旁边有一个床头柜。
+sypialnia2.b2.biurko.name = 带电脑的书桌
+sypialnia2.b2.biurko.short = 书桌
+sypialnia2.b2.biurko.desc = 带电脑和椅子的书桌。
+sypialnia2.b2.szafa.name = 衣柜
+sypialnia2.b2.szafa.short = 衣柜
+sypialnia2.b2.szafa.desc = 放衣服的衣柜，旁边有一面镜子。
+sypialnia2.b2.toaletka.name = 梳妆台
+sypialnia2.b2.toaletka.short = 梳妆台
+sypialnia2.b2.toaletka.desc = 带镜子和凳子的梳妆台。
+sypialnia2.b2.komoda.name = 长斗柜
+sypialnia2.b2.komoda.short = 长斗柜
+sypialnia2.b2.komoda.desc = 靠墙。
+
+sypialnia4.b4.lozko.name = 床
+sypialnia4.b4.lozko.short = 床
+sypialnia4.b4.lozko.desc = 大床，旁边有一个床头柜。
+sypialnia4.b4.szafa.name = 衣柜
+sypialnia4.b4.szafa.short = 衣柜
+sypialnia4.b4.szafa.desc = 放衣服的衣柜，旁边有一面镜子。
+sypialnia4.b4.toaletka.name = 梳妆台
+sypialnia4.b4.toaletka.short = 梳妆台
+sypialnia4.b4.toaletka.desc = 带镜子的梳妆台。
+sypialnia4.b4.komoda.name = 长斗柜
+sypialnia4.b4.komoda.short = 长斗柜
+sypialnia4.b4.komoda.desc = 靠墙。
+
+automat.a.kartony.name = 箱子
+automat.a.kartony.short = 箱子
+automat.a.kartony.desc = 街机旁的两个箱子。
+automat.a.drabina.name = 梯子和木箱
+automat.a.drabina.short = 梯子
+automat.a.drabina.desc = 角落里的梯子和木箱。
