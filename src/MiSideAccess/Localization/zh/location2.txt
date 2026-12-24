@@ -17,10 +17,10 @@ oi.WireButtonStart/ButtonStart = 机器旁线缆上的按钮
 oi.Scanner/ButtonScanner = 扫描仪按钮
 oi.GiveItems/Pencil = 扫描仪上放铅笔的位置
 oi.GiveItems/Spoon = 扫描仪上放勺子的位置
-oi.GiveItems/Scrunchy = 扫描仪上放蝴蝶结的位置
+oi.GiveItems/Scrunchy = 扫描仪上放发圈的位置
 oi.ItemTake Spoon = 勺子
 oi.ItemTake Pencil = 铅笔
-oi.ItemTake Bow = 蝴蝶结（发圈）
+oi.ItemTake Bow = 发圈
 oi.Electrical panel/Door = 正门旁的配电箱
 oi.Scarf/Door = 洗手池旁的柜子
 oi.Fridge/DoorDown = 冰箱
@@ -72,7 +72,7 @@ text.fridge_letters = 冰箱门上的磁力字母
 # --- item ---
 item.ItemSpoon = 勺子
 item.ItemPencil = 铅笔
-item.ItemBow = 蝴蝶结
+item.ItemBow = 发圈
 item.ItemBataryServer = 服务器电池
 
 # --- forms ---
@@ -115,10 +115,10 @@ r.socket_full = 电池已装入插槽{0}。插槽发着绿光。
 # --- n ---
 n.pencil = 铅笔
 n.spoon = 勺子
-n.scrunchy = 蝴蝶结
+n.scrunchy = 发圈
 n.pencil.gen = 铅笔
 n.spoon.gen = 勺子
-n.scrunchy.gen = 蝴蝶结
+n.scrunchy.gen = 发圈
 
 # --- b ---
 b.open_1 = 画面亮了起来。你正拿着手机{0}。
@@ -130,7 +130,7 @@ b.arrow = 一个箭头指向卧室门。
 b.look_screen = 游戏把你的视线转向机器屏幕。
 b.look_scanner = 游戏把你的视线转向扫描仪。
 b.look_other = 游戏正在转动你的视角。
-b.outlines = 扫描仪面板上出现了勺子、铅笔和蝴蝶结的浅色脉动轮廓。
+b.outlines = 扫描仪面板上出现了勺子、铅笔和发圈的浅色脉动轮廓。
 b.platform_alive = 平台活了过来：它旋转着，金色光束从中向上射出。
 b.portal_in = 平台把你拉到它的中心，画面渐渐暗去。
 b.portal_hands = 你把手举到眼前。画面撕裂成彩色条纹，你的手指抽搐、扭曲。
